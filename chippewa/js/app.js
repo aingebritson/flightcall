@@ -242,8 +242,11 @@
     };
     if (bird.k === 'year') return 'Here all year.';
     if (bird.k === 'passage') {
-      return ['Passes through twice.', ...['spring', 'fall'].map(s => season(`In ${s} it`,
-        [['arrives', `${s}_arrival`], ['peaks', `${s}_peak`], ['is gone after', `${s}_departure`]]))].join(' ');
+      const passage = (s, start) => season(start, [['arrives', `${s}_arrival`], ['peaks', `${s}_peak`], ['is gone after', `${s}_departure`]]);
+      const seasons = ['spring', 'fall'].filter(s => t[`${s}_peak`]);
+      return seasons.length === 1
+        ? `Reported mainly in ${seasons[0]}. ${passage(seasons[0], 'It')}`
+        : ['Passes through twice.', ...seasons.map(s => passage(s, `In ${s} it`))].join(' ');
     }
     if (bird.k === 'rare') {
       if (t.years_present === undefined) return 'Rare here, with too few records to give dates.';

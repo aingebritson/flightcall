@@ -328,17 +328,15 @@
   {
     "name": "American Coot",
     "code": "amecoo",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "April 22-30",
-      "spring_peak": "July 15-21",
-      "spring_departure": "July 22-31",
-      "fall_arrival": "October 15-21",
-      "fall_peak": "October 15-21",
-      "fall_departure": "October 15-21"
+      "arrival": "April 22-30",
+      "peak": "October 15-21",
+      "departure": "October 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -458,9 +456,9 @@
     "category": "single-season",
     "flags": [],
     "timing": {
-      "arrival": "August 22-31",
-      "peak": "September 15-21",
-      "departure": "October 15-21"
+      "fall_arrival": "August 22-31",
+      "fall_peak": "September 15-21",
+      "fall_departure": "October 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -1224,17 +1222,15 @@
   {
     "name": "American Woodcock",
     "code": "amwood",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "March 22-31",
-      "spring_peak": "April 22-30",
-      "spring_departure": "June 8-14",
-      "fall_arrival": "September 22-30",
-      "fall_peak": "October 1-7",
-      "fall_departure": "October 15-21"
+      "arrival": "March 22-31",
+      "peak": "April 22-30",
+      "departure": "October 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -1562,9 +1558,9 @@
     "category": "single-season",
     "flags": [],
     "timing": {
-      "arrival": "August 8-14",
-      "peak": "August 22-31",
-      "departure": "September 22-30"
+      "fall_arrival": "August 8-14",
+      "fall_peak": "August 22-31",
+      "fall_departure": "September 22-30"
     },
     "weekly_frequency": [
       0.0,
@@ -2262,9 +2258,9 @@
     "category": "single-season",
     "flags": [],
     "timing": {
-      "arrival": "October 1-7",
-      "peak": "October 15-21",
-      "departure": "November 15-21"
+      "fall_arrival": "October 1-7",
+      "fall_peak": "October 15-21",
+      "fall_departure": "November 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -3141,9 +3137,9 @@
     "category": "single-season",
     "flags": [],
     "timing": {
-      "arrival": "August 22-31",
-      "peak": "September 8-14",
-      "departure": "October 1-7"
+      "fall_arrival": "August 22-31",
+      "fall_peak": "September 8-14",
+      "fall_departure": "October 1-7"
     },
     "weekly_frequency": [
       0.0,
@@ -3851,9 +3847,9 @@
     "category": "single-season",
     "flags": [],
     "timing": {
-      "arrival": "October 15-21",
-      "peak": "October 15-21",
-      "departure": "November 1-7"
+      "fall_arrival": "October 15-21",
+      "fall_peak": "October 15-21",
+      "fall_departure": "November 1-7"
     },
     "weekly_frequency": [
       0.0,
@@ -4235,17 +4231,15 @@
   {
     "name": "Brown Thrasher",
     "code": "brothr",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "April 15-21",
-      "spring_peak": "June 1-7",
-      "spring_departure": "August 8-14",
-      "fall_arrival": "September 22-30",
-      "fall_peak": "October 1-7",
-      "fall_departure": "October 22-31"
+      "arrival": "April 15-21",
+      "peak": "June 1-7",
+      "departure": "October 22-31"
     },
     "weekly_frequency": [
       0.0,
@@ -4301,17 +4295,15 @@
   {
     "name": "Brown-headed Cowbird",
     "code": "brocow",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "April 8-14",
-      "spring_peak": "April 15-21",
-      "spring_departure": "July 1-7",
-      "fall_arrival": "November 8-14",
-      "fall_peak": "November 8-14",
-      "fall_departure": "November 8-14"
+      "arrival": "April 8-14",
+      "peak": "April 15-21",
+      "departure": "November 8-14"
     },
     "weekly_frequency": [
       0.0029183,
@@ -5406,17 +5398,15 @@
   {
     "name": "Chimney Swift",
     "code": "chiswi",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "May 8-14",
-      "spring_peak": "May 22-31",
-      "spring_departure": "June 22-30",
-      "fall_arrival": "August 8-14",
-      "fall_peak": "August 22-31",
-      "fall_departure": "September 15-21"
+      "arrival": "May 8-14",
+      "peak": "May 22-31",
+      "departure": "September 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -6472,18 +6462,16 @@
   {
     "name": "Connecticut Warbler",
     "code": "conwar",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
       "classic_bimodal",
-      "low_presence"
+      "low_presence",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "May 22-31",
-      "spring_peak": "June 1-7",
-      "spring_departure": "June 22-30",
-      "fall_arrival": "September 1-7",
-      "fall_peak": "September 1-7",
-      "fall_departure": "September 1-7"
+      "arrival": "May 22-31",
+      "peak": "June 1-7",
+      "departure": "September 1-7"
     },
     "weekly_frequency": [
       0.0,
@@ -7182,17 +7170,15 @@
   {
     "name": "Eastern Meadowlark",
     "code": "easmea",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "March 22-31",
-      "spring_peak": "June 15-21",
-      "spring_departure": "July 15-21",
-      "fall_arrival": "October 15-21",
-      "fall_peak": "October 15-21",
-      "fall_departure": "October 15-21"
+      "arrival": "March 22-31",
+      "peak": "June 15-21",
+      "departure": "October 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -7436,17 +7422,15 @@
   {
     "name": "Eastern Whip-poor-will",
     "code": "easwil",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "May 1-7",
-      "spring_peak": "May 15-21",
-      "spring_departure": "July 8-14",
-      "fall_arrival": "September 1-7",
-      "fall_peak": "September 1-7",
-      "fall_departure": "September 1-7"
+      "arrival": "May 1-7",
+      "peak": "May 15-21",
+      "departure": "September 1-7"
     },
     "weekly_frequency": [
       0.0,
@@ -7764,14 +7748,13 @@
   {
     "name": "European Starling",
     "code": "eursta",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "October 22-31",
-      "winter_peak": "March 8-14",
-      "winter_departure": "August 1-7"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.2655642,
@@ -7827,17 +7810,15 @@
   {
     "name": "Evening Grosbeak",
     "code": "evegro",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "April 8-14",
-      "spring_peak": "May 8-14",
-      "spring_departure": "June 15-21",
-      "fall_arrival": "October 15-21",
-      "fall_peak": "November 1-7",
-      "fall_departure": "March 1-7"
+      "winter_arrival": "October 15-21",
+      "winter_peak": "November 1-7",
+      "winter_departure": "June 15-21"
     },
     "weekly_frequency": [
       0.0505837,
@@ -7964,9 +7945,9 @@
     "category": "single-season",
     "flags": [],
     "timing": {
-      "arrival": "August 22-31",
-      "peak": "September 8-14",
-      "departure": "October 8-14"
+      "fall_arrival": "August 22-31",
+      "fall_peak": "September 8-14",
+      "fall_departure": "October 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -8093,9 +8074,9 @@
       "low_presence"
     ],
     "timing": {
-      "arrival": "September 1-7",
-      "peak": "September 1-7",
-      "departure": "September 1-7"
+      "fall_arrival": "September 1-7",
+      "fall_peak": "September 1-7",
+      "fall_departure": "September 1-7"
     },
     "weekly_frequency": [
       0.0,
@@ -8151,17 +8132,15 @@
   {
     "name": "Gadwall",
     "code": "gadwal",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "April 8-14",
-      "spring_peak": "May 8-14",
-      "spring_departure": "June 22-30",
-      "fall_arrival": "August 15-21",
-      "fall_peak": "October 15-21",
-      "fall_departure": "November 1-7"
+      "arrival": "April 8-14",
+      "peak": "October 15-21",
+      "departure": "November 1-7"
     },
     "weekly_frequency": [
       0.0009728,
@@ -8285,17 +8264,15 @@
   {
     "name": "Glaucous Gull",
     "code": "glagul",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "April 15-21",
-      "spring_peak": "April 22-30",
-      "spring_departure": "May 15-21",
-      "fall_arrival": "October 22-31",
-      "fall_peak": "December 22-31",
-      "fall_departure": "March 8-14"
+      "winter_arrival": "October 22-31",
+      "winter_peak": "December 22-31",
+      "winter_departure": "May 15-21"
     },
     "weekly_frequency": [
       0.0486381,
@@ -8419,9 +8396,9 @@
     "category": "single-season",
     "flags": [],
     "timing": {
-      "arrival": "March 15-21",
-      "peak": "March 15-21",
-      "departure": "May 15-21"
+      "spring_arrival": "March 15-21",
+      "spring_peak": "March 15-21",
+      "spring_departure": "May 15-21"
     },
     "weekly_frequency": [
       0.0015,
@@ -8477,17 +8454,15 @@
   {
     "name": "Golden-crowned Kinglet",
     "code": "golkin",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "April 8-14",
-      "spring_peak": "April 15-21",
-      "spring_departure": "July 1-7",
-      "fall_arrival": "August 8-14",
-      "fall_peak": "October 1-7",
-      "fall_departure": "November 15-21"
+      "arrival": "April 8-14",
+      "peak": "October 1-7",
+      "departure": "November 15-21"
     },
     "weekly_frequency": [
       0.020428,
@@ -8801,9 +8776,9 @@
       "low_presence"
     ],
     "timing": {
-      "arrival": "September 1-7",
-      "peak": "September 8-14",
-      "departure": "October 1-7"
+      "fall_arrival": "September 1-7",
+      "fall_peak": "September 8-14",
+      "fall_departure": "October 1-7"
     },
     "weekly_frequency": [
       0.0,
@@ -9515,9 +9490,9 @@
       "low_presence"
     ],
     "timing": {
-      "arrival": "March 15-21",
-      "peak": "March 15-21",
-      "departure": "March 15-21"
+      "spring_arrival": "March 15-21",
+      "spring_peak": "March 15-21",
+      "spring_departure": "March 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -9972,9 +9947,9 @@
       "overwintering"
     ],
     "timing": {
-      "winter_arrival": "September 8-14",
-      "winter_peak": "October 22-31",
-      "winter_departure": "December 22-31"
+      "fall_arrival": "September 8-14",
+      "fall_peak": "October 22-31",
+      "fall_departure": "December 22-31"
     },
     "weekly_frequency": [
       0.0009728,
@@ -10035,9 +10010,9 @@
       "low_presence"
     ],
     "timing": {
-      "arrival": "September 22-30",
-      "peak": "October 8-14",
-      "departure": "October 15-21"
+      "fall_arrival": "September 22-30",
+      "fall_peak": "October 8-14",
+      "fall_departure": "October 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -10819,17 +10794,15 @@
   {
     "name": "Iceland Gull",
     "code": "icegul",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "April 15-21",
-      "spring_peak": "April 22-30",
-      "spring_departure": "April 22-30",
-      "fall_arrival": "October 8-14",
-      "fall_peak": "December 22-31",
-      "fall_departure": "February 1-7"
+      "winter_arrival": "October 8-14",
+      "winter_peak": "December 22-31",
+      "winter_departure": "April 22-30"
     },
     "weekly_frequency": [
       0.0184825,
@@ -10954,17 +10927,15 @@
   {
     "name": "Indigo Bunting",
     "code": "indbun",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "May 15-21",
-      "spring_peak": "June 15-21",
-      "spring_departure": "August 15-21",
-      "fall_arrival": "September 22-30",
-      "fall_peak": "October 22-31",
-      "fall_departure": "October 22-31"
+      "arrival": "May 15-21",
+      "peak": "June 15-21",
+      "departure": "October 22-31"
     },
     "weekly_frequency": [
       0.0,
@@ -11347,15 +11318,13 @@
   {
     "name": "Lark Sparrow",
     "code": "larspa",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "September 1-7",
-      "spring_peak": "September 1-7",
-      "spring_departure": "September 1-7",
-      "fall_arrival": "November 1-7",
+      "fall_arrival": "September 1-7",
       "fall_peak": "November 8-14",
       "fall_departure": "November 22-30"
     },
@@ -11550,17 +11519,15 @@
   {
     "name": "LeConte's Sparrow",
     "code": "lecspa",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "May 22-31",
-      "spring_peak": "June 15-21",
-      "spring_departure": "August 15-21",
-      "fall_arrival": "September 22-30",
-      "fall_peak": "October 1-7",
-      "fall_departure": "October 8-14"
+      "arrival": "May 22-31",
+      "peak": "June 15-21",
+      "departure": "October 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -12673,17 +12640,15 @@
   {
     "name": "Magnolia Warbler",
     "code": "magwar",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "May 8-14",
-      "spring_peak": "May 22-31",
-      "spring_departure": "July 1-7",
-      "fall_arrival": "August 8-14",
-      "fall_peak": "September 1-7",
-      "fall_departure": "October 1-7"
+      "arrival": "May 8-14",
+      "peak": "May 22-31",
+      "departure": "October 1-7"
     },
     "weekly_frequency": [
       0.0,
@@ -14923,9 +14888,9 @@
     "category": "single-season",
     "flags": [],
     "timing": {
-      "arrival": "October 1-7",
-      "peak": "October 22-31",
-      "departure": "November 8-14"
+      "fall_arrival": "October 1-7",
+      "fall_peak": "October 22-31",
+      "fall_departure": "November 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -15118,9 +15083,9 @@
     "category": "single-season",
     "flags": [],
     "timing": {
-      "arrival": "August 22-31",
-      "peak": "September 1-7",
-      "departure": "October 22-31"
+      "fall_arrival": "August 22-31",
+      "fall_peak": "September 1-7",
+      "fall_departure": "October 22-31"
     },
     "weekly_frequency": [
       0.0,
@@ -15179,9 +15144,9 @@
     "category": "single-season",
     "flags": [],
     "timing": {
-      "arrival": "July 15-21",
-      "peak": "September 8-14",
-      "departure": "October 15-21"
+      "fall_arrival": "July 15-21",
+      "fall_peak": "September 8-14",
+      "fall_departure": "October 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -16217,12 +16182,12 @@
   {
     "name": "Red Crossbill",
     "code": "redcro",
-    "category": "single-season",
-    "flags": [],
+    "category": "resident",
+    "flags": [
+      "short_gap"
+    ],
     "timing": {
-      "arrival": "February 15-21",
-      "peak": "November 8-14",
-      "departure": "December 15-21"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0243191,
@@ -16794,9 +16759,9 @@
       "low_presence"
     ],
     "timing": {
-      "arrival": "September 8-14",
-      "peak": "September 8-14",
-      "departure": "September 8-14"
+      "fall_arrival": "September 8-14",
+      "fall_peak": "September 8-14",
+      "fall_departure": "September 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -16855,9 +16820,9 @@
     "category": "single-season",
     "flags": [],
     "timing": {
-      "arrival": "March 15-21",
-      "peak": "March 22-31",
-      "departure": "May 15-21"
+      "spring_arrival": "March 15-21",
+      "spring_peak": "March 22-31",
+      "spring_departure": "May 15-21"
     },
     "weekly_frequency": [
       0.0015,
@@ -17111,9 +17076,9 @@
     "category": "single-season",
     "flags": [],
     "timing": {
-      "arrival": "September 8-14",
-      "peak": "October 15-21",
-      "departure": "November 8-14"
+      "fall_arrival": "September 8-14",
+      "fall_peak": "October 15-21",
+      "fall_departure": "November 8-14"
     },
     "weekly_frequency": [
       0.0015,
@@ -17864,17 +17829,15 @@
   {
     "name": "Ruddy Duck",
     "code": "rudduc",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "stray_records"
     ],
     "timing": {
       "spring_arrival": "May 8-14",
       "spring_peak": "May 8-14",
-      "spring_departure": "May 8-14",
-      "fall_arrival": "July 8-14",
-      "fall_peak": "July 8-14",
-      "fall_departure": "July 8-14"
+      "spring_departure": "May 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -18197,9 +18160,9 @@
       "low_presence"
     ],
     "timing": {
-      "arrival": "September 1-7",
-      "peak": "October 15-21",
-      "departure": "October 22-31"
+      "fall_arrival": "September 1-7",
+      "fall_peak": "October 15-21",
+      "fall_departure": "October 22-31"
     },
     "weekly_frequency": [
       0.0,
@@ -19818,17 +19781,15 @@
   {
     "name": "Sora",
     "code": "soraso",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "May 8-14",
-      "spring_peak": "June 1-7",
-      "spring_departure": "July 8-14",
-      "fall_arrival": "August 22-31",
-      "fall_peak": "September 8-14",
-      "fall_departure": "September 15-21"
+      "arrival": "May 8-14",
+      "peak": "June 1-7",
+      "departure": "September 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -20409,17 +20370,15 @@
   {
     "name": "Swainson's Thrush",
     "code": "swathr",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "May 15-21",
-      "spring_peak": "May 22-31",
-      "spring_departure": "July 8-14",
-      "fall_arrival": "August 22-31",
-      "fall_peak": "September 8-14",
-      "fall_departure": "October 1-7"
+      "arrival": "May 15-21",
+      "peak": "September 8-14",
+      "departure": "October 1-7"
     },
     "weekly_frequency": [
       0.0,
@@ -21785,9 +21744,9 @@
       "low_presence"
     ],
     "timing": {
-      "arrival": "September 8-14",
-      "peak": "October 8-14",
-      "departure": "October 8-14"
+      "fall_arrival": "September 8-14",
+      "fall_peak": "October 8-14",
+      "fall_departure": "October 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -21843,17 +21802,15 @@
   {
     "name": "Western Meadowlark",
     "code": "wesmea",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "stray_records"
     ],
     "timing": {
       "spring_arrival": "April 15-21",
       "spring_peak": "April 15-21",
-      "spring_departure": "April 15-21",
-      "fall_arrival": "November 1-7",
-      "fall_peak": "November 1-7",
-      "fall_departure": "November 1-7"
+      "spring_departure": "April 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -22960,17 +22917,15 @@
   {
     "name": "Wilson's Snipe",
     "code": "wilsni",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "April 8-14",
-      "spring_peak": "June 1-7",
-      "spring_departure": "July 15-21",
-      "fall_arrival": "September 1-7",
-      "fall_peak": "October 1-7",
-      "fall_departure": "October 22-31"
+      "arrival": "April 8-14",
+      "peak": "June 1-7",
+      "departure": "October 22-31"
     },
     "weekly_frequency": [
       0.0,
@@ -23092,17 +23047,15 @@
   {
     "name": "Winter Wren",
     "code": "winwre",
-    "category": "two-passage-migrant",
+    "category": "single-season",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "present_all_season"
     ],
     "timing": {
-      "spring_arrival": "April 8-14",
-      "spring_peak": "June 15-21",
-      "spring_departure": "July 22-31",
-      "fall_arrival": "September 8-14",
-      "fall_peak": "October 1-7",
-      "fall_departure": "October 22-31"
+      "arrival": "April 8-14",
+      "peak": "October 1-7",
+      "departure": "October 22-31"
     },
     "weekly_frequency": [
       0.0,

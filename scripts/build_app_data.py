@@ -71,7 +71,10 @@ def field_guide_order(barchart_path):
 def species_kind(species):
     """When a bird is here: year, summer, winter, passage, or rare."""
     if species["category"] == "single-season":
-        return "winter" if "winter_arrival" in species["timing"] else "summer"
+        timing = species["timing"]
+        if "spring_peak" in timing or "fall_peak" in timing:
+            return "passage"  # passes through once
+        return "winter" if "winter_arrival" in timing else "summer"
     return {"resident": "year", "two-passage-migrant": "passage", "vagrant": "rare"}[species["category"]]
 
 

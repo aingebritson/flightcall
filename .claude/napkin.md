@@ -27,9 +27,10 @@
    Do instead: label a valley's season only via `classify_valley_season`/`valley_is_winter` in valley_detection.py; never re-hardcode winter/summer week ranges (that mismatch swapped spring/fall labels). Classify persists valleys to the CSV; timing reuses them — don't re-`detect_valleys` in the timing stage.
 5. **[2026-07-03] Regenerate all live counties from committed intermediates (no EBD needed)**
    Do instead: after pipeline logic changes, loop live counties running classify→timing→merge then `cp regions/<c>/<c>_species_data.json <c>/data/` and run `build_app_data.py`; verify via git diff that only intended species changed and category totals hold.
-
 6. **[2026-12-26] "Vagrant" must mean barely recorded, not "unusual shape"**
    Do instead: put new classification rules in `classify_with_history()` (tested directly, not via the copy in the test file); after adding a county, list vagrants with 6+ years and a 2%+ peak: only birds present under 10 weeks should remain.
+7. **[2026-12-26] Season labels are settled last, in `settle_season()`; gaps alone mislabel birds**
+   Do instead: judge a change by real birds, not counts: print the weekly numbers of every bird that lost a long gap, and check familiar ones across counties (Wood Thrush summer, Blackpoll passage, goldfinch all year). Judge stray records by checklists, not share.
 
 ## User Directives
 1. **[2026-07-03] Always commit and push after completing tasks; check README.md for needed updates**

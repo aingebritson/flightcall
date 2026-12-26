@@ -342,9 +342,10 @@ def _curve(*spans):
     return weeks
 
 
-def _classify(name, frequencies, years):
+def _classify(name, frequencies, years, checklists=None):
     """Run the real classifier, not the copy above. Returns (category, pattern, valleys)."""
     metrics = classifier.calculate_metrics({'species': name, 'frequencies': frequencies})
+    metrics['sample_sizes'] = checklists
     category, pattern, _ = classifier.classify_with_history(metrics, years)
     return category, pattern, metrics['valleys']
 
@@ -401,6 +402,104 @@ def test_non_migratory_birds():
     print("✓ All non-migratory tests passed\n")
 
 
+def test_short_gaps():
+    """A few quiet weeks do not make a year-round bird seasonal."""
+    print("Testing short gaps...")
+
+    goldfinch = _curve((0, 33, 0.25), (34, 38, 0.03), (39, 47, 0.25))
+    assert _classify('American Goldfinch', goldfinch, 10)[:2] == ('resident', 'year-round')
+    seven = _curve((0, 20, 0.2), (28, 47, 0.2))
+    eight = _curve((0, 20, 0.2), (29, 47, 0.2))
+    assert _classify('Purple Finch', seven, 10)[1] == 'year-round'
+    assert _classify('Purple Finch', eight, 10)[1] == 'winter'
+    print("  ✓ Seven weeks or less is year-round, eight is a season")
+
+    print("✓ All short gap tests passed\n")
+
+
+def test_birds_that_stay():
+    """A bird present through June or January does not just pass through."""
+    print("Testing birds that stay for a season...")
+
+    # Quiet in late summer, then one good week in September (Wood Thrush)
+    thrush = _curve((16, 28, 0.2), (33, 33, 0.05))
+    assert _classify('Wood Thrush', thrush, 10) == ('single-season', 'summer', [(34, 15)])
+    thrush[21] = 0.01  # one thin week in June changes nothing
+    assert _classify('Wood Thrush', thrush, 10)[1] == 'summer'
+    # Quiet in February (White-throated Sparrow)
+    sparrow = _curve((0, 5, 0.08), (12, 18, 0.4), (34, 47, 0.3))
+    assert _classify('White-throated Sparrow', sparrow, 10) == (
+        'single-season', 'winter', [(19, 33)])
+    print("  ✓ Present through June is summer, through January is winter")
+
+    # Most common in December but still regular in June: here all year (Common Goldeneye)
+    goldeneye = _curve((0, 1, 0.1), (9, 32, 0.04), (39, 43, 0.05), (44, 47, 0.14))
+    assert _classify('Common Goldeneye', goldeneye, 10)[1] == 'year-round'
+    # A winter gull with a few June reports is still a winter bird
+    gull = _curve((0, 9, 0.004), (18, 23, 0.0015), (40, 47, 0.007))
+    assert _classify('Glaucous Gull', gull, 10)[1] == 'winter'
+    print("  ✓ Year-round needs more than a few June reports")
+
+    # Present through both June and January, whatever the gaps between
+    mockingbird = _curve((0, 6, 0.02), (16, 24, 0.02), (44, 47, 0.015))
+    assert _classify('Northern Mockingbird', mockingbird, 10)[1] == 'year-round'
+    # Late December records after 18 silent weeks do not extend a summer
+    rail = _curve((13, 27, 0.05), (47, 47, 0.01))
+    assert _classify('Virginia Rail', rail, 10) == ('single-season', 'summer', [(28, 12)])
+    # A fall passage can peak in December when the bird is then gone until spring
+    merganser = _curve((12, 16, 0.2), (39, 47, 0.1))
+    merganser[44] = 0.12
+    assert _classify('Red-breasted Merganser', merganser, 10)[1] == 'two-passage'
+    print("  ✓ Long absences are kept, quiet spells are not")
+
+    # Late migrants in June, back in July: never a summer bird
+    plover = _curve((16, 23, 0.08), (29, 38, 0.05))
+    assert _classify('Black-bellied Plover', plover, 10)[1] == 'two-passage'
+    assert _classify('Blackpoll Warbler', _curve((17, 19, 0.05), (30, 36, 0.13)), 10)[1] == 'two-passage'
+    print("  ✓ Real passage migrants still pass through twice")
+
+    # Common from July on, with its only gap in September (Lesser Yellowlegs, Bay)
+    yellowlegs = _curve((12, 19, 0.15), (20, 20, 0.002), (21, 32, 0.1), (37, 37, 0.04))
+    assert _classify('Lesser Yellowlegs', yellowlegs, 10) == (
+        'two-passage-migrant', 'two-passage', [(20, 20), (38, 11)])
+    print("  ✓ Shorebirds split between spring and fall in early summer")
+
+    # A "spring passage" that peaks in December is part of its fall and winter
+    owl = _curve((34, 39, 0.02), (44, 47, 0.03))
+    category, pattern, valleys = _classify('Short-eared Owl', owl, 10)
+    assert pattern != 'two-passage' and len(valleys) == 1
+    # Here in winter with a quiet February: the long gap is the real one
+    duck = _curve((0, 2, 0.004), (3, 4, 0.03), (9, 9, 0.025), (15, 19, 0.0005))
+    assert _classify('Long-tailed Duck', duck, 10) == ('single-season', 'winter', [(10, 47)])
+    print("  ✓ A passage must peak in its own season")
+
+    print("✓ All staying bird tests passed\n")
+
+
+def test_one_passage():
+    """Stray records do not count as a passage, and one passage is not a summer."""
+    print("Testing birds that pass through once...")
+
+    checklists = [250] * WEEKS_PER_YEAR
+    scoter = _curve((16, 17, 0.001), (36, 42, 0.03), (47, 47, 0.011))
+    assert _classify('Black Scoter', scoter, 10, checklists) == (
+        'single-season', 'fall', [(43, 35)])
+    print("  ✓ Three checklists in December are not a migration")
+
+    # The same share of a busy county's checklists is a real passage
+    sandpiper = _curve((18, 18, 0.019), (26, 34, 0.12))
+    assert _classify('Least Sandpiper', sandpiper, 10, checklists)[1] == 'fall'
+    assert _classify('Least Sandpiper', sandpiper, 10, [5000] * WEEKS_PER_YEAR)[1] == 'two-passage'
+    print("  ✓ Stray records are judged by checklists, not by share")
+
+    assert _classify('Ring-necked Duck', _curve((8, 17, 0.2)), 10)[1] == 'spring'
+    assert _classify('Yellow Warbler', _curve((17, 27, 0.4)), 10)[1] == 'summer'
+    assert _classify('Snow Bunting', _curve((40, 47, 0.2), (0, 7, 0.2)), 10)[1] == 'winter'
+    print("  ✓ Gone by June is a spring passage, not a summer")
+
+    print("✓ All one passage tests passed\n")
+
+
 if __name__ == "__main__":
     print("=" * 60)
     print("Migration Classification Algorithm Test Suite")
@@ -416,6 +515,9 @@ if __name__ == "__main__":
     test_real_world_patterns()
     test_regular_birds_with_unusual_gaps()
     test_non_migratory_birds()
+    test_short_gaps()
+    test_birds_that_stay()
+    test_one_passage()
 
     print("=" * 60)
     print("✓ ALL TESTS PASSED!")

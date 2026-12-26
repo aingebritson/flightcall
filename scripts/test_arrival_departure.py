@@ -12,6 +12,9 @@ from pathlib import Path
 # Add parent directory to path
 sys.path.insert(0, str(Path(__file__).parent))
 
+from build_app_data import species_kind
+from calculate_arrival_departure import calculate_migration_timing
+from merge_to_json import build_timing
 from utils.constants import (
     WEEKS_PER_YEAR,
     ARRIVAL_THRESHOLD_PEAK_RATIO,
@@ -323,6 +326,27 @@ def test_edge_cases():
     print("✓ Edge case tests passed\n")
 
 
+def test_one_passage_dates():
+    """A bird that passes through once has dates for that season only."""
+    print("Testing one-passage dates...")
+
+    frequencies = [0.0] * WEEKS_PER_YEAR
+    for week, value in zip(range(36, 43), (0.01, 0.014, 0.026, 0.038, 0.016, 0.012, 0.005)):
+        frequencies[week] = value
+    frequencies[47] = 0.011  # stray records inside the gap
+    timing = calculate_migration_timing(
+        'Black Scoter', frequencies, 'single-season', 'fall', '', [(43, 35)])
+    dates = {key: value for key, value in timing.items()
+             if key not in ('species', 'category', 'pattern_type')}
+    assert dates == {'fall_arrival': 'October 1-7', 'fall_peak': 'October 22-31',
+                     'fall_departure': 'November 15-21'}, dates
+    assert build_timing('fall', timing, []) == dates
+    assert species_kind({'category': 'single-season', 'timing': dates}) == 'passage'
+    print("  ✓ Fall dates only, and the app shows it as passing through")
+
+    print("✓ One-passage date tests passed\n")
+
+
 def test_realistic_patterns():
     """Test with realistic species timing patterns."""
     print("Testing realistic timing patterns...")
@@ -404,6 +428,7 @@ if __name__ == "__main__":
     test_threshold_calculations()
     test_edge_cases()
     test_realistic_patterns()
+    test_one_passage_dates()
 
     print("=" * 60)
     print("✓ ALL TESTS PASSED!")

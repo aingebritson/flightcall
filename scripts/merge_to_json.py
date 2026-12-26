@@ -61,8 +61,8 @@ def build_timing(pattern_type, timing_row, flags):
             timing['last_appears'] = timing_row['last_appears']
         return timing
 
-    # Two-passage migrant
-    if pattern_type == 'two-passage':
+    # Two-passage migrant, or one that passes through once (only that season's dates)
+    if pattern_type in ('two-passage', 'spring', 'fall'):
         timing = {}
 
         # Spring timing
@@ -268,8 +268,12 @@ def main():
         # Get pattern type from timing
         if 'status' in species['timing']:
             pattern = species['timing']['status']
-        elif 'spring_arrival' in species['timing']:
+        elif 'spring_peak' in species['timing'] and 'fall_peak' in species['timing']:
             pattern = 'two-passage'
+        elif 'spring_peak' in species['timing']:
+            pattern = 'spring'
+        elif 'fall_peak' in species['timing']:
+            pattern = 'fall'
         elif 'winter_arrival' in species['timing']:
             pattern = 'winter'
         elif 'arrival' in species['timing']:

@@ -158,10 +158,49 @@ MIN_BEST_FIT_PEAK_FREQUENCY = 0.02  # 2%
 # calculate_annual_presence.py counts only "species".
 SPECIES_WITHOUT_ANNUAL_COUNT = frozenset({'Rock Pigeon'})
 
+# A gap this short or shorter is a dip in reports, not an absence: year-round.
+MAX_YEAR_ROUND_GAP_WEEKS = 7
+
+# A presence between two gaps needs at least this many checklists (all years
+# together) to count as a migration passage; fewer are stray records.
+MIN_PASSAGE_CHECKLISTS = 5
+
+# A bird present through June is here for the summer, and one present through
+# January is here for the winter, whatever its other gaps. "Through" means at
+# least this many of the month's four weeks, with no gap touching the month.
+JUNE_WEEKS = range(20, 24)
+JANUARY_WEEKS = range(0, 4)
+MIN_WEEKS_TO_STAY = 3
+
+# A bird that stays for the summer can go quiet afterwards. If it is quiet for
+# longer than this and what follows is under this share of its reports, the
+# summer ended before the quiet spell.
+MAX_QUIET_SPELL_WEEKS = 16
+MAX_BLIP_SHARE = 0.10
+
+# A "passage" that peaks in midwinter means the bird winters here if the winter
+# gap beside it is no longer than this. After a longer gap it is a late passage.
+MAX_MIDWINTER_LULL_WEEKS = 8
+
+# Shorebirds that nest in the Arctic or far north, never in Michigan. In June
+# they are late migrants, so June records do not make them summer birds.
+FAR_NORTHERN_BREEDERS = frozenset({
+    'Black-bellied Plover', 'American Golden-Plover', 'Semipalmated Plover',
+    'Hudsonian Whimbrel', 'Hudsonian Godwit', 'Marbled Godwit', 'Ruddy Turnstone',
+    'Red Knot', 'Ruff', 'Stilt Sandpiper', 'Sanderling', 'Dunlin',
+    "Baird's Sandpiper", 'Least Sandpiper', 'White-rumped Sandpiper',
+    'Buff-breasted Sandpiper', 'Pectoral Sandpiper', 'Semipalmated Sandpiper',
+    'Western Sandpiper', 'Short-billed Dowitcher', 'Long-billed Dowitcher',
+    'Solitary Sandpiper', 'Lesser Yellowlegs', 'Greater Yellowlegs',
+    'Red-necked Phalarope', 'Red Phalarope',
+})
+SOUTHBOUND_SPLIT_WEEKS = range(20, 26)  # June to mid-July
+
 # Birds that do not migrate in Michigan. Dips in their records come from thin
 # data, so a regular one is always year-round.
 NON_MIGRATORY_SPECIES = frozenset({
-    'Rock Pigeon', 'Eurasian Collared-Dove', 'House Sparrow', 'Red-bellied Woodpecker', 'Downy Woodpecker',
+    'Rock Pigeon', 'Eurasian Collared-Dove', 'European Starling',
+    'House Sparrow', 'Red-bellied Woodpecker', 'Downy Woodpecker',
     'Hairy Woodpecker', 'Pileated Woodpecker', 'Black-backed Woodpecker',
     'Black-capped Chickadee', 'Tufted Titmouse', 'White-breasted Nuthatch',
     'Carolina Wren', 'Northern Cardinal', 'Canada Jay', 'Ruffed Grouse',
@@ -212,13 +251,17 @@ PATTERN_IRREGULAR = 'irregular'
 PATTERN_TWO_PASSAGE = 'two-passage'
 PATTERN_SUMMER = 'summer'
 PATTERN_WINTER = 'winter'
+PATTERN_SPRING = 'spring'  # one passage, in spring
+PATTERN_FALL = 'fall'      # one passage, in fall
 
 VALID_PATTERN_TYPES = {
     PATTERN_YEAR_ROUND,
     PATTERN_IRREGULAR,
     PATTERN_TWO_PASSAGE,
     PATTERN_SUMMER,
-    PATTERN_WINTER
+    PATTERN_WINTER,
+    PATTERN_SPRING,
+    PATTERN_FALL
 }
 
 
@@ -248,6 +291,9 @@ FLAG_WINTER_BREEDING = 'winter_breeding'
 FLAG_LOW_ANNUAL_PRESENCE = 'low_annual_presence'
 FLAG_BEST_FIT_SEASON = 'best_fit_season'
 FLAG_NON_MIGRATORY = 'non_migratory'
+FLAG_SHORT_GAP = 'short_gap'
+FLAG_PRESENT_ALL_SEASON = 'present_all_season'
+FLAG_STRAY_RECORDS = 'stray_records'
 
 
 # ==============================================================================
