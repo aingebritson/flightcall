@@ -265,11 +265,17 @@ python3 scripts/build_app_data.py --check      # report out-of-date files
 - Species recorded in ≤ 3 of the last 10 years are reclassified as vagrant (requires step 2)
 - Species recorded in ≥ 6 of the last 10 years are never vagrant just because their valleys fit no pattern: if they peak at ≥ 2% of checklists, small bumps between valleys are ignored until a season fits (flagged `best_fit_season`)
 - Regular species that don't migrate (`NON_MIGRATORY_SPECIES` in `constants.py`) are always Resident
+- `settle_season()` finishes seasonal birds with four rules, none of them about particular species (thresholds in `constants.py`):
+  - a visit of fewer than 5 checklists is stray records and is ignored
+  - a single gap of 7 weeks or less is a dip: Resident
+  - every other visit keeps its dates, whatever the bird is called
+  - the label (`pattern`) only picks the wording: here in June is `summer`, here in January is `winter`; otherwise two visits is `two-passage` and one is `spring`, `fall`, `summer` or `winter` by its best week
 
 **4. calculate_arrival_departure.py**
 - Calculates arrival, peak, and departure timing
 - Converts week numbers to date ranges
 - Threshold: 10% of peak frequency or 0.1% absolute
+- A bird with two visits gets `spring_*` and `fall_*` dates, even if its label is `summer` or `winter`
 
 **5. merge_to_json.py**
 - Merges all data into final JSON

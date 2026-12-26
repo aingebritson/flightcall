@@ -27,12 +27,15 @@
    Do instead: label a valley's season only via `classify_valley_season`/`valley_is_winter` in valley_detection.py; never re-hardcode winter/summer week ranges (that mismatch swapped spring/fall labels). Classify persists valleys to the CSV; timing reuses them — don't re-`detect_valleys` in the timing stage.
 5. **[2026-07-03] Regenerate all live counties from committed intermediates (no EBD needed)**
    Do instead: after pipeline logic changes, loop live counties running classify→timing→merge then `cp regions/<c>/<c>_species_data.json <c>/data/` and run `build_app_data.py`; verify via git diff that only intended species changed and category totals hold.
-
 6. **[2026-12-26] "Vagrant" must mean barely recorded, not "unusual shape"**
    Do instead: put new classification rules in `classify_with_history()` (tested directly, not via the copy in the test file); after adding a county, list vagrants with 6+ years and a 2%+ peak: only birds present under 10 weeks should remain.
+7. **[2026-12-26] Labels pick wording only; dates come from the valleys and must never depend on the label**
+   Do instead: keep `settle_season()` to rules that fix a pattern across many birds (no species names, no one-off thresholds). After a change, compare every visit's dates in `app.json` with `main`: each one should be kept, or dropped only by the stray-record or short-gap rule.
 
 ## User Directives
 1. **[2026-07-03] Always commit and push after completing tasks; check README.md for needed updates**
    Do instead: end every task with README check + commit + push.
 2. **[2026-12-26] Design rules: muted slate and yellow, no bright white, National Park only for the wordmark, field guide order by default, one-time rarities never promoted**
    Do instead: use the CSS variables in `washtenaw/css/styles.css`; keep yellow for "here"/"now" only.
+3. **[2026-12-26] Useful lists beat perfect labels: don't lose arrivals, peaks or departures for accuracy, and don't make calls bird by bird**
+   Do instead: before proposing a data rule, count what it removes from Arriving/At peak/Leaving and say so up front.

@@ -158,6 +158,19 @@ MIN_BEST_FIT_PEAK_FREQUENCY = 0.02  # 2%
 # calculate_annual_presence.py counts only "species".
 SPECIES_WITHOUT_ANNUAL_COUNT = frozenset({'Rock Pigeon'})
 
+# One gap this short or shorter is a dip in reports, not an absence: year-round.
+MAX_YEAR_ROUND_GAP_WEEKS = 7
+
+# A visit between two gaps needs at least this many checklists (all years
+# together). Fewer are stray records.
+MIN_VISIT_CHECKLISTS = 5
+
+# A bird present in at least this many weeks of June is here for the summer, and
+# of January for the winter. This picks the label only, never the dates.
+JUNE_WEEKS = range(20, 24)
+JANUARY_WEEKS = range(0, 4)
+MIN_WEEKS_TO_STAY = 3
+
 # Birds that do not migrate in Michigan. Dips in their records come from thin
 # data, so a regular one is always year-round.
 NON_MIGRATORY_SPECIES = frozenset({
@@ -212,13 +225,17 @@ PATTERN_IRREGULAR = 'irregular'
 PATTERN_TWO_PASSAGE = 'two-passage'
 PATTERN_SUMMER = 'summer'
 PATTERN_WINTER = 'winter'
+PATTERN_SPRING = 'spring'  # one visit, mainly in spring
+PATTERN_FALL = 'fall'      # one visit, mainly in fall
 
 VALID_PATTERN_TYPES = {
     PATTERN_YEAR_ROUND,
     PATTERN_IRREGULAR,
     PATTERN_TWO_PASSAGE,
     PATTERN_SUMMER,
-    PATTERN_WINTER
+    PATTERN_WINTER,
+    PATTERN_SPRING,
+    PATTERN_FALL
 }
 
 
@@ -248,6 +265,8 @@ FLAG_WINTER_BREEDING = 'winter_breeding'
 FLAG_LOW_ANNUAL_PRESENCE = 'low_annual_presence'
 FLAG_BEST_FIT_SEASON = 'best_fit_season'
 FLAG_NON_MIGRATORY = 'non_migratory'
+FLAG_SHORT_GAP = 'short_gap'
+FLAG_STRAY_RECORDS = 'stray_records'
 
 
 # ==============================================================================

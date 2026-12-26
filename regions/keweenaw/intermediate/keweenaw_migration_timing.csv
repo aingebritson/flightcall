@@ -1,5 +1,5 @@
 species,category,pattern_type,status,arrival,peak,departure,spring_arrival,spring_peak,spring_departure,fall_arrival,fall_peak,fall_departure,winter_arrival,winter_peak,winter_departure,first_appears,last_appears
-Snow Goose,single-season,summer,,September 22-30,September 22-30,October 1-7,,,,,,,,,,,
+Snow Goose,single-season,fall,,,,,,,,September 22-30,September 22-30,October 1-7,,,,,
 Ross's Goose,vagrant,irregular,irregular,,October 22-31,,,,,,,,,,,April 22-30,October 22-31
 Greater White-fronted Goose,vagrant,irregular,irregular,,March 15-21,,,,,,,,,,,March 1-7,October 15-21
 Brant,vagrant,irregular,irregular,,December 22-31,,,,,,,,,,,December 22-31,December 22-31
@@ -19,18 +19,18 @@ Northern Pintail,two-passage-migrant,two-passage,,,,,April 1-7,April 1-7,April 1
 Green-winged Teal,two-passage-migrant,two-passage,,,,,April 8-14,May 1-7,May 15-21,August 22-31,October 1-7,October 22-31,,,,,
 Canvasback,vagrant,irregular,irregular,,October 1-7,,,,,,,,,,,April 22-30,October 15-21
 Redhead,two-passage-migrant,two-passage,,,,,May 1-7,May 1-7,May 1-7,September 1-7,October 1-7,October 15-21,,,,,
-Ring-necked Duck,two-passage-migrant,two-passage,,,,,April 1-7,May 1-7,June 22-30,October 15-21,October 15-21,November 8-14,,,,,
+Ring-necked Duck,single-season,summer,,,,,April 1-7,May 1-7,June 22-30,October 15-21,October 15-21,November 8-14,,,,,
 Greater Scaup,two-passage-migrant,two-passage,,,,,April 22-30,May 1-7,May 15-21,August 22-31,October 1-7,November 1-7,,,,,
 Lesser Scaup,two-passage-migrant,two-passage,,,,,April 22-30,May 1-7,May 15-21,September 22-30,October 15-21,October 22-31,,,,,
 Common Eider,vagrant,irregular,irregular,,November 22-30,,,,,,,,,,,November 22-30,November 22-30
-Harlequin Duck,two-passage-migrant,two-passage,,,,,April 1-7,April 1-7,April 1-7,December 15-21,December 15-21,January 1-7,,,,,
-Surf Scoter,two-passage-migrant,two-passage,,,,,May 1-7,May 1-7,May 1-7,September 22-30,October 1-7,November 8-14,,,,,
+Harlequin Duck,single-season,winter,,,,,,,,,,,December 15-21,December 15-21,January 1-7,,
+Surf Scoter,single-season,fall,,,,,,,,September 22-30,October 1-7,November 8-14,,,,,
 White-winged Scoter,two-passage-migrant,two-passage,,,,,May 1-7,May 8-14,May 15-21,September 22-30,October 22-31,November 22-30,,,,,
-Black Scoter,two-passage-migrant,two-passage,,,,,December 22-31,December 22-31,December 22-31,October 1-7,October 22-31,November 8-14,,,,,
+Black Scoter,single-season,fall,,,,,,,,October 1-7,October 22-31,November 8-14,,,,,
 Long-tailed Duck,two-passage-migrant,two-passage,,,,,April 15-21,May 8-14,May 8-14,October 15-21,November 22-30,January 1-7,,,,,
 Bufflehead,two-passage-migrant,two-passage,,,,,April 8-14,May 1-7,May 15-21,October 22-31,November 22-30,November 22-30,,,,,
-Common Goldeneye,two-passage-migrant,two-passage,,,,,March 15-21,April 15-21,September 1-7,October 22-31,December 15-21,January 8-14,,,,,
-Hooded Merganser,single-season,summer,,March 22-31,April 22-30,December 15-21,,,,,,,,,,,
+Common Goldeneye,single-season,summer,,,,,March 15-21,April 15-21,September 1-7,October 22-31,December 15-21,January 8-14,,,,,
+Hooded Merganser,single-season,spring,,,,,March 22-31,April 22-30,December 15-21,,,,,,,,
 Common Merganser,single-season,summer,,March 22-31,May 8-14,November 8-14,,,,,,,,,,,
 Red-breasted Merganser,single-season,summer,,April 1-7,June 8-14,January 1-7,,,,,,,,,,,
 Ruddy Duck,vagrant,irregular,irregular,,October 8-14,,,,,,,,,,,May 1-7,October 8-14
@@ -42,7 +42,7 @@ White-winged Dove,vagrant,irregular,irregular,,May 22-31,,,,,,,,,,,May 22-31,Oct
 Mourning Dove,single-season,summer,,February 15-21,March 15-21,August 8-14,,,,,,,,,,,
 Yellow-billed Cuckoo,vagrant,irregular,irregular,,June 15-21,,,,,,,,,,,June 15-21,September 22-30
 Black-billed Cuckoo,single-season,summer,,June 1-7,June 15-21,August 8-14,,,,,,,,,,,
-Common Nighthawk,two-passage-migrant,two-passage,,,,,May 22-31,June 1-7,June 15-21,August 1-7,August 22-31,September 1-7,,,,,
+Common Nighthawk,single-season,summer,,,,,May 22-31,June 1-7,June 15-21,August 1-7,August 22-31,September 1-7,,,,,
 Chuck-will's-widow,vagrant,irregular,irregular,,May 15-21,,,,,,,,,,,May 15-21,May 15-21
 Eastern Whip-poor-will,vagrant,irregular,irregular,,June 1-7,,,,,,,,,,,May 15-21,September 22-30
 Chimney Swift,single-season,summer,,May 15-21,June 1-7,August 15-21,,,,,,,,,,,
@@ -51,7 +51,7 @@ Ruby-throated Hummingbird,single-season,summer,,May 8-14,August 8-14,September 8
 Black-chinned Hummingbird,vagrant,irregular,irregular,,October 15-21,,,,,,,,,,,October 15-21,November 15-21
 Broad-billed Hummingbird,vagrant,irregular,irregular,,June 1-7,,,,,,,,,,,June 1-7,June 1-7
 King Rail,vagrant,irregular,irregular,,September 1-7,,,,,,,,,,,September 1-7,September 1-7
-Virginia Rail,two-passage-migrant,two-passage,,,,,May 1-7,May 1-7,May 1-7,June 8-14,June 8-14,July 15-21,,,,,
+Virginia Rail,single-season,summer,,June 8-14,June 8-14,July 15-21,,,,,,,,,,,
 Sora,single-season,summer,,May 1-7,May 15-21,July 1-7,,,,,,,,,,,
 Common Gallinule,vagrant,irregular,irregular,,May 22-31,,,,,,,,,,,May 22-31,June 15-21
 American Coot,vagrant,irregular,irregular,,November 8-14,,,,,,,,,,,March 1-7,November 8-14
@@ -64,13 +64,13 @@ Killdeer,single-season,summer,,April 1-7,May 15-21,July 22-31,,,,,,,,,,,
 Semipalmated Plover,two-passage-migrant,two-passage,,,,,May 15-21,June 1-7,June 1-7,August 15-21,August 22-31,September 15-21,,,,,
 Piping Plover,vagrant,irregular,irregular,,May 15-21,,,,,,,,,,,May 15-21,August 15-21
 Upland Sandpiper,vagrant,irregular,irregular,,May 8-14,,,,,,,,,,,April 22-30,August 22-31
-Hudsonian Whimbrel,single-season,summer,,May 15-21,May 22-31,June 1-7,,,,,,,,,,,
+Hudsonian Whimbrel,single-season,spring,,,,,May 15-21,May 22-31,June 1-7,,,,,,,,
 Hudsonian Godwit,vagrant,irregular,irregular,,May 15-21,,,,,,,,,,,May 15-21,May 15-21
 Marbled Godwit,vagrant,irregular,irregular,,May 15-21,,,,,,,,,,,May 15-21,May 15-21
 Short-billed Dowitcher,vagrant,irregular,irregular,,May 15-21,,,,,,,,,,,May 8-14,August 22-31
 Long-billed Dowitcher,vagrant,irregular,irregular,,May 15-21,,,,,,,,,,,May 15-21,May 15-21
 American Woodcock,two-passage-migrant,two-passage,,,,,March 22-31,April 8-14,June 8-14,September 22-30,October 1-7,October 1-7,,,,,
-Wilson's Snipe,two-passage-migrant,two-passage,,,,,April 8-14,May 1-7,July 8-14,September 15-21,October 15-21,October 15-21,,,,,
+Wilson's Snipe,single-season,summer,,,,,April 8-14,May 1-7,July 8-14,September 15-21,October 15-21,October 15-21,,,,,
 Wilson's Phalarope,vagrant,irregular,irregular,,May 15-21,,,,,,,,,,,May 15-21,August 8-14
 Red Phalarope,vagrant,irregular,irregular,,October 22-31,,,,,,,,,,,October 22-31,October 22-31
 Red-necked Phalarope,vagrant,irregular,irregular,,August 15-21,,,,,,,,,,,August 15-21,September 1-7
@@ -89,7 +89,7 @@ Purple Sandpiper,vagrant,irregular,irregular,,September 22-30,,,,,,,,,,,Septembe
 Baird's Sandpiper,vagrant,irregular,irregular,,August 22-31,,,,,,,,,,,May 15-21,October 8-14
 White-rumped Sandpiper,vagrant,irregular,irregular,,June 1-7,,,,,,,,,,,May 15-21,October 15-21
 Least Sandpiper,two-passage-migrant,two-passage,,,,,May 8-14,May 15-21,May 22-31,July 22-31,August 22-31,September 1-7,,,,,
-Pectoral Sandpiper,single-season,summer,,September 15-21,September 15-21,September 15-21,,,,,,,,,,,
+Pectoral Sandpiper,single-season,fall,,,,,,,,September 15-21,September 15-21,September 15-21,,,,,
 Semipalmated Sandpiper,two-passage-migrant,two-passage,,,,,May 15-21,June 1-7,June 1-7,August 8-14,August 22-31,August 22-31,,,,,
 Parasitic Jaeger,vagrant,irregular,irregular,,September 15-21,,,,,,,,,,,September 15-21,September 15-21
 Pomarine Jaeger,vagrant,irregular,irregular,,September 1-7,,,,,,,,,,,September 1-7,September 1-7
@@ -108,7 +108,7 @@ Caspian Tern,vagrant,irregular,irregular,,May 8-14,,,,,,,,,,,April 15-21,July 8-
 Black Tern,vagrant,irregular,irregular,,August 8-14,,,,,,,,,,,August 8-14,August 15-21
 Forster's Tern,vagrant,irregular,irregular,,September 15-21,,,,,,,,,,,May 15-21,September 15-21
 Common Tern,vagrant,irregular,irregular,,September 8-14,,,,,,,,,,,May 15-21,October 1-7
-Pied-billed Grebe,single-season,summer,,April 15-21,May 1-7,October 15-21,,,,,,,,,,,
+Pied-billed Grebe,single-season,spring,,,,,April 15-21,May 1-7,October 15-21,,,,,,,,
 Horned Grebe,two-passage-migrant,two-passage,,,,,April 22-30,May 1-7,May 8-14,August 22-31,October 15-21,November 8-14,,,,,
 Red-necked Grebe,two-passage-migrant,two-passage,,,,,April 22-30,May 1-7,May 15-21,July 22-31,August 22-31,November 15-21,,,,,
 Eared Grebe,vagrant,irregular,irregular,,April 22-30,,,,,,,,,,,April 22-30,August 22-31
@@ -120,24 +120,24 @@ American Bittern,single-season,summer,,April 22-30,May 22-31,July 22-31,,,,,,,,,
 Least Bittern,vagrant,irregular,irregular,,June 8-14,,,,,,,,,,,June 8-14,June 8-14
 Black-crowned Night Heron,vagrant,irregular,irregular,,May 22-31,,,,,,,,,,,May 22-31,May 22-31
 Snowy Egret,vagrant,irregular,irregular,,May 22-31,,,,,,,,,,,May 22-31,June 1-7
-Green Heron,two-passage-migrant,two-passage,,,,,May 8-14,May 8-14,May 8-14,June 15-21,July 8-14,August 8-14,,,,,
+Green Heron,single-season,summer,,,,,May 8-14,May 8-14,May 8-14,June 15-21,July 8-14,August 8-14,,,,,
 Great Egret,vagrant,irregular,irregular,,July 22-31,,,,,,,,,,,May 8-14,September 15-21
 Great Blue Heron,two-passage-migrant,two-passage,,,,,May 1-7,May 1-7,May 1-7,July 15-21,August 8-14,October 8-14,,,,,
-American White Pelican,single-season,summer,,April 22-30,May 1-7,June 1-7,,,,,,,,,,,
+American White Pelican,single-season,spring,,,,,April 22-30,May 1-7,June 1-7,,,,,,,,
 Black Vulture,vagrant,irregular,irregular,,May 22-31,,,,,,,,,,,May 22-31,September 1-7
 Turkey Vulture,single-season,summer,,April 1-7,May 1-7,September 8-14,,,,,,,,,,,
 Osprey,single-season,summer,,April 15-21,May 1-7,September 1-7,,,,,,,,,,,
-Golden Eagle,single-season,summer,,March 15-21,March 15-21,May 8-14,,,,,,,,,,,
+Golden Eagle,single-season,spring,,,,,March 15-21,March 15-21,May 8-14,,,,,,,,
 Sharp-shinned Hawk,two-passage-migrant,two-passage,,,,,April 8-14,May 1-7,May 15-21,September 8-14,September 8-14,September 8-14,,,,,
 Cooper's Hawk,two-passage-migrant,two-passage,,,,,April 1-7,May 1-7,May 22-31,September 1-7,September 1-7,September 1-7,,,,,
-American Goshawk,single-season,winter,,,,,,,,,,,February 15-21,March 15-21,May 1-7,,
-Northern Harrier,single-season,summer,,April 1-7,April 8-14,May 15-21,,,,,,,,,,,
+American Goshawk,single-season,spring,,,,,February 15-21,March 15-21,May 1-7,,,,,,,,
+Northern Harrier,single-season,spring,,,,,April 1-7,April 8-14,May 15-21,,,,,,,,
 Bald Eagle,resident,year-round,year-round,,,,,,,,,,,,,,
 Broad-winged Hawk,single-season,summer,,April 22-30,May 1-7,August 22-31,,,,,,,,,,,
-Red-shouldered Hawk,single-season,summer,,March 22-31,April 1-7,May 22-31,,,,,,,,,,,
+Red-shouldered Hawk,single-season,spring,,,,,March 22-31,April 1-7,May 22-31,,,,,,,,
 Swainson's Hawk,vagrant,irregular,irregular,,May 1-7,,,,,,,,,,,April 22-30,May 22-31
 Red-tailed Hawk,two-passage-migrant,two-passage,,,,,March 22-31,April 8-14,June 8-14,August 1-7,August 22-31,September 1-7,,,,,
-Rough-legged Hawk,single-season,summer,,April 1-7,April 8-14,May 15-21,,,,,,,,,,,
+Rough-legged Hawk,single-season,spring,,,,,April 1-7,April 8-14,May 15-21,,,,,,,,
 Snowy Owl,vagrant,irregular,irregular,,December 1-7,,,,,,,,,,,January 8-14,December 1-7
 Great Horned Owl,resident,year-round,year-round,,,,,,,,,,,,,,
 Northern Hawk Owl,vagrant,irregular,irregular,,April 15-21,,,,,,,,,,,March 1-7,October 22-31
@@ -146,7 +146,7 @@ Great Gray Owl,vagrant,irregular,irregular,,April 22-30,,,,,,,,,,,March 15-21,Oc
 Long-eared Owl,vagrant,irregular,irregular,,May 1-7,,,,,,,,,,,April 22-30,October 8-14
 Short-eared Owl,vagrant,irregular,irregular,,May 8-14,,,,,,,,,,,April 8-14,October 22-31
 Boreal Owl,vagrant,irregular,irregular,,November 15-21,,,,,,,,,,,April 15-21,November 15-21
-Northern Saw-whet Owl,single-season,summer,,March 15-21,April 8-14,May 8-14,,,,,,,,,,,
+Northern Saw-whet Owl,single-season,spring,,,,,March 15-21,April 8-14,May 8-14,,,,,,,,
 Belted Kingfisher,single-season,summer,,April 1-7,May 1-7,October 8-14,,,,,,,,,,,
 Yellow-bellied Sapsucker,two-passage-migrant,two-passage,,,,,April 8-14,April 15-21,June 8-14,September 15-21,October 1-7,October 8-14,,,,,
 Lewis's Woodpecker,vagrant,irregular,irregular,,May 15-21,,,,,,,,,,,May 15-21,May 15-21
@@ -190,9 +190,9 @@ Horned Lark,two-passage-migrant,two-passage,,,,,May 1-7,May 8-14,May 15-21,Septe
 Bank Swallow,single-season,summer,,May 15-21,May 22-31,July 1-7,,,,,,,,,,,
 Tree Swallow,single-season,summer,,April 15-21,May 15-21,July 22-31,,,,,,,,,,,
 Purple Martin,vagrant,irregular,irregular,,May 15-21,,,,,,,,,,,May 15-21,May 15-21
-Northern Rough-winged Swallow,single-season,summer,,May 15-21,May 22-31,June 1-7,,,,,,,,,,,
+Northern Rough-winged Swallow,single-season,spring,,,,,May 15-21,May 22-31,June 1-7,,,,,,,,
 Barn Swallow,single-season,summer,,May 1-7,June 1-7,August 22-31,,,,,,,,,,,
-Cliff Swallow,two-passage-migrant,two-passage,,,,,May 15-21,May 15-21,May 22-31,August 15-21,August 15-21,August 15-21,,,,,
+Cliff Swallow,single-season,summer,,May 15-21,May 15-21,May 22-31,,,,,,,,,,,
 Ruby-crowned Kinglet,two-passage-migrant,two-passage,,,,,April 15-21,May 1-7,June 15-21,September 15-21,October 1-7,October 15-21,,,,,
 Golden-crowned Kinglet,single-season,summer,,April 1-7,October 1-7,November 1-7,,,,,,,,,,,
 White-breasted Nuthatch,resident,year-round,year-round,,,,,,,,,,,,,,
@@ -204,11 +204,11 @@ Winter Wren,single-season,summer,,April 8-14,June 22-30,October 8-14,,,,,,,,,,,
 Sedge Wren,single-season,summer,,May 22-31,June 22-30,July 22-31,,,,,,,,,,,
 Eastern Marsh Wren,vagrant,irregular,irregular,,July 22-31,,,,,,,,,,,June 8-14,July 22-31
 Carolina Wren,vagrant,irregular,irregular,,August 15-21,,,,,,,,,,,August 15-21,August 15-21
-European Starling,two-passage-migrant,two-passage,,,,,January 1-7,April 8-14,July 8-14,November 22-30,November 22-30,November 22-30,,,,,
+European Starling,single-season,summer,,,,,January 1-7,April 8-14,July 8-14,November 22-30,November 22-30,November 22-30,,,,,
 Gray Catbird,single-season,summer,,May 8-14,September 8-14,November 22-30,,,,,,,,,,,
-Brown Thrasher,two-passage-migrant,two-passage,,,,,April 15-21,April 22-30,July 22-31,September 1-7,September 8-14,September 8-14,,,,,
+Brown Thrasher,single-season,summer,,,,,April 15-21,April 22-30,July 22-31,September 1-7,September 8-14,September 8-14,,,,,
 Sage Thrasher,vagrant,irregular,irregular,,November 22-30,,,,,,,,,,,November 8-14,December 8-14
-Northern Mockingbird,two-passage-migrant,two-passage,,,,,May 8-14,May 22-31,June 1-7,September 22-30,September 22-30,September 22-30,,,,,
+Northern Mockingbird,single-season,spring,,,,,May 8-14,May 22-31,June 1-7,,,,,,,,
 Eastern Bluebird,single-season,summer,,April 22-30,May 22-31,August 15-21,,,,,,,,,,,
 Townsend's Solitaire,single-season,winter,,,,,,,,,,,October 1-7,February 15-21,March 1-7,,
 Varied Thrush,vagrant,irregular,irregular,,December 22-31,,,,,,,,,,,January 8-14,December 22-31
@@ -216,9 +216,9 @@ Veery,single-season,summer,,May 15-21,June 22-30,August 22-31,,,,,,,,,,,
 Gray-cheeked Thrush,two-passage-migrant,two-passage,,,,,May 15-21,May 15-21,May 15-21,September 1-7,September 8-14,October 1-7,,,,,
 Swainson's Thrush,single-season,summer,,May 15-21,September 8-14,September 22-30,,,,,,,,,,,
 Hermit Thrush,single-season,summer,,April 15-21,July 15-21,October 15-21,,,,,,,,,,,
-Wood Thrush,two-passage-migrant,two-passage,,,,,May 15-21,May 15-21,May 15-21,July 1-7,July 1-7,July 1-7,,,,,
+Wood Thrush,single-season,summer,,May 15-21,May 15-21,May 15-21,,,,,,,,,,,
 American Robin,single-season,summer,,April 1-7,April 15-21,November 8-14,,,,,,,,,,,
-Bohemian Waxwing,single-season,winter,,,,,,,,,,,November 1-7,November 22-30,April 8-14,,
+Bohemian Waxwing,single-season,fall,,,,,,,,November 1-7,November 22-30,April 8-14,,,,,
 Cedar Waxwing,single-season,summer,,May 22-31,July 15-21,September 8-14,,,,,,,,,,,
 House Sparrow,vagrant,irregular,irregular,,May 22-31,,,,,,,,,,,March 8-14,October 22-31
 Eurasian Tree Sparrow,two-passage-migrant,two-passage,,,,,March 22-31,April 1-7,April 8-14,October 15-21,October 22-31,November 15-21,,,,,
@@ -226,14 +226,14 @@ American Pipit,two-passage-migrant,two-passage,,,,,May 8-14,May 15-21,May 22-31,
 Common Chaffinch,vagrant,irregular,irregular,,May 1-7,,,,,,,,,,,May 1-7,May 1-7
 Evening Grosbeak,single-season,winter,,,,,,,,,,,October 22-31,November 22-30,June 8-14,,
 Pine Grosbeak,single-season,winter,,,,,,,,,,,October 22-31,March 1-7,March 22-31,,
-House Finch,single-season,summer,,April 1-7,April 1-7,May 1-7,,,,,,,,,,,
+House Finch,single-season,spring,,,,,April 1-7,April 1-7,May 1-7,,,,,,,,
 Purple Finch,resident,year-round,year-round,,,,,,,,,,,,,,
 Cassin's Finch,vagrant,irregular,irregular,,November 22-30,,,,,,,,,,,November 22-30,November 22-30
 Redpoll,single-season,winter,,,,,,,,,,,October 22-31,April 1-7,May 1-7,,
-Red Crossbill,two-passage-migrant,two-passage,,,,,February 1-7,February 22-28,March 1-7,June 8-14,October 22-31,December 8-14,,,,,
+Red Crossbill,single-season,summer,,,,,February 1-7,February 22-28,March 1-7,June 8-14,October 22-31,December 8-14,,,,,
 White-winged Crossbill,single-season,winter,,,,,,,,,,,October 15-21,November 1-7,March 8-14,,
 Pine Siskin,resident,year-round,year-round,,,,,,,,,,,,,,
-American Goldfinch,single-season,winter,,,,,,,,,,,October 22-31,February 22-28,September 8-14,,
+American Goldfinch,resident,year-round,year-round,,,,,,,,,,,,,,
 Lapland Longspur,two-passage-migrant,two-passage,,,,,May 1-7,May 1-7,May 1-7,September 15-21,October 1-7,November 8-14,,,,,
 Chestnut-collared Longspur,vagrant,irregular,irregular,,June 1-7,,,,,,,,,,,June 1-7,August 22-31
 Smith's Longspur,vagrant,irregular,irregular,,April 22-30,,,,,,,,,,,April 22-30,September 15-21
@@ -243,17 +243,17 @@ Grasshopper Sparrow,vagrant,irregular,irregular,,May 22-31,,,,,,,,,,,May 8-14,Ju
 Chipping Sparrow,single-season,summer,,April 22-30,May 15-21,September 8-14,,,,,,,,,,,
 Clay-colored Sparrow,two-passage-migrant,two-passage,,,,,May 8-14,May 15-21,June 15-21,September 15-21,October 1-7,October 8-14,,,,,
 Field Sparrow,vagrant,irregular,irregular,,March 15-21,,,,,,,,,,,March 15-21,December 15-21
-Lark Sparrow,two-passage-migrant,two-passage,,,,,May 15-21,May 15-21,May 15-21,November 15-21,November 15-21,November 15-21,,,,,
+Lark Sparrow,single-season,spring,,,,,May 15-21,May 15-21,May 15-21,,,,,,,,
 Lark Bunting,vagrant,irregular,irregular,,June 1-7,,,,,,,,,,,May 15-21,October 8-14
 American Tree Sparrow,two-passage-migrant,two-passage,,,,,April 1-7,April 15-21,May 8-14,October 1-7,October 15-21,November 1-7,,,,,
 Fox Sparrow,two-passage-migrant,two-passage,,,,,April 1-7,April 15-21,May 1-7,September 22-30,October 8-14,November 8-14,,,,,
 Dark-eyed Junco,single-season,winter,,,,,,,,,,,September 8-14,April 15-21,May 8-14,,
 White-crowned Sparrow,two-passage-migrant,two-passage,,,,,May 8-14,May 15-21,May 22-31,September 15-21,October 1-7,October 22-31,,,,,
 Golden-crowned Sparrow,vagrant,irregular,irregular,,May 1-7,,,,,,,,,,,April 22-30,May 1-7
-Harris's Sparrow,single-season,summer,,September 22-30,October 8-14,October 22-31,,,,,,,,,,,
+Harris's Sparrow,single-season,fall,,,,,,,,September 22-30,October 8-14,October 22-31,,,,,
 White-throated Sparrow,single-season,summer,,April 15-21,September 22-30,October 22-31,,,,,,,,,,,
 Vesper Sparrow,two-passage-migrant,two-passage,,,,,April 15-21,May 8-14,June 1-7,August 8-14,August 8-14,August 8-14,,,,,
-LeConte's Sparrow,two-passage-migrant,two-passage,,,,,May 1-7,May 1-7,May 1-7,September 22-30,October 1-7,October 1-7,,,,,
+LeConte's Sparrow,single-season,fall,,,,,,,,September 22-30,October 1-7,October 1-7,,,,,
 Nelson's Sparrow,vagrant,irregular,irregular,,October 8-14,,,,,,,,,,,October 8-14,October 8-14
 Savannah Sparrow,two-passage-migrant,two-passage,,,,,April 22-30,May 15-21,June 1-7,August 22-31,September 22-30,October 15-21,,,,,
 Henslow's Sparrow,vagrant,irregular,irregular,,May 1-7,,,,,,,,,,,May 1-7,May 1-7
@@ -269,18 +269,18 @@ Bobolink,single-season,summer,,May 8-14,May 22-31,June 22-30,,,,,,,,,,,
 Western Meadowlark,two-passage-migrant,two-passage,,,,,March 22-31,April 1-7,April 15-21,October 15-21,October 15-21,November 1-7,,,,,
 Eastern Meadowlark,vagrant,irregular,irregular,,April 15-21,,,,,,,,,,,April 8-14,June 1-7
 Orchard Oriole,vagrant,irregular,irregular,,June 1-7,,,,,,,,,,,May 15-21,June 1-7
-Baltimore Oriole,two-passage-migrant,two-passage,,,,,May 8-14,May 15-21,June 15-21,July 22-31,August 8-14,August 15-21,,,,,
-Red-winged Blackbird,two-passage-migrant,two-passage,,,,,April 1-7,May 8-14,August 8-14,November 22-30,November 22-30,November 22-30,,,,,
-Brown-headed Cowbird,single-season,summer,,April 8-14,April 15-21,June 1-7,,,,,,,,,,,
+Baltimore Oriole,single-season,summer,,,,,May 8-14,May 15-21,June 15-21,July 22-31,August 8-14,August 15-21,,,,,
+Red-winged Blackbird,single-season,summer,,,,,April 1-7,May 8-14,August 8-14,November 22-30,November 22-30,November 22-30,,,,,
+Brown-headed Cowbird,single-season,spring,,,,,April 8-14,April 15-21,June 1-7,,,,,,,,
 Rusty Blackbird,two-passage-migrant,two-passage,,,,,April 1-7,April 22-30,May 15-21,September 15-21,October 15-21,October 22-31,,,,,
 Brewer's Blackbird,single-season,summer,,April 15-21,May 1-7,May 22-31,,,,,,,,,,,
-Common Grackle,two-passage-migrant,two-passage,,,,,April 1-7,April 15-21,July 1-7,October 15-21,October 15-21,October 15-21,,,,,
+Common Grackle,single-season,summer,,,,,April 1-7,April 15-21,July 1-7,October 15-21,October 15-21,October 15-21,,,,,
 Ovenbird,single-season,summer,,May 8-14,June 8-14,September 8-14,,,,,,,,,,,
 Northern Waterthrush,single-season,summer,,May 8-14,May 15-21,September 8-14,,,,,,,,,,,
 Golden-winged Warbler,single-season,summer,,May 22-31,May 22-31,May 22-31,,,,,,,,,,,
 Blue-winged Warbler,vagrant,irregular,irregular,,May 22-31,,,,,,,,,,,,
 Black-and-white Warbler,single-season,summer,,May 8-14,May 22-31,September 8-14,,,,,,,,,,,
-Tennessee Warbler,single-season,summer,,May 15-21,August 22-31,September 22-30,,,,,,,,,,,
+Tennessee Warbler,single-season,fall,,,,,,,,May 15-21,August 22-31,September 22-30,,,,,
 Orange-crowned Warbler,two-passage-migrant,two-passage,,,,,May 8-14,May 15-21,May 22-31,September 15-21,September 22-30,October 8-14,,,,,
 Nashville Warbler,single-season,summer,,May 8-14,June 22-30,September 8-14,,,,,,,,,,,
 Connecticut Warbler,single-season,summer,,July 1-7,July 1-7,July 1-7,,,,,,,,,,,

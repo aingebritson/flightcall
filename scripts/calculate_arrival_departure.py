@@ -318,6 +318,19 @@ def calculate_timing_single_season_winter(species_name, frequencies, category, p
     }
 
 
+def calculate_timing_one_visit(species_name, frequencies, category, pattern_type, valleys):
+    """
+    Bird with one visit a year, mainly in spring or mainly in fall (1 valley).
+
+    Uses the same field names as a bird with two visits, for its one season:
+    spring_* or fall_*.
+    """
+    timing = calculate_timing_single_season_summer(
+        species_name, frequencies, category, pattern_type, valleys)
+    return {f'{pattern_type}_{key}' if key in ('arrival', 'peak', 'departure') else key: value
+            for key, value in timing.items()}
+
+
 def calculate_migration_timing(species_name, frequencies, category, pattern_type, flags, valleys):
     """Calculate arrival/departure timing based on species pattern type using valley detection"""
 
@@ -329,13 +342,17 @@ def calculate_migration_timing(species_name, frequencies, category, pattern_type
     if pattern_type == 'irregular':
         return calculate_timing_irregular(species_name, frequencies, category, pattern_type)
 
-    # Two-passage migrants
-    if pattern_type == 'two-passage':
+    # Two visits a year, whether the bird is labeled a passage, summer or winter bird
+    if pattern_type in ('two-passage', 'summer', 'winter') and len(valleys) > 1:
         # Check if this is a three-valley migrant (winter-summer-winter pattern)
         if len(valleys) == 3:
             return calculate_timing_three_valley_migrant(species_name, frequencies, category, pattern_type, valleys)
         else:
             return calculate_timing_two_passage(species_name, frequencies, category, pattern_type, valleys)
+
+    # One visit a year
+    if pattern_type in ('spring', 'fall'):
+        return calculate_timing_one_visit(species_name, frequencies, category, pattern_type, valleys)
 
     # Single-season summer migrants
     if pattern_type == 'summer':
