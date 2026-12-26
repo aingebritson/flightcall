@@ -9,9 +9,9 @@ including single-word species names shorter than 6 characters.
 import sys
 from pathlib import Path
 
-# Add parent directory to path to import merge_to_json
+# Add scripts directory to path for imports
 sys.path.insert(0, str(Path(__file__).parent))
-from merge_to_json import generate_species_code
+from utils.species_codes import generate_species_code
 
 
 def test_single_word_short_names():

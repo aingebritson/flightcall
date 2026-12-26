@@ -33,7 +33,7 @@ from hotspot_guide.output import (
     write_common_species_index,
     write_metadata,
 )
-from hotspot_guide.output.json_writer import build_species_code_map
+from utils.species_codes import region_species_codes
 
 # Set up logging
 logging.basicConfig(
@@ -92,11 +92,12 @@ def main():
     species_guides = calculate_occurrence_rates(hotspot_data, species_detections)
     logger.info(f"  Calculated rates for {len(species_guides)} species")
 
-    # Generate species codes for all species
+    # Look up species codes in the region's registry (shared with the species
+    # pipeline, so species pages and hotspot files agree on every code)
     logger.info("")
-    logger.info("Generating species codes...")
-    code_map = build_species_code_map(list(species_guides.keys()))
-    logger.info(f"  Generated {len(code_map)} species codes")
+    logger.info("Loading species codes...")
+    code_map = region_species_codes(OUTPUT_DIR.parent, species_guides.keys())
+    logger.info(f"  {len(code_map)} species codes in registry")
 
     # Step 4: Generate output files
     logger.info("")

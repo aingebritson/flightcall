@@ -77,6 +77,8 @@ python3 scripts/build_app_data.py [region_name]
 ├── scripts/                     # Data processing pipeline
 │   ├── new_county.py           # Scaffold a new county (config + manifest + app dir)
 │   ├── sync_counties.py        # Propagate the shared app to all county dirs
+│   ├── sync_species_codes.py   # Apply each region's species code registry to existing data
+│   ├── run_tests.py            # Run all test suites (includes live data checks)
 │   ├── run_all.py              # Run all pipelines for a region in one shot
 │   ├── run_pipeline.py         # Run species data pipeline
 │   ├── parse_ebird_data.py     # Step 1: Parse eBird barchart file
@@ -100,6 +102,7 @@ python3 scripts/build_app_data.py [region_name]
 ├── regions/                     # Region-specific data
 │   └── [region_name]/          # e.g., washtenaw/
 │       ├── ebird_*.txt         # Input: eBird barchart file
+│       ├── species_codes.json  # Species name -> code registry (shared by all pipelines)
 │       ├── [region]_species_data.json  # Output: Final species JSON
 │       ├── intermediate/       # Processing intermediate files
 │       └── hotspots/
@@ -268,8 +271,18 @@ python3 scripts/build_app_data.py --check      # report out-of-date files
 
 **5. merge_to_json.py**
 - Merges all data into final JSON
-- Generates unique 6-letter species codes
+- Assigns unique 6-character species codes from the region's registry (see below)
 - Structures timing by category
+
+### Species Codes
+
+The app joins species data and hotspot data by species code, so each bird must have the same code in every file. `regions/[region]/species_codes.json` maps common name to code. Both the species pipeline and the hotspot guide pipeline read it and add new species to it; existing entries never change, so `species.html?code=...` links stay valid. Commit it with the other pipeline outputs.
+
+```bash
+python3 scripts/sync_species_codes.py --check   # report files with codes that differ from the registry
+python3 scripts/sync_species_codes.py           # rewrite them by common name (no EBD needed)
+python3 scripts/run_tests.py                    # includes a code check across all live counties
+```
 
 ### Output Files
 

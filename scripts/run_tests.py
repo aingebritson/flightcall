@@ -79,6 +79,10 @@ def main():
             'description': 'Species Code Generation Tests'
         },
         {
+            'file': 'test_species_code_consistency.py',
+            'description': 'Species Code Consistency Tests (live county data)'
+        },
+        {
             'file': 'utils/test_valley_detection.py',
             'description': 'Valley Detection Algorithm Tests'
         },

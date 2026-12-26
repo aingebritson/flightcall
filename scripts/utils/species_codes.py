@@ -3,9 +3,22 @@ Species code generation utilities.
 
 Generates 6-letter eBird-style species codes from common names.
 Used by both the phenology pipeline and hotspot guide pipeline.
+
+Several names share a base code ("American Goldfinch" and "American
+Golden-Plover" are both "amegol"), and which bird gets which fallback depends
+on the codes already taken. The two pipelines see different species lists, so
+they must not assign codes independently. Each region therefore has one
+registry, regions/<region>/species_codes.json, mapping common name -> code.
+Pipelines get their codes from region_species_codes(), never by calling
+generate_species_code() directly.
 """
 
+import json
 import re
+from pathlib import Path
+from typing import Dict, Iterable
+
+REGISTRY_FILENAME = "species_codes.json"
 
 
 def generate_species_code(species_name: str, existing_codes: set = None) -> str:
@@ -80,3 +93,49 @@ def generate_species_code(species_name: str, existing_codes: set = None) -> str:
     while f"{base_code[:5]}{i}" in existing_codes:
         i += 1
     return f"{base_code[:5]}{i}"
+
+
+def assign_species_codes(names: Iterable[str], known: Dict[str, str] = None) -> Dict[str, str]:
+    """
+    Extend a name -> code mapping to cover every given name.
+
+    Names already in `known` keep their code. New names are assigned in sorted
+    order and never take a code that is already in use.
+    """
+    codes = dict(known or {})
+    used = set(codes.values())
+    for name in sorted(set(names) - set(codes)):
+        codes[name] = generate_species_code(name, used)
+        used.add(codes[name])
+    return codes
+
+
+def load_code_registry(region_path: Path) -> Dict[str, str]:
+    """Load a region's name -> code registry (empty if it has none yet)."""
+    path = Path(region_path) / REGISTRY_FILENAME
+    if not path.exists():
+        return {}
+    codes = json.loads(path.read_text(encoding='utf-8'))
+    if len(set(codes.values())) != len(codes):
+        raise ValueError(f"Duplicate species codes in {path}")
+    return codes
+
+
+def save_code_registry(region_path: Path, codes: Dict[str, str]) -> None:
+    """Write a region's name -> code registry, sorted by name."""
+    path = Path(region_path) / REGISTRY_FILENAME
+    path.write_text(json.dumps(codes, indent=2, sort_keys=True) + "\n", encoding='utf-8')
+
+
+def region_species_codes(region_path: Path, names: Iterable[str]) -> Dict[str, str]:
+    """
+    Get the region's name -> code mapping, registering any new names.
+
+    The registry is append-only: once a species has a code in a region it keeps
+    it, whichever pipeline runs first and whatever species are added later.
+    """
+    known = load_code_registry(region_path)
+    codes = assign_species_codes(names, known)
+    if codes != known:
+        save_code_registry(region_path, codes)
+    return codes
