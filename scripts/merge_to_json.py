@@ -17,7 +17,7 @@ from utils.validation import (
     validate_file_exists,
     validate_region_name
 )
-from utils.species_codes import generate_species_code
+from utils.species_codes import region_species_codes
 
 
 def normalize_category(category):
@@ -203,7 +203,10 @@ def main():
     # Merge all data
     print("\nMerging data...")
     species_list = []
-    existing_codes = set()
+    species_codes = region_species_codes(
+        region_path,
+        [n for n in frequency_data if n in classification_data and n in timing_data]
+    )
 
     for species_name in sorted(frequency_data.keys()):
         # Skip if missing classification or timing data
@@ -213,10 +216,6 @@ def main():
 
         classification = classification_data[species_name]
         timing_info = timing_data[species_name]
-
-        # Generate unique code
-        code = generate_species_code(species_name, existing_codes)
-        existing_codes.add(code)
 
         timing = build_timing(
             timing_info['pattern_type'],
@@ -234,7 +233,7 @@ def main():
 
         species_obj = {
             'name': species_name,
-            'code': code,
+            'code': species_codes[species_name],
             'category': classification['category'],
             'flags': classification['flags'],
             'timing': timing,
