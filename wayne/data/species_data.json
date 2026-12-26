@@ -2580,19 +2580,14 @@
   {
     "name": "Black-crowned Night Heron",
     "code": "blaher",
-    "category": "vagrant",
+    "category": "single-season",
     "flags": [
-      "two_valleys_same_season"
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
+      "arrival": "April 8-14",
       "peak": "August 1-7",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "departure": "November 22-30"
     },
     "weekly_frequency": [
       0.0084986,
@@ -8688,14 +8683,13 @@
   {
     "name": "Great Horned Owl",
     "code": "greowl",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "July 15-21",
-      "winter_peak": "December 22-31",
-      "winter_departure": "May 15-21"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0203966,
@@ -15776,19 +15770,14 @@
   {
     "name": "Red-headed Woodpecker",
     "code": "rewood",
-    "category": "vagrant",
+    "category": "single-season",
     "flags": [
-      "three_valleys_irregular"
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
+      "arrival": "April 22-30",
       "peak": "May 8-14",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "departure": "September 22-30"
     },
     "weekly_frequency": [
       0.0050992,
@@ -16488,17 +16477,13 @@
   {
     "name": "Ring-necked Pheasant",
     "code": "rinphe",
-    "category": "two-passage-migrant",
+    "category": "resident",
     "flags": [
-      "three_valley_migrant"
+      "three_valley_migrant",
+      "non_migratory"
     ],
     "timing": {
-      "spring_arrival": "February 22-28",
-      "spring_peak": "May 22-31",
-      "spring_departure": "August 8-14",
-      "fall_arrival": "September 22-30",
-      "fall_peak": "September 22-30",
-      "fall_departure": "October 22-31"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.007932,

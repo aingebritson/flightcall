@@ -1778,14 +1778,13 @@
   {
     "name": "Barred Owl",
     "code": "barowl",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "August 22-31",
-      "winter_peak": "May 8-14",
-      "winter_departure": "July 15-21"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.010039,
@@ -6774,17 +6773,13 @@
   {
     "name": "Eastern Screech-Owl",
     "code": "easowl",
-    "category": "two-passage-migrant",
+    "category": "resident",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "non_migratory"
     ],
     "timing": {
-      "spring_arrival": "December 8-14",
-      "spring_peak": "December 15-21",
-      "spring_departure": "January 8-14",
-      "fall_arrival": "August 8-14",
-      "fall_peak": "September 1-7",
-      "fall_departure": "September 1-7"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0145008,
@@ -7089,19 +7084,13 @@
   {
     "name": "Eurasian Collared-Dove",
     "code": "eurdov",
-    "category": "vagrant",
+    "category": "resident",
     "flags": [
-      "many_valleys"
+      "many_valleys",
+      "non_migratory"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "July 8-14",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0050195,
@@ -8698,14 +8687,13 @@
   {
     "name": "Great Horned Owl",
     "code": "greowl",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "August 1-7",
-      "winter_peak": "October 1-7",
-      "winter_departure": "June 1-7"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0122699,
@@ -8887,19 +8875,18 @@
   {
     "name": "Greater Yellowlegs",
     "code": "greyel",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "March 15-21",
-      "peak": "April 22-30",
-      "last_appears": "November 15-21",
-      "years_present": 10,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "April 1-7",
+      "spring_peak": "April 22-30",
+      "spring_departure": "May 8-14",
+      "fall_arrival": "October 15-21",
+      "fall_peak": "November 1-7",
+      "fall_departure": "November 1-7"
     },
     "weekly_frequency": [
       0.0,
@@ -9539,19 +9526,16 @@
   {
     "name": "Hooded Merganser",
     "code": "hoomer",
-    "category": "vagrant",
+    "category": "single-season",
     "flags": [
-      "three_valleys_irregular"
+      "overwintering",
+      "two_summer_valleys_merged",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "November 15-21",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "winter_arrival": "October 22-31",
+      "winter_peak": "November 15-21",
+      "winter_departure": "April 22-30"
     },
     "weekly_frequency": [
       0.0635806,
@@ -11361,19 +11345,18 @@
   {
     "name": "Little Gull",
     "code": "litgul",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "March 1-7",
-      "peak": "November 15-21",
-      "last_appears": "November 22-30",
-      "years_present": 7,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "March 1-7",
+      "spring_peak": "March 1-7",
+      "spring_departure": "March 15-21",
+      "fall_arrival": "October 22-31",
+      "fall_peak": "November 15-21",
+      "fall_departure": "November 22-30"
     },
     "weekly_frequency": [
       0.0,
@@ -16649,12 +16632,12 @@
   {
     "name": "Ring-necked Pheasant",
     "code": "rinphe",
-    "category": "single-season",
-    "flags": [],
+    "category": "resident",
+    "flags": [
+      "non_migratory"
+    ],
     "timing": {
-      "arrival": "April 15-21",
-      "peak": "April 22-30",
-      "departure": "May 1-7"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0005577,
@@ -21205,19 +21188,18 @@
   {
     "name": "White-throated Sparrow",
     "code": "whspar",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "May 1-7",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "April 8-14",
+      "spring_peak": "May 1-7",
+      "spring_departure": "May 15-21",
+      "fall_arrival": "September 15-21",
+      "fall_peak": "October 8-14",
+      "fall_departure": "November 22-30"
     },
     "weekly_frequency": [
       0.0390407,

@@ -1601,19 +1601,13 @@
   {
     "name": "Barred Owl",
     "code": "barowl",
-    "category": "vagrant",
+    "category": "resident",
     "flags": [
-      "two_valleys_same_season"
+      "two_valleys_same_season",
+      "non_migratory"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "April 22-30",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0089474,
@@ -6434,19 +6428,13 @@
   {
     "name": "Eastern Screech-Owl",
     "code": "easowl",
-    "category": "vagrant",
+    "category": "resident",
     "flags": [
-      "two_valleys_close"
+      "two_valleys_close",
+      "non_migratory"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "May 1-7",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0131579,
@@ -8110,14 +8098,13 @@
   {
     "name": "Great Horned Owl",
     "code": "greowl",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "August 1-7",
-      "winter_peak": "April 15-21",
-      "winter_departure": "June 8-14"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0157895,
@@ -14338,12 +14325,12 @@
   {
     "name": "Ring-necked Pheasant",
     "code": "rinphe",
-    "category": "single-season",
-    "flags": [],
+    "category": "resident",
+    "flags": [
+      "non_migratory"
+    ],
     "timing": {
-      "arrival": "March 22-31",
-      "peak": "May 22-31",
-      "departure": "June 1-7"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0015,
@@ -18759,19 +18746,18 @@
   {
     "name": "Wilson's Snipe",
     "code": "wilsni",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "March 8-14",
-      "peak": "October 15-21",
-      "last_appears": "November 15-21",
-      "years_present": 10,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "March 15-21",
+      "spring_peak": "April 8-14",
+      "spring_departure": "April 22-30",
+      "fall_arrival": "September 15-21",
+      "fall_peak": "October 15-21",
+      "fall_departure": "November 8-14"
     },
     "weekly_frequency": [
       0.0,
