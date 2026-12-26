@@ -1,0 +1,105 @@
+{
+  "species": {
+    "common_name": "Northern Bobwhite",
+    "code": "norbob",
+    "scientific_name": "Colinus virginianus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0012,
+    "total_detections": 11,
+    "total_checklists_with_species": 11,
+    "total_checklists_countywide": 9040,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 11,
+    "highest_occurrence_rate": 0.0127
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L3794053",
+      "name": "Ives Road Fen Preserve",
+      "coordinates": {
+        "latitude": 41.9493411,
+        "longitude": -83.9465493
+      },
+      "occurrence": {
+        "rate": 0.0127,
+        "lift": 10.47,
+        "detection_count": 10,
+        "total_checklists": 785,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.1,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0122,
+        "summer": 0.0142,
+        "fall": 0.0142,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0213,
+        "6": 0.0162,
+        "7": 0.0119,
+        "8": 0.025,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L24842404",
+      "name": "Mills-Macon Highway fields",
+      "coordinates": {
+        "latitude": 42.0459195,
+        "longitude": -83.850954
+      },
+      "occurrence": {
+        "rate": 0.0041,
+        "lift": 3.38,
+        "detection_count": 1,
+        "total_checklists": 243,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 4.0,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0147,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0625,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:54:34.015439Z",
+    "data_version": "Dec-2025"
+  }
+}

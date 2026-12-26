@@ -1,0 +1,105 @@
+{
+  "species": {
+    "common_name": "Whooping Crane",
+    "code": "whocra",
+    "scientific_name": "Grus americana"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0098,
+    "total_detections": 89,
+    "total_checklists_with_species": 89,
+    "total_checklists_countywide": 9040,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 89,
+    "highest_occurrence_rate": 0.0883
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1321348",
+      "name": "Schoonover WPA",
+      "coordinates": {
+        "latitude": 41.8087486,
+        "longitude": -84.2113638
+      },
+      "occurrence": {
+        "rate": 0.0883,
+        "lift": 8.97,
+        "detection_count": 88,
+        "total_checklists": 997,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0317,
+        "summer": 0.2166,
+        "fall": 0.1485,
+        "winter": 0.0377
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0278,
+        "4": 0.0567,
+        "5": 0.0,
+        "6": 0.2717,
+        "7": 0.1385,
+        "8": 0.1835,
+        "9": 0.0244,
+        "10": 0.1364,
+        "11": 0.2,
+        "12": 0.2222
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L1317035",
+      "name": "Morenci Sewage Ponds",
+      "coordinates": {
+        "latitude": 41.7334686,
+        "longitude": -84.2296028
+      },
+      "occurrence": {
+        "rate": 0.0013,
+        "lift": 0.13,
+        "detection_count": 1,
+        "total_checklists": 793,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0028,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0093,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:54:34.065464Z",
+    "data_version": "Dec-2025"
+  }
+}

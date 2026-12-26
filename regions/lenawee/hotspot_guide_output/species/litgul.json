@@ -1,0 +1,99 @@
+{
+  "species": {
+    "common_name": "Little Gull",
+    "code": "litgul",
+    "scientific_name": "Hydrocoloeus minutus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0037,
+    "total_detections": 33,
+    "total_checklists_with_species": 33,
+    "total_checklists_countywide": 9040,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 33,
+    "highest_occurrence_rate": 0.3049
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L2401110",
+      "name": "Wampler's Lake (Lenawee Co.)",
+      "coordinates": {
+        "latitude": 42.0712138,
+        "longitude": -84.170208
+      },
+      "occurrence": {
+        "rate": 0.3049,
+        "lift": 83.52,
+        "detection_count": 25,
+        "total_checklists": 82,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.4545,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "2": 0.0,
+        "3": 0.5435,
+        "4": 0.0,
+        "5": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L3131950",
+      "name": "W. J. Hayes SP",
+      "coordinates": {
+        "latitude": 42.0652244,
+        "longitude": -84.1430426
+      },
+      "occurrence": {
+        "rate": 0.0282,
+        "lift": 7.72,
+        "detection_count": 8,
+        "total_checklists": 284,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0851,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.125,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:54:34.066769Z",
+    "data_version": "Dec-2025"
+  }
+}

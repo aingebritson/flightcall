@@ -1,0 +1,137 @@
+{
+  "species": {
+    "common_name": "Summer Tanager",
+    "code": "sumtan",
+    "scientific_name": "Piranga rubra"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0024,
+    "total_detections": 22,
+    "total_checklists_with_species": 22,
+    "total_checklists_countywide": 9040,
+    "hotspots_detected": 3
+  },
+  "summary": {
+    "total_hotspots_detected": 3,
+    "total_detections": 22,
+    "highest_occurrence_rate": 0.0712
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L11819872",
+      "name": "Medina Park",
+      "coordinates": {
+        "latitude": 41.8014869,
+        "longitude": -84.2478848
+      },
+      "occurrence": {
+        "rate": 0.0712,
+        "lift": 29.25,
+        "detection_count": 20,
+        "total_checklists": 281,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.1,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0112,
+        "summer": 0.3396,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0147,
+        "5": 0.0149,
+        "6": 0.2,
+        "7": 0.5217,
+        "8": 0.0,
+        "9": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L7327702",
+      "name": "Tecumseh Park",
+      "coordinates": {
+        "latitude": 41.999315,
+        "longitude": -83.958666
+      },
+      "occurrence": {
+        "rate": 0.0204,
+        "lift": 8.39,
+        "detection_count": 1,
+        "total_checklists": 49,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0667,
+        "fall": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.2,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L1158669",
+      "name": "Lake Hudson SRA",
+      "coordinates": {
+        "latitude": 41.8281304,
+        "longitude": -84.249773
+      },
+      "occurrence": {
+        "rate": 0.0006,
+        "lift": 0.23,
+        "detection_count": 1,
+        "total_checklists": 1750,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0009,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0026,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:54:34.069217Z",
+    "data_version": "Dec-2025"
+  }
+}

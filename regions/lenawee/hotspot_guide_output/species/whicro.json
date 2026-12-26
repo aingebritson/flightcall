@@ -1,0 +1,137 @@
+{
+  "species": {
+    "common_name": "White-winged Crossbill",
+    "code": "whicro",
+    "scientific_name": "Loxia leucoptera"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.001,
+    "total_detections": 9,
+    "total_checklists_with_species": 9,
+    "total_checklists_countywide": 9040,
+    "hotspots_detected": 3
+  },
+  "summary": {
+    "total_hotspots_detected": 3,
+    "total_detections": 9,
+    "highest_occurrence_rate": 0.0761
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1398961",
+      "name": "Brookside Cemetery",
+      "coordinates": {
+        "latitude": 42.0117488,
+        "longitude": -83.9530513
+      },
+      "occurrence": {
+        "rate": 0.0761,
+        "lift": 76.43,
+        "detection_count": 7,
+        "total_checklists": 92,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 15.9,
+        "max_count": 30
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.0,
+        "winter": 0.1273
+      },
+      "monthly": {
+        "1": 0.05,
+        "2": 0.3333,
+        "3": 0.0,
+        "4": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L2340386",
+      "name": "Taylor Road Wilderness Park",
+      "coordinates": {
+        "latitude": 42.0456596,
+        "longitude": -84.0295744
+      },
+      "occurrence": {
+        "rate": 0.012,
+        "lift": 12.1,
+        "detection_count": 1,
+        "total_checklists": 83,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0526
+      },
+      "monthly": {
+        "1": 0.1429,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L492239",
+      "name": "Hidden Lake Gardens",
+      "coordinates": {
+        "latitude": 42.0260888,
+        "longitude": -84.1102982
+      },
+      "occurrence": {
+        "rate": 0.0027,
+        "lift": 2.69,
+        "detection_count": 1,
+        "total_checklists": 373,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0172
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0435
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:54:34.043575Z",
+    "data_version": "Dec-2025"
+  }
+}

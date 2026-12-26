@@ -1,0 +1,145 @@
+{
+  "species": {
+    "common_name": "Dunlin",
+    "code": "dunlin",
+    "scientific_name": "Calidris alpina"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.005,
+    "total_detections": 45,
+    "total_checklists_with_species": 45,
+    "total_checklists_countywide": 9040,
+    "hotspots_detected": 3
+  },
+  "summary": {
+    "total_hotspots_detected": 3,
+    "total_detections": 45,
+    "highest_occurrence_rate": 0.0416
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1317035",
+      "name": "Morenci Sewage Ponds",
+      "coordinates": {
+        "latitude": 41.7334686,
+        "longitude": -84.2296028
+      },
+      "occurrence": {
+        "rate": 0.0416,
+        "lift": 8.36,
+        "detection_count": 33,
+        "total_checklists": 793,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 10.7,
+        "max_count": 60
+      },
+      "seasonal": {
+        "spring": 0.0618,
+        "summer": 0.0,
+        "fall": 0.0424,
+        "winter": 0.0068
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0556,
+        "5": 0.2192,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0328,
+        "11": 0.1081,
+        "12": 0.0233
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L1321348",
+      "name": "Schoonover WPA",
+      "coordinates": {
+        "latitude": 41.8087486,
+        "longitude": -84.2113638
+      },
+      "occurrence": {
+        "rate": 0.009,
+        "lift": 1.81,
+        "detection_count": 9,
+        "total_checklists": 997,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 29.7,
+        "max_count": 100
+      },
+      "seasonal": {
+        "spring": 0.004,
+        "summer": 0.0,
+        "fall": 0.0306,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0142,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0455,
+        "11": 0.1429,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L1158669",
+      "name": "Lake Hudson SRA",
+      "coordinates": {
+        "latitude": 41.8281304,
+        "longitude": -84.249773
+      },
+      "occurrence": {
+        "rate": 0.0017,
+        "lift": 0.34,
+        "detection_count": 3,
+        "total_checklists": 1750,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 11.7,
+        "max_count": 33
+      },
+      "seasonal": {
+        "spring": 0.0009,
+        "summer": 0.0,
+        "fall": 0.0072,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0027,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0141,
+        "11": 0.0179,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:54:34.042020Z",
+    "data_version": "Dec-2025"
+  }
+}

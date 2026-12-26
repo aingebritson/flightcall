@@ -1,0 +1,817 @@
+{
+  "species": {
+    "common_name": "Bank Swallow",
+    "code": "banswa",
+    "scientific_name": "Riparia riparia"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0343,
+    "total_detections": 310,
+    "total_checklists_with_species": 310,
+    "total_checklists_countywide": 9040,
+    "hotspots_detected": 21
+  },
+  "summary": {
+    "total_hotspots_detected": 21,
+    "total_detections": 310,
+    "highest_occurrence_rate": 0.1212
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L10296027",
+      "name": "Water Wheel Reserve",
+      "coordinates": {
+        "latitude": 42.0771849,
+        "longitude": -83.9783725
+      },
+      "occurrence": {
+        "rate": 0.1212,
+        "lift": 3.53,
+        "detection_count": 4,
+        "total_checklists": 33,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 10.0,
+        "max_count": 10
+      },
+      "seasonal": {
+        "spring": 0.1818,
+        "winter": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "5": 0.2353,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L1317035",
+      "name": "Morenci Sewage Ponds",
+      "coordinates": {
+        "latitude": 41.7334686,
+        "longitude": -84.2296028
+      },
+      "occurrence": {
+        "rate": 0.1135,
+        "lift": 3.31,
+        "detection_count": 90,
+        "total_checklists": 793,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 15.1,
+        "max_count": 213
+      },
+      "seasonal": {
+        "spring": 0.1152,
+        "summer": 0.5273,
+        "fall": 0.0847,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0556,
+        "5": 0.4795,
+        "6": 0.25,
+        "7": 0.8148,
+        "8": 0.3137,
+        "9": 0.08,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L3794053",
+      "name": "Ives Road Fen Preserve",
+      "coordinates": {
+        "latitude": 41.9493411,
+        "longitude": -83.9465493
+      },
+      "occurrence": {
+        "rate": 0.0917,
+        "lift": 2.67,
+        "detection_count": 72,
+        "total_checklists": 785,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.8,
+        "max_count": 15
+      },
+      "seasonal": {
+        "spring": 0.1138,
+        "summer": 0.1133,
+        "fall": 0.0284,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.1013,
+        "5": 0.1418,
+        "6": 0.1027,
+        "7": 0.125,
+        "8": 0.05,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 4,
+      "locality_id": "L1602351",
+      "name": "Goose Creek Grasslands Sanctuary",
+      "coordinates": {
+        "latitude": 42.0609082,
+        "longitude": -84.3235597
+      },
+      "occurrence": {
+        "rate": 0.0714,
+        "lift": 2.08,
+        "detection_count": 9,
+        "total_checklists": 126,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.4,
+        "max_count": 12
+      },
+      "seasonal": {
+        "spring": 0.0652,
+        "summer": 0.1053,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.1111,
+        "6": 0.1163,
+        "7": 0.0714,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 5,
+      "locality_id": "L1321348",
+      "name": "Schoonover WPA",
+      "coordinates": {
+        "latitude": 41.8087486,
+        "longitude": -84.2113638
+      },
+      "occurrence": {
+        "rate": 0.0612,
+        "lift": 1.78,
+        "detection_count": 61,
+        "total_checklists": 997,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 10.5,
+        "max_count": 103
+      },
+      "seasonal": {
+        "spring": 0.0317,
+        "summer": 0.1146,
+        "fall": 0.1179,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0496,
+        "5": 0.1184,
+        "6": 0.0543,
+        "7": 0.2,
+        "8": 0.211,
+        "9": 0.0976,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 6,
+      "locality_id": "L11062118",
+      "name": "Allen Lake",
+      "coordinates": {
+        "latitude": 42.0600865,
+        "longitude": -84.1829307
+      },
+      "occurrence": {
+        "rate": 0.05,
+        "lift": 1.46,
+        "detection_count": 1,
+        "total_checklists": 20,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.2,
+        "fall": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "6": 0.25,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 7,
+      "locality_id": "L2298631",
+      "name": "Trestle Park",
+      "coordinates": {
+        "latitude": 41.9056202,
+        "longitude": -84.0357644
+      },
+      "occurrence": {
+        "rate": 0.0337,
+        "lift": 0.98,
+        "detection_count": 3,
+        "total_checklists": 89,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.7,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.0682,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.2,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 8,
+      "locality_id": "L492243",
+      "name": "Onsted SGA",
+      "coordinates": {
+        "latitude": 42.0505673,
+        "longitude": -84.254837
+      },
+      "occurrence": {
+        "rate": 0.0255,
+        "lift": 0.74,
+        "detection_count": 6,
+        "total_checklists": 235,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.5,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.0272,
+        "summer": 0.0625,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0213,
+        "5": 0.0417,
+        "6": 0.0455,
+        "7": 0.1,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 9,
+      "locality_id": "L1158669",
+      "name": "Lake Hudson SRA",
+      "coordinates": {
+        "latitude": 41.8281304,
+        "longitude": -84.249773
+      },
+      "occurrence": {
+        "rate": 0.0223,
+        "lift": 0.65,
+        "detection_count": 39,
+        "total_checklists": 1750,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.8,
+        "max_count": 10
+      },
+      "seasonal": {
+        "spring": 0.0243,
+        "summer": 0.0476,
+        "fall": 0.018,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0162,
+        "5": 0.058,
+        "6": 0.039,
+        "7": 0.0612,
+        "8": 0.0735,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 10,
+      "locality_id": "L1311948",
+      "name": "Red Mill Pond",
+      "coordinates": {
+        "latitude": 42.0148344,
+        "longitude": -83.9441729
+      },
+      "occurrence": {
+        "rate": 0.0192,
+        "lift": 0.56,
+        "detection_count": 7,
+        "total_checklists": 365,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 18.7,
+        "max_count": 100
+      },
+      "seasonal": {
+        "spring": 0.0351,
+        "summer": 0.125,
+        "fall": 0.0253,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.5,
+        "7": 0.1667,
+        "8": 0.1818,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 11,
+      "locality_id": "L1575192",
+      "name": "Ramsdell Nature Park",
+      "coordinates": {
+        "latitude": 41.9128263,
+        "longitude": -84.2637471
+      },
+      "occurrence": {
+        "rate": 0.0156,
+        "lift": 0.46,
+        "detection_count": 4,
+        "total_checklists": 256,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 3.5,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.0153,
+        "summer": 0.0952,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.037,
+        "6": 0.125,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 12,
+      "locality_id": "L9166478",
+      "name": "Douglas Bird Kiwanis Memorial Park",
+      "coordinates": {
+        "latitude": 42.0087652,
+        "longitude": -83.939197
+      },
+      "occurrence": {
+        "rate": 0.0149,
+        "lift": 0.44,
+        "detection_count": 1,
+        "total_checklists": 67,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0435,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.1429,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 13,
+      "locality_id": "L5545013",
+      "name": "Loch Erin",
+      "coordinates": {
+        "latitude": 42.0094287,
+        "longitude": -84.1431338
+      },
+      "occurrence": {
+        "rate": 0.013,
+        "lift": 0.38,
+        "detection_count": 1,
+        "total_checklists": 77,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 5.0,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.0769,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.1667,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 14,
+      "locality_id": "L2401110",
+      "name": "Wampler's Lake (Lenawee Co.)",
+      "coordinates": {
+        "latitude": 42.0712138,
+        "longitude": -84.170208
+      },
+      "occurrence": {
+        "rate": 0.0122,
+        "lift": 0.36,
+        "detection_count": 1,
+        "total_checklists": 82,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0182,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.3333,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 15,
+      "locality_id": "L5821432",
+      "name": "Kiwanis Trail (Adrian to Tecumseh)",
+      "coordinates": {
+        "latitude": 41.9597135,
+        "longitude": -83.9886332
+      },
+      "occurrence": {
+        "rate": 0.0103,
+        "lift": 0.3,
+        "detection_count": 1,
+        "total_checklists": 97,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0172,
+        "fall": 0.0
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.04,
+        "8": 0.0
+      }
+    },
+    {
+      "rank": 16,
+      "locality_id": "L7283090",
+      "name": "Oak Grove Cemetery",
+      "coordinates": {
+        "latitude": 41.7321876,
+        "longitude": -84.2226237
+      },
+      "occurrence": {
+        "rate": 0.0081,
+        "lift": 0.24,
+        "detection_count": 1,
+        "total_checklists": 123,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 4.0,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.0123,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.037,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 17,
+      "locality_id": "L3131950",
+      "name": "W. J. Hayes SP",
+      "coordinates": {
+        "latitude": 42.0652244,
+        "longitude": -84.1430426
+      },
+      "occurrence": {
+        "rate": 0.007,
+        "lift": 0.21,
+        "detection_count": 2,
+        "total_checklists": 284,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 3.5,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0294,
+        "fall": 0.0088,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0476,
+        "7": 0.0,
+        "8": 0.0588,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 18,
+      "locality_id": "L492241",
+      "name": "Indian Trails Crossing Park",
+      "coordinates": {
+        "latitude": 42.0074686,
+        "longitude": -83.930912
+      },
+      "occurrence": {
+        "rate": 0.0063,
+        "lift": 0.18,
+        "detection_count": 4,
+        "total_checklists": 640,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 3.2,
+        "max_count": 6
+      },
+      "seasonal": {
+        "spring": 0.0102,
+        "summer": 0.0118,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0204,
+        "6": 0.0,
+        "7": 0.0244,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 19,
+      "locality_id": "L24842404",
+      "name": "Mills-Macon Highway fields",
+      "coordinates": {
+        "latitude": 42.0459195,
+        "longitude": -83.850954
+      },
+      "occurrence": {
+        "rate": 0.0041,
+        "lift": 0.12,
+        "detection_count": 1,
+        "total_checklists": 243,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0263,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.05,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 20,
+      "locality_id": "L11819872",
+      "name": "Medina Park",
+      "coordinates": {
+        "latitude": 41.8014869,
+        "longitude": -84.2478848
+      },
+      "occurrence": {
+        "rate": 0.0036,
+        "lift": 0.1,
+        "detection_count": 1,
+        "total_checklists": 281,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0056,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0147,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 21,
+      "locality_id": "L1177260",
+      "name": "Heritage Park (Adrian)",
+      "coordinates": {
+        "latitude": 41.9319116,
+        "longitude": -84.002409
+      },
+      "occurrence": {
+        "rate": 0.0028,
+        "lift": 0.08,
+        "detection_count": 1,
+        "total_checklists": 355,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 12.0,
+        "max_count": 12
+      },
+      "seasonal": {
+        "spring": 0.0123,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0357,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:54:33.945234Z",
+    "data_version": "Dec-2025"
+  }
+}

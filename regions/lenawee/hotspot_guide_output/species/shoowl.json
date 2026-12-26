@@ -1,0 +1,94 @@
+{
+  "species": {
+    "common_name": "Short-eared Owl",
+    "code": "shoowl",
+    "scientific_name": "Asio flammeus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0034,
+    "total_detections": 31,
+    "total_checklists_with_species": 31,
+    "total_checklists_countywide": 9040,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 31,
+    "highest_occurrence_rate": 0.3056
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L4095285",
+      "name": "Plank Rd. and Hawkins Hwy. fields",
+      "coordinates": {
+        "latitude": 41.8999932,
+        "longitude": -84.2276824
+      },
+      "occurrence": {
+        "rate": 0.3056,
+        "lift": 89.1,
+        "detection_count": 11,
+        "total_checklists": 36,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 4.0,
+        "max_count": 7
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "winter": 0.44
+      },
+      "monthly": {
+        "1": 0.5385,
+        "2": 0.3,
+        "4": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L24842404",
+      "name": "Mills-Macon Highway fields",
+      "coordinates": {
+        "latitude": 42.0459195,
+        "longitude": -83.850954
+      },
+      "occurrence": {
+        "rate": 0.0823,
+        "lift": 24.0,
+        "detection_count": 20,
+        "total_checklists": 243,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.4,
+        "max_count": 8
+      },
+      "seasonal": {
+        "spring": 0.0294,
+        "summer": 0.0,
+        "fall": 0.0882,
+        "winter": 0.1262
+      },
+      "monthly": {
+        "1": 0.1538,
+        "2": 0.0625,
+        "3": 0.0909,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.375,
+        "12": 0.2069
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:54:34.066537Z",
+    "data_version": "Dec-2025"
+  }
+}

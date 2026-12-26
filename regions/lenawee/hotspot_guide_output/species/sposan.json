@@ -1,0 +1,632 @@
+{
+  "species": {
+    "common_name": "Spotted Sandpiper",
+    "code": "sposan",
+    "scientific_name": "Actitis macularius"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0819,
+    "total_detections": 737,
+    "total_checklists_with_species": 740,
+    "total_checklists_countywide": 9040,
+    "hotspots_detected": 18
+  },
+  "summary": {
+    "total_hotspots_detected": 17,
+    "total_detections": 737,
+    "highest_occurrence_rate": 0.3503
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L3794053",
+      "name": "Ives Road Fen Preserve",
+      "coordinates": {
+        "latitude": 41.9493411,
+        "longitude": -83.9465493
+      },
+      "occurrence": {
+        "rate": 0.3503,
+        "lift": 4.28,
+        "detection_count": 275,
+        "total_checklists": 785,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.7,
+        "max_count": 7
+      },
+      "seasonal": {
+        "spring": 0.3496,
+        "summer": 0.4674,
+        "fall": 0.1702,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.2152,
+        "5": 0.4894,
+        "6": 0.5081,
+        "7": 0.4226,
+        "8": 0.225,
+        "9": 0.1667,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L1317035",
+      "name": "Morenci Sewage Ponds",
+      "coordinates": {
+        "latitude": 41.7334686,
+        "longitude": -84.2296028
+      },
+      "occurrence": {
+        "rate": 0.169,
+        "lift": 2.06,
+        "detection_count": 134,
+        "total_checklists": 793,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.5,
+        "max_count": 9
+      },
+      "seasonal": {
+        "spring": 0.177,
+        "summer": 0.5273,
+        "fall": 0.178,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.1019,
+        "5": 0.7123,
+        "6": 0.4643,
+        "7": 0.5926,
+        "8": 0.549,
+        "9": 0.26,
+        "10": 0.0164,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L10296027",
+      "name": "Water Wheel Reserve",
+      "coordinates": {
+        "latitude": 42.0771849,
+        "longitude": -83.9783725
+      },
+      "occurrence": {
+        "rate": 0.1515,
+        "lift": 1.85,
+        "detection_count": 5,
+        "total_checklists": 33,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.1818,
+        "winter": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "5": 0.2353,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 4,
+      "locality_id": "L1158669",
+      "name": "Lake Hudson SRA",
+      "coordinates": {
+        "latitude": 41.8281304,
+        "longitude": -84.249773
+      },
+      "occurrence": {
+        "rate": 0.1291,
+        "lift": 1.58,
+        "detection_count": 226,
+        "total_checklists": 1750,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.9,
+        "max_count": 8
+      },
+      "seasonal": {
+        "spring": 0.17,
+        "summer": 0.0635,
+        "fall": 0.0791,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.1108,
+        "5": 0.409,
+        "6": 0.0909,
+        "7": 0.0204,
+        "8": 0.1618,
+        "9": 0.1084,
+        "10": 0.0,
+        "11": 0.0357,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 5,
+      "locality_id": "L52390518",
+      "name": "Devils Lake",
+      "coordinates": {
+        "latitude": 41.9890222,
+        "longitude": -84.2870706
+      },
+      "occurrence": {
+        "rate": 0.1,
+        "lift": 1.22,
+        "detection_count": 1,
+        "total_checklists": 10,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "fall": 0.0
+      },
+      "monthly": {
+        "8": 0.0
+      }
+    },
+    {
+      "rank": 6,
+      "locality_id": "L9166478",
+      "name": "Douglas Bird Kiwanis Memorial Park",
+      "coordinates": {
+        "latitude": 42.0087652,
+        "longitude": -83.939197
+      },
+      "occurrence": {
+        "rate": 0.0896,
+        "lift": 1.09,
+        "detection_count": 6,
+        "total_checklists": 67,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.3,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.1304,
+        "summer": 0.1429,
+        "fall": 0.1333,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.4286,
+        "6": 0.3333,
+        "7": 0.0,
+        "8": 0.6667,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 7,
+      "locality_id": "L5782917",
+      "name": "LISD Tech Center",
+      "coordinates": {
+        "latitude": 41.9168566,
+        "longitude": -84.0212917
+      },
+      "occurrence": {
+        "rate": 0.0769,
+        "lift": 0.94,
+        "detection_count": 1,
+        "total_checklists": 13,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "winter": 0.0
+      },
+      "monthly": {
+        "2": 0.0,
+        "5": 0.3333,
+        "6": 0.0
+      }
+    },
+    {
+      "rank": 8,
+      "locality_id": "L492241",
+      "name": "Indian Trails Crossing Park",
+      "coordinates": {
+        "latitude": 42.0074686,
+        "longitude": -83.930912
+      },
+      "occurrence": {
+        "rate": 0.0578,
+        "lift": 0.71,
+        "detection_count": 37,
+        "total_checklists": 640,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.1,
+        "max_count": 7
+      },
+      "seasonal": {
+        "spring": 0.0441,
+        "summer": 0.0706,
+        "fall": 0.1023,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0884,
+        "6": 0.0227,
+        "7": 0.122,
+        "8": 0.2742,
+        "9": 0.0179,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 9,
+      "locality_id": "L1321348",
+      "name": "Schoonover WPA",
+      "coordinates": {
+        "latitude": 41.8087486,
+        "longitude": -84.2113638
+      },
+      "occurrence": {
+        "rate": 0.0411,
+        "lift": 0.5,
+        "detection_count": 41,
+        "total_checklists": 997,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.5,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.0198,
+        "summer": 0.0764,
+        "fall": 0.083,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0142,
+        "5": 0.1053,
+        "6": 0.0109,
+        "7": 0.1692,
+        "8": 0.1376,
+        "9": 0.0244,
+        "10": 0.0682,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 10,
+      "locality_id": "L2313031",
+      "name": "LISD Center For A Sustainable Future",
+      "coordinates": {
+        "latitude": 41.9465163,
+        "longitude": -84.0672112
+      },
+      "occurrence": {
+        "rate": 0.0385,
+        "lift": 0.47,
+        "detection_count": 1,
+        "total_checklists": 26,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.05
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.2
+      }
+    },
+    {
+      "rank": 11,
+      "locality_id": "L5159482",
+      "name": "Island Park",
+      "coordinates": {
+        "latitude": 41.9098467,
+        "longitude": -84.0224075
+      },
+      "occurrence": {
+        "rate": 0.0263,
+        "lift": 0.32,
+        "detection_count": 1,
+        "total_checklists": 38,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0476,
+        "summer": 0.0,
+        "fall": 0.0
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0588,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 12,
+      "locality_id": "L4703356",
+      "name": "Riverside Natural Area",
+      "coordinates": {
+        "latitude": 41.7289529,
+        "longitude": -84.2211699
+      },
+      "occurrence": {
+        "rate": 0.0211,
+        "lift": 0.26,
+        "detection_count": 2,
+        "total_checklists": 95,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0408,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.25,
+        "6": 0.0,
+        "7": 0.0,
+        "9": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 13,
+      "locality_id": "L5545013",
+      "name": "Loch Erin",
+      "coordinates": {
+        "latitude": 42.0094287,
+        "longitude": -84.1431338
+      },
+      "occurrence": {
+        "rate": 0.013,
+        "lift": 0.16,
+        "detection_count": 1,
+        "total_checklists": 77,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 3.0,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.0769,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.1667,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 14,
+      "locality_id": "L4725875",
+      "name": "Riverside Park",
+      "coordinates": {
+        "latitude": 41.8917346,
+        "longitude": -84.0470667
+      },
+      "occurrence": {
+        "rate": 0.0075,
+        "lift": 0.09,
+        "detection_count": 1,
+        "total_checklists": 133,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0179,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "4": 0.0,
+        "5": 0.027,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 15,
+      "locality_id": "L11819872",
+      "name": "Medina Park",
+      "coordinates": {
+        "latitude": 41.8014869,
+        "longitude": -84.2478848
+      },
+      "occurrence": {
+        "rate": 0.0071,
+        "lift": 0.09,
+        "detection_count": 2,
+        "total_checklists": 281,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0112,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0299,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 16,
+      "locality_id": "L1311948",
+      "name": "Red Mill Pond",
+      "coordinates": {
+        "latitude": 42.0148344,
+        "longitude": -83.9441729
+      },
+      "occurrence": {
+        "rate": 0.0055,
+        "lift": 0.07,
+        "detection_count": 2,
+        "total_checklists": 365,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0253,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "7": 0.0,
+        "8": 0.0909,
+        "9": 0.0909,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 17,
+      "locality_id": "L24842404",
+      "name": "Mills-Macon Highway fields",
+      "coordinates": {
+        "latitude": 42.0459195,
+        "longitude": -83.850954
+      },
+      "occurrence": {
+        "rate": 0.0041,
+        "lift": 0.05,
+        "detection_count": 1,
+        "total_checklists": 243,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0263,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.05,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:54:34.016834Z",
+    "data_version": "Dec-2025"
+  }
+}

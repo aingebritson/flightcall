@@ -1,0 +1,80 @@
+{
+  "species": {
+    "common_name": "Black Vulture",
+    "code": "blavul",
+    "scientific_name": "Coragyps atratus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0008,
+    "total_detections": 7,
+    "total_checklists_with_species": 7,
+    "total_checklists_countywide": 9040,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 7,
+    "highest_occurrence_rate": 0.2222
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L58085012",
+      "name": "stakeout Black Vulture, Manitou Beach (2026)",
+      "coordinates": {
+        "latitude": 41.9322132,
+        "longitude": -84.2459543
+      },
+      "occurrence": {
+        "rate": 0.2222,
+        "lift": 286.98,
+        "detection_count": 6,
+        "total_checklists": 27,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "winter": 0.2222
+      },
+      "monthly": {
+        "2": 0.2222
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L4095285",
+      "name": "Plank Rd. and Hawkins Hwy. fields",
+      "coordinates": {
+        "latitude": 41.8999932,
+        "longitude": -84.2276824
+      },
+      "occurrence": {
+        "rate": 0.0278,
+        "lift": 35.87,
+        "detection_count": 1,
+        "total_checklists": 36,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "winter": 0.04
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.1,
+        "4": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:54:34.071261Z",
+    "data_version": "Dec-2025"
+  }
+}

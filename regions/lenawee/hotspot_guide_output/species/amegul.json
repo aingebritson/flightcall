@@ -1,0 +1,434 @@
+{
+  "species": {
+    "common_name": "American Herring Gull",
+    "code": "amegul",
+    "scientific_name": "Larus smithsonianus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0074,
+    "total_detections": 67,
+    "total_checklists_with_species": 67,
+    "total_checklists_countywide": 9040,
+    "hotspots_detected": 11
+  },
+  "summary": {
+    "total_hotspots_detected": 11,
+    "total_detections": 67,
+    "highest_occurrence_rate": 0.2727
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L5545013",
+      "name": "Loch Erin",
+      "coordinates": {
+        "latitude": 42.0094287,
+        "longitude": -84.1431338
+      },
+      "occurrence": {
+        "rate": 0.2727,
+        "lift": 36.8,
+        "detection_count": 21,
+        "total_checklists": 77,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 11.7,
+        "max_count": 60
+      },
+      "seasonal": {
+        "spring": 0.4255,
+        "fall": 0.0,
+        "winter": 0.0769
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.5938,
+        "4": 0.0833,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.0,
+        "11": 0.0,
+        "12": 0.25
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L52390518",
+      "name": "Devils Lake",
+      "coordinates": {
+        "latitude": 41.9890222,
+        "longitude": -84.2870706
+      },
+      "occurrence": {
+        "rate": 0.2,
+        "lift": 26.99,
+        "detection_count": 2,
+        "total_checklists": 10,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "fall": 0.3333
+      },
+      "monthly": {
+        "8": 0.5
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L2401110",
+      "name": "Wampler's Lake (Lenawee Co.)",
+      "coordinates": {
+        "latitude": 42.0712138,
+        "longitude": -84.170208
+      },
+      "occurrence": {
+        "rate": 0.0732,
+        "lift": 9.87,
+        "detection_count": 6,
+        "total_checklists": 82,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.1091,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "2": 0.0,
+        "3": 0.1304,
+        "4": 0.0,
+        "5": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 4,
+      "locality_id": "L4051698",
+      "name": "Round Lake",
+      "coordinates": {
+        "latitude": 41.96667,
+        "longitude": -84.2753506
+      },
+      "occurrence": {
+        "rate": 0.043,
+        "lift": 5.8,
+        "detection_count": 4,
+        "total_checklists": 93,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 3.0,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.0238,
+        "fall": 0.0,
+        "winter": 0.1034
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.1429,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.15
+      }
+    },
+    {
+      "rank": 5,
+      "locality_id": "L3131950",
+      "name": "W. J. Hayes SP",
+      "coordinates": {
+        "latitude": 42.0652244,
+        "longitude": -84.1430426
+      },
+      "occurrence": {
+        "rate": 0.0211,
+        "lift": 2.85,
+        "detection_count": 6,
+        "total_checklists": 284,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.5,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0213,
+        "summer": 0.0294,
+        "fall": 0.0088,
+        "winter": 0.0476
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0312,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0769,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0154,
+        "12": 0.0741
+      }
+    },
+    {
+      "rank": 6,
+      "locality_id": "L1311948",
+      "name": "Red Mill Pond",
+      "coordinates": {
+        "latitude": 42.0148344,
+        "longitude": -83.9441729
+      },
+      "occurrence": {
+        "rate": 0.011,
+        "lift": 1.48,
+        "detection_count": 4,
+        "total_checklists": 365,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.8,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0088,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0183
+      },
+      "monthly": {
+        "1": 0.0182,
+        "2": 0.0312,
+        "3": 0.0108,
+        "4": 0.0,
+        "5": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.013
+      }
+    },
+    {
+      "rank": 7,
+      "locality_id": "L492243",
+      "name": "Onsted SGA",
+      "coordinates": {
+        "latitude": 42.0505673,
+        "longitude": -84.254837
+      },
+      "occurrence": {
+        "rate": 0.0085,
+        "lift": 1.15,
+        "detection_count": 2,
+        "total_checklists": 235,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.5,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0136,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0213,
+        "5": 0.0139,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 8,
+      "locality_id": "L1317035",
+      "name": "Morenci Sewage Ponds",
+      "coordinates": {
+        "latitude": 41.7334686,
+        "longitude": -84.2296028
+      },
+      "occurrence": {
+        "rate": 0.0076,
+        "lift": 1.02,
+        "detection_count": 6,
+        "total_checklists": 793,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 5.5,
+        "max_count": 14
+      },
+      "seasonal": {
+        "spring": 0.0084,
+        "summer": 0.0,
+        "fall": 0.0042,
+        "winter": 0.0137
+      },
+      "monthly": {
+        "1": 0.0513,
+        "2": 0.0,
+        "3": 0.0171,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0164,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 9,
+      "locality_id": "L1158669",
+      "name": "Lake Hudson SRA",
+      "coordinates": {
+        "latitude": 41.8281304,
+        "longitude": -84.249773
+      },
+      "occurrence": {
+        "rate": 0.0063,
+        "lift": 0.85,
+        "detection_count": 11,
+        "total_checklists": 1750,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.3,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0069,
+        "summer": 0.0,
+        "fall": 0.0108,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0099,
+        "4": 0.0108,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0441,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 10,
+      "locality_id": "L3794053",
+      "name": "Ives Road Fen Preserve",
+      "coordinates": {
+        "latitude": 41.9493411,
+        "longitude": -83.9465493
+      },
+      "occurrence": {
+        "rate": 0.0051,
+        "lift": 0.69,
+        "detection_count": 4,
+        "total_checklists": 785,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 0.5,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0163,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0506,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 11,
+      "locality_id": "L492241",
+      "name": "Indian Trails Crossing Park",
+      "coordinates": {
+        "latitude": 42.0074686,
+        "longitude": -83.930912
+      },
+      "occurrence": {
+        "rate": 0.0016,
+        "lift": 0.21,
+        "detection_count": 1,
+        "total_checklists": 640,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0034,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0147,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:54:33.991797Z",
+    "data_version": "Dec-2025"
+  }
+}

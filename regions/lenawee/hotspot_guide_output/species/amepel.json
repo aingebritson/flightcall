@@ -1,0 +1,140 @@
+{
+  "species": {
+    "common_name": "American White Pelican",
+    "code": "amepel",
+    "scientific_name": "Pelecanus erythrorhynchos"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0064,
+    "total_detections": 58,
+    "total_checklists_with_species": 58,
+    "total_checklists_countywide": 9040,
+    "hotspots_detected": 3
+  },
+  "summary": {
+    "total_hotspots_detected": 3,
+    "total_detections": 58,
+    "highest_occurrence_rate": 0.0329
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1311948",
+      "name": "Red Mill Pond",
+      "coordinates": {
+        "latitude": 42.0148344,
+        "longitude": -83.9441729
+      },
+      "occurrence": {
+        "rate": 0.0329,
+        "lift": 5.12,
+        "detection_count": 12,
+        "total_checklists": 365,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 6.4,
+        "max_count": 25
+      },
+      "seasonal": {
+        "spring": 0.0702,
+        "summer": 0.0,
+        "fall": 0.0506,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.086,
+        "4": 0.0,
+        "5": 0.0,
+        "7": 0.0,
+        "8": 0.0909,
+        "9": 0.2727,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L5545013",
+      "name": "Loch Erin",
+      "coordinates": {
+        "latitude": 42.0094287,
+        "longitude": -84.1431338
+      },
+      "occurrence": {
+        "rate": 0.026,
+        "lift": 4.05,
+        "detection_count": 2,
+        "total_checklists": 77,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 10.0,
+        "max_count": 15
+      },
+      "seasonal": {
+        "spring": 0.0426,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0312,
+        "4": 0.0833,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L1158669",
+      "name": "Lake Hudson SRA",
+      "coordinates": {
+        "latitude": 41.8281304,
+        "longitude": -84.249773
+      },
+      "occurrence": {
+        "rate": 0.0251,
+        "lift": 3.92,
+        "detection_count": 44,
+        "total_checklists": 1750,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 25.5,
+        "max_count": 58
+      },
+      "seasonal": {
+        "spring": 0.0373,
+        "summer": 0.0079,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0545,
+        "4": 0.0297,
+        "5": 0.0264,
+        "6": 0.013,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:54:34.068116Z",
+    "data_version": "Dec-2025"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "species": {
+    "common_name": "Prairie Willet",
+    "code": "prawil",
+    "scientific_name": "Tringa inornata"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0006,
+    "total_detections": 5,
+    "total_checklists_with_species": 5,
+    "total_checklists_countywide": 9040,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 5,
+    "highest_occurrence_rate": 0.0029
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1158669",
+      "name": "Lake Hudson SRA",
+      "coordinates": {
+        "latitude": 41.8281304,
+        "longitude": -84.249773
+      },
+      "occurrence": {
+        "rate": 0.0029,
+        "lift": 5.17,
+        "detection_count": 5,
+        "total_checklists": 1750,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 8.4,
+        "max_count": 28
+      },
+      "seasonal": {
+        "spring": 0.0043,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0108,
+        "5": 0.0026,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:54:34.064299Z",
+    "data_version": "Dec-2025"
+  }
+}

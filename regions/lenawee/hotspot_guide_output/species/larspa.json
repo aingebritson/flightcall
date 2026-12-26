@@ -1,0 +1,105 @@
+{
+  "species": {
+    "common_name": "Lark Sparrow",
+    "code": "larspa",
+    "scientific_name": "Chondestes grammacus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0264,
+    "total_detections": 239,
+    "total_checklists_with_species": 239,
+    "total_checklists_countywide": 9040,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 239,
+    "highest_occurrence_rate": 0.2892
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L3794053",
+      "name": "Ives Road Fen Preserve",
+      "coordinates": {
+        "latitude": 41.9493411,
+        "longitude": -83.9465493
+      },
+      "occurrence": {
+        "rate": 0.2892,
+        "lift": 10.94,
+        "detection_count": 227,
+        "total_checklists": 785,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.2,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.2927,
+        "summer": 0.4278,
+        "fall": 0.0284,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.2025,
+        "5": 0.3972,
+        "6": 0.5027,
+        "7": 0.3452,
+        "8": 0.05,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L1177260",
+      "name": "Heritage Park (Adrian)",
+      "coordinates": {
+        "latitude": 41.9319116,
+        "longitude": -84.002409
+      },
+      "occurrence": {
+        "rate": 0.0338,
+        "lift": 1.28,
+        "detection_count": 12,
+        "total_checklists": 355,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.9,
+        "max_count": 6
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.1446,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.2353,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:54:34.068428Z",
+    "data_version": "Dec-2025"
+  }
+}

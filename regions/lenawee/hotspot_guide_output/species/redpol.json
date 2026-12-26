@@ -1,0 +1,58 @@
+{
+  "species": {
+    "common_name": "Redpoll",
+    "code": "redpol",
+    "scientific_name": "Acanthis flammea"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0001,
+    "total_detections": 1,
+    "total_checklists_with_species": 1,
+    "total_checklists_countywide": 9040,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 1,
+    "highest_occurrence_rate": 0.0109
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1398961",
+      "name": "Brookside Cemetery",
+      "coordinates": {
+        "latitude": 42.0117488,
+        "longitude": -83.9530513
+      },
+      "occurrence": {
+        "rate": 0.0109,
+        "lift": 98.26,
+        "detection_count": 1,
+        "total_checklists": 92,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.0,
+        "winter": 0.0182
+      },
+      "monthly": {
+        "1": 0.05,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:54:34.071173Z",
+    "data_version": "Dec-2025"
+  }
+}
