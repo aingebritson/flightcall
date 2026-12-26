@@ -1,0 +1,95 @@
+{
+  "species": {
+    "common_name": "Summer Tanager",
+    "code": "sumtan",
+    "scientific_name": "Piranga rubra"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0003,
+    "total_detections": 3,
+    "total_checklists_with_species": 3,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 3,
+    "highest_occurrence_rate": 0.0333
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L3043623",
+      "name": "Gay Park Rd./Gay Sands Point",
+      "coordinates": {
+        "latitude": 47.2150668,
+        "longitude": -88.1762154
+      },
+      "occurrence": {
+        "rate": 0.0333,
+        "lift": 105.24,
+        "detection_count": 1,
+        "total_checklists": 30,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.125,
+        "fall": 0.0
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.125,
+        "8": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L504572",
+      "name": "Copper Harbor (town)",
+      "coordinates": {
+        "latitude": 47.46815,
+        "longitude": -87.88945
+      },
+      "occurrence": {
+        "rate": 0.0022,
+        "lift": 6.85,
+        "detection_count": 2,
+        "total_checklists": 922,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0083,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0155,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.865828Z",
+    "data_version": "Dec-2025"
+  }
+}

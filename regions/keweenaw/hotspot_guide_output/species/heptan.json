@@ -1,0 +1,93 @@
+{
+  "species": {
+    "common_name": "Hepatic Tanager",
+    "code": "heptan",
+    "scientific_name": "Piranga flava"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0054,
+    "total_detections": 51,
+    "total_checklists_with_species": 51,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 51,
+    "highest_occurrence_rate": 0.7705
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L6534645",
+      "name": "stakeout Hepatic Tanager 2257 Seven Mile Pt. Rd. (2017)",
+      "coordinates": {
+        "latitude": 47.3701457,
+        "longitude": -88.4161234
+      },
+      "occurrence": {
+        "rate": 0.7705,
+        "lift": 143.1,
+        "detection_count": 47,
+        "total_checklists": 61,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "fall": 0.0,
+        "winter": 0.9592
+      },
+      "monthly": {
+        "1": 0.7778,
+        "6": 0.0,
+        "9": 0.0,
+        "12": 1.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L271680",
+      "name": "Seven Mile Point Conservancy (permanently closed)",
+      "coordinates": {
+        "latitude": 47.3702583,
+        "longitude": -88.4190416
+      },
+      "occurrence": {
+        "rate": 0.0193,
+        "lift": 3.59,
+        "detection_count": 4,
+        "total_checklists": 207,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.1176
+      },
+      "monthly": {
+        "1": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.1739
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.872690Z",
+    "data_version": "Dec-2025"
+  }
+}

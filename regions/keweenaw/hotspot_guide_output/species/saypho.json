@@ -1,0 +1,100 @@
+{
+  "species": {
+    "common_name": "Say's Phoebe",
+    "code": "saypho",
+    "scientific_name": "Sayornis saya"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0004,
+    "total_detections": 4,
+    "total_checklists_with_species": 4,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 4,
+    "highest_occurrence_rate": 0.01
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L3597187",
+      "name": "Copper Harbor marina",
+      "coordinates": {
+        "latitude": 47.4715025,
+        "longitude": -87.9016542
+      },
+      "occurrence": {
+        "rate": 0.01,
+        "lift": 23.68,
+        "detection_count": 1,
+        "total_checklists": 100,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0154
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0357,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L888848",
+      "name": "Eagle River (town)",
+      "coordinates": {
+        "latitude": 47.4150208,
+        "longitude": -88.2962501
+      },
+      "occurrence": {
+        "rate": 0.0073,
+        "lift": 17.2,
+        "detection_count": 3,
+        "total_checklists": 413,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0242,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0429,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.865715Z",
+    "data_version": "Dec-2025"
+  }
+}

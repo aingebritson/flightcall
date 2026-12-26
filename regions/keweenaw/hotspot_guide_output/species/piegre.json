@@ -1,0 +1,903 @@
+{
+  "species": {
+    "common_name": "Pied-billed Grebe",
+    "code": "piegre",
+    "scientific_name": "Podilymbus podiceps"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.013,
+    "total_detections": 122,
+    "total_checklists_with_species": 123,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 27
+  },
+  "summary": {
+    "total_hotspots_detected": 26,
+    "total_detections": 122,
+    "highest_occurrence_rate": 0.2
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L2372580",
+      "name": "Eliza Lake",
+      "coordinates": {
+        "latitude": 47.450699,
+        "longitude": -88.1716776
+      },
+      "occurrence": {
+        "rate": 0.2,
+        "lift": 15.4,
+        "detection_count": 3,
+        "total_checklists": 15,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "fall": 0.375
+      },
+      "monthly": {
+        "5": 0.0,
+        "7": 0.0,
+        "8": 0.5
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L2373654",
+      "name": "Lake Bailey",
+      "coordinates": {
+        "latitude": 47.4581567,
+        "longitude": -88.1008244
+      },
+      "occurrence": {
+        "rate": 0.1389,
+        "lift": 10.7,
+        "detection_count": 5,
+        "total_checklists": 36,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.4,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.3636,
+        "summer": 0.0,
+        "fall": 0.0714
+      },
+      "monthly": {
+        "4": 0.6667,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "9": 0.25,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L4872138",
+      "name": "Isle Royale NP--Duncan Bay portage",
+      "coordinates": {
+        "latitude": 48.15139,
+        "longitude": -88.4998655
+      },
+      "occurrence": {
+        "rate": 0.1,
+        "lift": 7.7,
+        "detection_count": 1,
+        "total_checklists": 10,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 6.0,
+        "max_count": 6
+      },
+      "seasonal": {
+        "summer": 0.0
+      },
+      "monthly": {
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.25
+      }
+    },
+    {
+      "rank": 4,
+      "locality_id": "L4724746",
+      "name": "Cedar Swamp on 5 Mile Point Rd",
+      "coordinates": {
+        "latitude": 47.3782226,
+        "longitude": -88.3809437
+      },
+      "occurrence": {
+        "rate": 0.0968,
+        "lift": 7.45,
+        "detection_count": 6,
+        "total_checklists": 62,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 2.3,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.25,
+        "fall": 0.0851
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.6667,
+        "6": 0.0,
+        "8": 0.3077,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 5,
+      "locality_id": "L2381897",
+      "name": "Lake Upson",
+      "coordinates": {
+        "latitude": 47.4615515,
+        "longitude": -88.0461287
+      },
+      "occurrence": {
+        "rate": 0.08,
+        "lift": 6.16,
+        "detection_count": 2,
+        "total_checklists": 25,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "summer": 0.1111
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.1818,
+        "7": 0.0
+      }
+    },
+    {
+      "rank": 6,
+      "locality_id": "L56627471",
+      "name": "Lake Fanny Hooe Resort & Campground",
+      "coordinates": {
+        "latitude": 47.4657584,
+        "longitude": -87.8871489
+      },
+      "occurrence": {
+        "rate": 0.0769,
+        "lift": 5.92,
+        "detection_count": 1,
+        "total_checklists": 13,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "summer": 0.0
+      },
+      "monthly": {
+        "4": 0.25,
+        "6": 0.0,
+        "8": 0.0
+      }
+    },
+    {
+      "rank": 7,
+      "locality_id": "L6198880",
+      "name": "Merganser Pond",
+      "coordinates": {
+        "latitude": 47.3772727,
+        "longitude": -88.3932625
+      },
+      "occurrence": {
+        "rate": 0.0759,
+        "lift": 5.85,
+        "detection_count": 12,
+        "total_checklists": 158,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.2,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.1091,
+        "summer": 0.1053,
+        "fall": 0.0482
+      },
+      "monthly": {
+        "4": 0.1724,
+        "5": 0.0385,
+        "6": 0.125,
+        "7": 0.0,
+        "8": 0.037,
+        "9": 0.0357,
+        "10": 0.1333,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 8,
+      "locality_id": "L758273",
+      "name": "Ahmeek Marsh",
+      "coordinates": {
+        "latitude": 47.2881374,
+        "longitude": -88.3936357
+      },
+      "occurrence": {
+        "rate": 0.0751,
+        "lift": 5.78,
+        "detection_count": 19,
+        "total_checklists": 253,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.6,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.1222,
+        "summer": 0.0161,
+        "fall": 0.0693
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.3043,
+        "5": 0.0635,
+        "6": 0.0,
+        "7": 0.0312,
+        "8": 0.0851,
+        "9": 0.0,
+        "10": 0.2,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 9,
+      "locality_id": "L888841",
+      "name": "Westcoat's Field (restricted access)",
+      "coordinates": {
+        "latitude": 47.46522,
+        "longitude": -87.89015
+      },
+      "occurrence": {
+        "rate": 0.0647,
+        "lift": 4.98,
+        "detection_count": 24,
+        "total_checklists": 371,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.2,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0128,
+        "summer": 0.0,
+        "fall": 0.0962,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "4": 0.0,
+        "5": 0.0182,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.2289,
+        "10": 0.037,
+        "11": 0.0526
+      }
+    },
+    {
+      "rank": 10,
+      "locality_id": "L3043397",
+      "name": "Thayer Lake",
+      "coordinates": {
+        "latitude": 47.28822,
+        "longitude": -88.26187
+      },
+      "occurrence": {
+        "rate": 0.0606,
+        "lift": 4.67,
+        "detection_count": 2,
+        "total_checklists": 33,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 3.5,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.125
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.2,
+        "9": 0.0
+      }
+    },
+    {
+      "rank": 11,
+      "locality_id": "L1321299",
+      "name": "Lac La Belle--boat landing",
+      "coordinates": {
+        "latitude": 47.3835901,
+        "longitude": -88.017869
+      },
+      "occurrence": {
+        "rate": 0.0444,
+        "lift": 3.42,
+        "detection_count": 2,
+        "total_checklists": 45,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.25,
+        "summer": 0.0,
+        "fall": 0.0
+      },
+      "monthly": {
+        "5": 0.3333,
+        "6": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 12,
+      "locality_id": "L440195",
+      "name": "Ahmeek Sewage Ponds",
+      "coordinates": {
+        "latitude": 47.302865,
+        "longitude": -88.4071541
+      },
+      "occurrence": {
+        "rate": 0.0323,
+        "lift": 2.49,
+        "detection_count": 14,
+        "total_checklists": 433,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0065,
+        "summer": 0.0488,
+        "fall": 0.0462
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0085,
+        "6": 0.0,
+        "7": 0.0909,
+        "8": 0.0465,
+        "9": 0.1282,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 13,
+      "locality_id": "L6281201",
+      "name": "Moskey Basin CG",
+      "coordinates": {
+        "latitude": 48.0635543,
+        "longitude": -88.6449194
+      },
+      "occurrence": {
+        "rate": 0.0256,
+        "lift": 1.97,
+        "detection_count": 1,
+        "total_checklists": 39,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.2,
+        "summer": 0.0,
+        "fall": 0.0
+      },
+      "monthly": {
+        "5": 0.2,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0
+      }
+    },
+    {
+      "rank": 14,
+      "locality_id": "L11617219",
+      "name": "High Rock Bay",
+      "coordinates": {
+        "latitude": 47.4266605,
+        "longitude": -87.7137426
+      },
+      "occurrence": {
+        "rate": 0.0238,
+        "lift": 1.83,
+        "detection_count": 1,
+        "total_checklists": 42,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0333
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.1111,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 15,
+      "locality_id": "L443388",
+      "name": "Isle Royale NP (use more specific hotspot if possible)",
+      "coordinates": {
+        "latitude": 48.0099439,
+        "longitude": -88.8519405
+      },
+      "occurrence": {
+        "rate": 0.0136,
+        "lift": 1.05,
+        "detection_count": 4,
+        "total_checklists": 294,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 0.2,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0127,
+        "fall": 0.0187
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.023,
+        "7": 0.0,
+        "8": 0.0215,
+        "9": 0.0
+      }
+    },
+    {
+      "rank": 16,
+      "locality_id": "L1003798",
+      "name": "Bete Grise",
+      "coordinates": {
+        "latitude": 47.3873093,
+        "longitude": -87.9577446
+      },
+      "occurrence": {
+        "rate": 0.0123,
+        "lift": 0.95,
+        "detection_count": 7,
+        "total_checklists": 569,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0292,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0857,
+        "5": 0.0203,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 17,
+      "locality_id": "L888846",
+      "name": "Eagle Harbor (town)",
+      "coordinates": {
+        "latitude": 47.4566769,
+        "longitude": -88.1632018
+      },
+      "occurrence": {
+        "rate": 0.012,
+        "lift": 0.92,
+        "detection_count": 3,
+        "total_checklists": 251,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.3,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.1,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0952,
+        "7": 0.1111,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 18,
+      "locality_id": "L11833124",
+      "name": "Cliff Rd. marsh",
+      "coordinates": {
+        "latitude": 47.3753254,
+        "longitude": -88.3083382
+      },
+      "occurrence": {
+        "rate": 0.0118,
+        "lift": 0.91,
+        "detection_count": 1,
+        "total_checklists": 85,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0213
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.125,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 19,
+      "locality_id": "L3597187",
+      "name": "Copper Harbor marina",
+      "coordinates": {
+        "latitude": 47.4715025,
+        "longitude": -87.9016542
+      },
+      "occurrence": {
+        "rate": 0.01,
+        "lift": 0.77,
+        "detection_count": 1,
+        "total_checklists": 100,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0714,
+        "summer": 0.0,
+        "fall": 0.0
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.125,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 20,
+      "locality_id": "L7832094",
+      "name": "Isle Royale NP--Tobin Harbor Trail",
+      "coordinates": {
+        "latitude": 48.1403895,
+        "longitude": -88.5032626
+      },
+      "occurrence": {
+        "rate": 0.0096,
+        "lift": 0.74,
+        "detection_count": 1,
+        "total_checklists": 104,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 7.0,
+        "max_count": 7
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0182
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0208,
+        "9": 0.0
+      }
+    },
+    {
+      "rank": 21,
+      "locality_id": "L3021021",
+      "name": "Isle Royale NP--Scoville Point Trail",
+      "coordinates": {
+        "latitude": 48.1605169,
+        "longitude": -88.4579659
+      },
+      "occurrence": {
+        "rate": 0.0075,
+        "lift": 0.57,
+        "detection_count": 1,
+        "total_checklists": 134,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0139,
+        "fall": 0.0
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0345,
+        "8": 0.0,
+        "9": 0.0
+      }
+    },
+    {
+      "rank": 22,
+      "locality_id": "L2491303",
+      "name": "Black Creek Sanctuary",
+      "coordinates": {
+        "latitude": 47.3248033,
+        "longitude": -88.4607553
+      },
+      "occurrence": {
+        "rate": 0.0073,
+        "lift": 0.56,
+        "detection_count": 1,
+        "total_checklists": 137,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": null,
+        "max_count": null
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0233,
+        "fall": 0.0
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0667,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 23,
+      "locality_id": "L504572",
+      "name": "Copper Harbor (town)",
+      "coordinates": {
+        "latitude": 47.46815,
+        "longitude": -87.88945
+      },
+      "occurrence": {
+        "rate": 0.0065,
+        "lift": 0.5,
+        "detection_count": 6,
+        "total_checklists": 922,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 7
+      },
+      "seasonal": {
+        "spring": 0.0124,
+        "summer": 0.0,
+        "fall": 0.0068,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0323,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0714,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 24,
+      "locality_id": "L1003414",
+      "name": "Eagle Harbor Marina",
+      "coordinates": {
+        "latitude": 47.4598106,
+        "longitude": -88.1494045
+      },
+      "occurrence": {
+        "rate": 0.0055,
+        "lift": 0.43,
+        "detection_count": 2,
+        "total_checklists": 361,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0171,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0294,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 25,
+      "locality_id": "L3021003",
+      "name": "Isle Royale NP--Rock Harbor VC",
+      "coordinates": {
+        "latitude": 48.1461807,
+        "longitude": -88.4856892
+      },
+      "occurrence": {
+        "rate": 0.0028,
+        "lift": 0.21,
+        "detection_count": 1,
+        "total_checklists": 359,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0063,
+        "fall": 0.0
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0169,
+        "8": 0.0,
+        "9": 0.0
+      }
+    },
+    {
+      "rank": 26,
+      "locality_id": "L888830",
+      "name": "Brockway Mountain",
+      "coordinates": {
+        "latitude": 47.4639742,
+        "longitude": -87.9696482
+      },
+      "occurrence": {
+        "rate": 0.0017,
+        "lift": 0.13,
+        "detection_count": 1,
+        "total_checklists": 582,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0038,
+        "summer": 0.0,
+        "fall": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0069,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.822246Z",
+    "data_version": "Dec-2025"
+  }
+}

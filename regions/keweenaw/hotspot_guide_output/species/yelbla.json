@@ -1,0 +1,136 @@
+{
+  "species": {
+    "common_name": "Yellow-headed Blackbird",
+    "code": "yelbla",
+    "scientific_name": "Xanthocephalus xanthocephalus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0016,
+    "total_detections": 15,
+    "total_checklists_with_species": 15,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 3
+  },
+  "summary": {
+    "total_hotspots_detected": 3,
+    "total_detections": 15,
+    "highest_occurrence_rate": 0.045
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L2365226",
+      "name": "Manitou Island",
+      "coordinates": {
+        "latitude": 47.4182152,
+        "longitude": -87.6185417
+      },
+      "occurrence": {
+        "rate": 0.045,
+        "lift": 28.44,
+        "detection_count": 5,
+        "total_checklists": 111,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0532,
+        "fall": 0.0
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0685,
+        "6": 0.0,
+        "9": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L504572",
+      "name": "Copper Harbor (town)",
+      "coordinates": {
+        "latitude": 47.46815,
+        "longitude": -87.88945
+      },
+      "occurrence": {
+        "rate": 0.0098,
+        "lift": 6.16,
+        "detection_count": 9,
+        "total_checklists": 922,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0248,
+        "summer": 0.027,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0465,
+        "6": 0.0417,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L1003798",
+      "name": "Bete Grise",
+      "coordinates": {
+        "latitude": 47.3873093,
+        "longitude": -87.9577446
+      },
+      "occurrence": {
+        "rate": 0.0018,
+        "lift": 1.11,
+        "detection_count": 1,
+        "total_checklists": 569,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0042,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0051,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.871294Z",
+    "data_version": "Dec-2025"
+  }
+}

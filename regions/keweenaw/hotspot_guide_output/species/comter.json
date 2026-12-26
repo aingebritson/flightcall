@@ -1,0 +1,121 @@
+{
+  "species": {
+    "common_name": "Common Tern",
+    "code": "comter",
+    "scientific_name": "Sterna hirundo"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0008,
+    "total_detections": 8,
+    "total_checklists_with_species": 8,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 3
+  },
+  "summary": {
+    "total_hotspots_detected": 3,
+    "total_detections": 8,
+    "highest_occurrence_rate": 0.0667
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L3043623",
+      "name": "Gay Park Rd./Gay Sands Point",
+      "coordinates": {
+        "latitude": 47.2150668,
+        "longitude": -88.1762154
+      },
+      "occurrence": {
+        "rate": 0.0667,
+        "lift": 78.93,
+        "detection_count": 2,
+        "total_checklists": 30,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 9.0,
+        "max_count": 9
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.25,
+        "fall": 0.0
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.25,
+        "8": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L1004284",
+      "name": "Hebard Park",
+      "coordinates": {
+        "latitude": 47.478863,
+        "longitude": -87.9503417
+      },
+      "occurrence": {
+        "rate": 0.0326,
+        "lift": 38.61,
+        "detection_count": 3,
+        "total_checklists": 92,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.3,
+        "max_count": 2
+      },
+      "seasonal": {
+        "summer": 0.0,
+        "fall": 0.0411,
+        "winter": 0.0
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.1429,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L2365226",
+      "name": "Manitou Island",
+      "coordinates": {
+        "latitude": 47.4182152,
+        "longitude": -87.6185417
+      },
+      "occurrence": {
+        "rate": 0.027,
+        "lift": 32.0,
+        "detection_count": 3,
+        "total_checklists": 111,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0319,
+        "fall": 0.0
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0411,
+        "6": 0.0,
+        "9": 0.0,
+        "10": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.866954Z",
+    "data_version": "Dec-2025"
+  }
+}

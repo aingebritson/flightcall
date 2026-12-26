@@ -1,0 +1,58 @@
+{
+  "species": {
+    "common_name": "Pacific Loon",
+    "code": "pacloo",
+    "scientific_name": "Gavia pacifica"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0001,
+    "total_detections": 1,
+    "total_checklists_with_species": 1,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 1,
+    "highest_occurrence_rate": 0.0137
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L12022747",
+      "name": "Eagle Harbor Lighthouse",
+      "coordinates": {
+        "latitude": 47.459651,
+        "longitude": -88.1592107
+      },
+      "occurrence": {
+        "rate": 0.0137,
+        "lift": 129.75,
+        "detection_count": 1,
+        "total_checklists": 73,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "summer": 0.0,
+        "fall": 0.0189
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0625
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.875063Z",
+    "data_version": "Dec-2025"
+  }
+}

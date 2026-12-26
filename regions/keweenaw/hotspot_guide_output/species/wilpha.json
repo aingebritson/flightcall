@@ -1,0 +1,60 @@
+{
+  "species": {
+    "common_name": "Wilson's Phalarope",
+    "code": "wilpha",
+    "scientific_name": "Phalaropus tricolor"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0005,
+    "total_detections": 5,
+    "total_checklists_with_species": 5,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 5,
+    "highest_occurrence_rate": 0.0115
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L440195",
+      "name": "Ahmeek Sewage Ponds",
+      "coordinates": {
+        "latitude": 47.302865,
+        "longitude": -88.4071541
+      },
+      "occurrence": {
+        "rate": 0.0115,
+        "lift": 21.88,
+        "detection_count": 5,
+        "total_checklists": 433,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.026,
+        "summer": 0.0,
+        "fall": 0.0051
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0342,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0116,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.851148Z",
+    "data_version": "Dec-2025"
+  }
+}

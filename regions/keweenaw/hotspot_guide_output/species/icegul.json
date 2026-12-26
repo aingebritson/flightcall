@@ -1,0 +1,100 @@
+{
+  "species": {
+    "common_name": "Iceland Gull",
+    "code": "icegul",
+    "scientific_name": "Larus glaucoides"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0007,
+    "total_detections": 7,
+    "total_checklists_with_species": 7,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 7,
+    "highest_occurrence_rate": 0.0109
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1004284",
+      "name": "Hebard Park",
+      "coordinates": {
+        "latitude": 47.478863,
+        "longitude": -87.9503417
+      },
+      "occurrence": {
+        "rate": 0.0109,
+        "lift": 14.71,
+        "detection_count": 1,
+        "total_checklists": 92,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L504572",
+      "name": "Copper Harbor (town)",
+      "coordinates": {
+        "latitude": 47.46815,
+        "longitude": -87.88945
+      },
+      "occurrence": {
+        "rate": 0.0065,
+        "lift": 8.81,
+        "detection_count": 6,
+        "total_checklists": 922,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0248,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0645,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.873522Z",
+    "data_version": "Dec-2025"
+  }
+}

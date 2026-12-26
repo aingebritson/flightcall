@@ -1,0 +1,511 @@
+{
+  "species": {
+    "common_name": "Gadwall",
+    "code": "gadwal",
+    "scientific_name": "Mareca strepera"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0063,
+    "total_detections": 60,
+    "total_checklists_with_species": 60,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 14
+  },
+  "summary": {
+    "total_hotspots_detected": 14,
+    "total_detections": 60,
+    "highest_occurrence_rate": 0.2065
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1004284",
+      "name": "Hebard Park",
+      "coordinates": {
+        "latitude": 47.478863,
+        "longitude": -87.9503417
+      },
+      "occurrence": {
+        "rate": 0.2065,
+        "lift": 32.6,
+        "detection_count": 19,
+        "total_checklists": 92,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 21.3,
+        "max_count": 105
+      },
+      "seasonal": {
+        "summer": 0.0,
+        "fall": 0.2603,
+        "winter": 0.0
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.1905,
+        "10": 0.3571,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L2365226",
+      "name": "Manitou Island",
+      "coordinates": {
+        "latitude": 47.4182152,
+        "longitude": -87.6185417
+      },
+      "occurrence": {
+        "rate": 0.0541,
+        "lift": 8.53,
+        "detection_count": 6,
+        "total_checklists": 111,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 5.8,
+        "max_count": 12
+      },
+      "seasonal": {
+        "spring": 0.0106,
+        "fall": 0.3846
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0137,
+        "6": 0.0,
+        "9": 0.0,
+        "10": 0.5
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L440195",
+      "name": "Ahmeek Sewage Ponds",
+      "coordinates": {
+        "latitude": 47.302865,
+        "longitude": -88.4071541
+      },
+      "occurrence": {
+        "rate": 0.0346,
+        "lift": 5.47,
+        "detection_count": 15,
+        "total_checklists": 433,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.4,
+        "max_count": 8
+      },
+      "seasonal": {
+        "spring": 0.0195,
+        "summer": 0.0122,
+        "fall": 0.0564
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0256,
+        "6": 0.0,
+        "7": 0.0227,
+        "8": 0.0698,
+        "9": 0.0513,
+        "10": 0.0577,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 4,
+      "locality_id": "L5938115",
+      "name": "Isle Royale NP--Windigo VC",
+      "coordinates": {
+        "latitude": 47.9118837,
+        "longitude": -89.1565704
+      },
+      "occurrence": {
+        "rate": 0.027,
+        "lift": 4.27,
+        "detection_count": 3,
+        "total_checklists": 111,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 6.3,
+        "max_count": 8
+      },
+      "seasonal": {
+        "summer": 0.0339,
+        "fall": 0.0208
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0541,
+        "8": 0.0,
+        "9": 0.0833
+      }
+    },
+    {
+      "rank": 5,
+      "locality_id": "L1004287",
+      "name": "Copper Harbor Sewage Ponds",
+      "coordinates": {
+        "latitude": 47.4669479,
+        "longitude": -87.8743386
+      },
+      "occurrence": {
+        "rate": 0.019,
+        "lift": 3.01,
+        "detection_count": 2,
+        "total_checklists": 105,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0667,
+        "summer": 0.0,
+        "fall": 0.0
+      },
+      "monthly": {
+        "5": 0.0714,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 6,
+      "locality_id": "L443388",
+      "name": "Isle Royale NP (use more specific hotspot if possible)",
+      "coordinates": {
+        "latitude": 48.0099439,
+        "longitude": -88.8519405
+      },
+      "occurrence": {
+        "rate": 0.0136,
+        "lift": 2.15,
+        "detection_count": 4,
+        "total_checklists": 294,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.5,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.069,
+        "summer": 0.0063,
+        "fall": 0.0093
+      },
+      "monthly": {
+        "5": 0.069,
+        "6": 0.0115,
+        "7": 0.0,
+        "8": 0.0108,
+        "9": 0.0
+      }
+    },
+    {
+      "rank": 7,
+      "locality_id": "L3021021",
+      "name": "Isle Royale NP--Scoville Point Trail",
+      "coordinates": {
+        "latitude": 48.1605169,
+        "longitude": -88.4579659
+      },
+      "occurrence": {
+        "rate": 0.0075,
+        "lift": 1.18,
+        "detection_count": 1,
+        "total_checklists": 134,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0196
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.1429
+      }
+    },
+    {
+      "rank": 8,
+      "locality_id": "L1003798",
+      "name": "Bete Grise",
+      "coordinates": {
+        "latitude": 47.3873093,
+        "longitude": -87.9577446
+      },
+      "occurrence": {
+        "rate": 0.007,
+        "lift": 1.11,
+        "detection_count": 4,
+        "total_checklists": 569,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.5,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0125,
+        "summer": 0.0,
+        "fall": 0.0047,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0152,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0133,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 9,
+      "locality_id": "L6198880",
+      "name": "Merganser Pond",
+      "coordinates": {
+        "latitude": 47.3772727,
+        "longitude": -88.3932625
+      },
+      "occurrence": {
+        "rate": 0.0063,
+        "lift": 1.0,
+        "detection_count": 1,
+        "total_checklists": 158,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.012
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0357,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 10,
+      "locality_id": "L271680",
+      "name": "Seven Mile Point Conservancy (permanently closed)",
+      "coordinates": {
+        "latitude": 47.3702583,
+        "longitude": -88.4190416
+      },
+      "occurrence": {
+        "rate": 0.0048,
+        "lift": 0.76,
+        "detection_count": 1,
+        "total_checklists": 207,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 3.0,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.008,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0909,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 11,
+      "locality_id": "L758273",
+      "name": "Ahmeek Marsh",
+      "coordinates": {
+        "latitude": 47.2881374,
+        "longitude": -88.3936357
+      },
+      "occurrence": {
+        "rate": 0.004,
+        "lift": 0.62,
+        "detection_count": 1,
+        "total_checklists": 253,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0099
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0213,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 12,
+      "locality_id": "L1784341",
+      "name": "Fort Wilkins Historic SP",
+      "coordinates": {
+        "latitude": 47.4662681,
+        "longitude": -87.8640389
+      },
+      "occurrence": {
+        "rate": 0.0034,
+        "lift": 0.53,
+        "detection_count": 1,
+        "total_checklists": 298,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": null,
+        "max_count": null
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0095,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0185,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 13,
+      "locality_id": "L3021003",
+      "name": "Isle Royale NP--Rock Harbor VC",
+      "coordinates": {
+        "latitude": 48.1461807,
+        "longitude": -88.4856892
+      },
+      "occurrence": {
+        "rate": 0.0028,
+        "lift": 0.44,
+        "detection_count": 1,
+        "total_checklists": 359,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": null,
+        "max_count": null
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0056
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0068,
+        "9": 0.0
+      }
+    },
+    {
+      "rank": 14,
+      "locality_id": "L888841",
+      "name": "Westcoat's Field (restricted access)",
+      "coordinates": {
+        "latitude": 47.46522,
+        "longitude": -87.89015
+      },
+      "occurrence": {
+        "rate": 0.0027,
+        "lift": 0.43,
+        "detection_count": 1,
+        "total_checklists": 371,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0042,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.012,
+        "10": 0.0,
+        "11": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.762764Z",
+    "data_version": "Dec-2025"
+  }
+}

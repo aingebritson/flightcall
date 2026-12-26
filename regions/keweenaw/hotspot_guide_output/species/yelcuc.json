@@ -1,0 +1,134 @@
+{
+  "species": {
+    "common_name": "Yellow-billed Cuckoo",
+    "code": "yelcuc",
+    "scientific_name": "Coccyzus americanus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0005,
+    "total_detections": 4,
+    "total_checklists_with_species": 5,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 4
+  },
+  "summary": {
+    "total_hotspots_detected": 3,
+    "total_detections": 4,
+    "highest_occurrence_rate": 0.0075
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L3021021",
+      "name": "Isle Royale NP--Scoville Point Trail",
+      "coordinates": {
+        "latitude": 48.1605169,
+        "longitude": -88.4579659
+      },
+      "occurrence": {
+        "rate": 0.0075,
+        "lift": 14.14,
+        "detection_count": 1,
+        "total_checklists": 134,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0196
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0227,
+        "9": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L1003799",
+      "name": "Bete Grise Preserve",
+      "coordinates": {
+        "latitude": 47.3598739,
+        "longitude": -87.961092
+      },
+      "occurrence": {
+        "rate": 0.007,
+        "lift": 13.34,
+        "detection_count": 2,
+        "total_checklists": 284,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.5,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0123,
+        "fall": 0.0077,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0175,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0152,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L888841",
+      "name": "Westcoat's Field (restricted access)",
+      "coordinates": {
+        "latitude": 47.46522,
+        "longitude": -87.89015
+      },
+      "occurrence": {
+        "rate": 0.0027,
+        "lift": 5.11,
+        "detection_count": 1,
+        "total_checklists": 371,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0042,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.012,
+        "10": 0.0,
+        "11": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.873126Z",
+    "data_version": "Dec-2025"
+  }
+}

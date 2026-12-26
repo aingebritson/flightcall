@@ -1,0 +1,65 @@
+{
+  "species": {
+    "common_name": "Purple Sandpiper",
+    "code": "pursan",
+    "scientific_name": "Calidris maritima"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0001,
+    "total_detections": 1,
+    "total_checklists_with_species": 1,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 1,
+    "highest_occurrence_rate": 0.0024
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L888848",
+      "name": "Eagle River (town)",
+      "coordinates": {
+        "latitude": 47.4150208,
+        "longitude": -88.2962501
+      },
+      "occurrence": {
+        "rate": 0.0024,
+        "lift": 22.93,
+        "detection_count": 1,
+        "total_checklists": 413,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0058,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0278,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.873045Z",
+    "data_version": "Dec-2025"
+  }
+}

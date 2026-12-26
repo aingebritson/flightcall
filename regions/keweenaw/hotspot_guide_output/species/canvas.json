@@ -1,0 +1,94 @@
+{
+  "species": {
+    "common_name": "Canvasback",
+    "code": "canvas",
+    "scientific_name": "Aythya valisineria"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0003,
+    "total_detections": 3,
+    "total_checklists_with_species": 3,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 3,
+    "highest_occurrence_rate": 0.0217
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1004284",
+      "name": "Hebard Park",
+      "coordinates": {
+        "latitude": 47.478863,
+        "longitude": -87.9503417
+      },
+      "occurrence": {
+        "rate": 0.0217,
+        "lift": 68.64,
+        "detection_count": 2,
+        "total_checklists": 92,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 4.0,
+        "max_count": 4
+      },
+      "seasonal": {
+        "summer": 0.0,
+        "fall": 0.0274,
+        "winter": 0.0
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0476,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L2491303",
+      "name": "Black Creek Sanctuary",
+      "coordinates": {
+        "latitude": 47.3248033,
+        "longitude": -88.4607553
+      },
+      "occurrence": {
+        "rate": 0.0073,
+        "lift": 23.05,
+        "detection_count": 1,
+        "total_checklists": 137,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0244,
+        "summer": 0.0,
+        "fall": 0.0
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0303,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.869406Z",
+    "data_version": "Dec-2025"
+  }
+}

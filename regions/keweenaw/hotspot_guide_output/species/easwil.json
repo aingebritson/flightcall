@@ -1,0 +1,130 @@
+{
+  "species": {
+    "common_name": "Eastern Whip-poor-will",
+    "code": "easwil",
+    "scientific_name": "Antrostomus vociferus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0008,
+    "total_detections": 8,
+    "total_checklists_with_species": 8,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 3
+  },
+  "summary": {
+    "total_hotspots_detected": 3,
+    "total_detections": 8,
+    "highest_occurrence_rate": 0.036
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L2365226",
+      "name": "Manitou Island",
+      "coordinates": {
+        "latitude": 47.4182152,
+        "longitude": -87.6185417
+      },
+      "occurrence": {
+        "rate": 0.036,
+        "lift": 42.67,
+        "detection_count": 4,
+        "total_checklists": 111,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0426,
+        "fall": 0.0
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0548,
+        "6": 0.0,
+        "9": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L888830",
+      "name": "Brockway Mountain",
+      "coordinates": {
+        "latitude": 47.4639742,
+        "longitude": -87.9696482
+      },
+      "occurrence": {
+        "rate": 0.0052,
+        "lift": 6.1,
+        "detection_count": 3,
+        "total_checklists": 582,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.027,
+        "fall": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.039,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L1784341",
+      "name": "Fort Wilkins Historic SP",
+      "coordinates": {
+        "latitude": 47.4662681,
+        "longitude": -87.8640389
+      },
+      "occurrence": {
+        "rate": 0.0034,
+        "lift": 3.97,
+        "detection_count": 1,
+        "total_checklists": 298,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.007,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0149,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.870352Z",
+    "data_version": "Dec-2025"
+  }
+}

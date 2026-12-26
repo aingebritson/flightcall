@@ -1,0 +1,95 @@
+{
+  "species": {
+    "common_name": "Yellow-throated Vireo",
+    "code": "yelvir",
+    "scientific_name": "Vireo flavifrons"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0003,
+    "total_detections": 3,
+    "total_checklists_with_species": 3,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 3,
+    "highest_occurrence_rate": 0.0323
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L4724746",
+      "name": "Cedar Swamp on 5 Mile Point Rd",
+      "coordinates": {
+        "latitude": 47.3782226,
+        "longitude": -88.3809437
+      },
+      "occurrence": {
+        "rate": 0.0323,
+        "lift": 101.85,
+        "detection_count": 2,
+        "total_checklists": 62,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.0426
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.1538,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L758273",
+      "name": "Ahmeek Marsh",
+      "coordinates": {
+        "latitude": 47.2881374,
+        "longitude": -88.3936357
+      },
+      "occurrence": {
+        "rate": 0.004,
+        "lift": 12.48,
+        "detection_count": 1,
+        "total_checklists": 253,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0111,
+        "summer": 0.0,
+        "fall": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0159,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.874110Z",
+    "data_version": "Dec-2025"
+  }
+}

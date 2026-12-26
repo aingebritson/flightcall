@@ -1,0 +1,63 @@
+{
+  "species": {
+    "common_name": "Golden-crowned Sparrow",
+    "code": "golspa",
+    "scientific_name": "Zonotrichia atricapilla"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0004,
+    "total_detections": 4,
+    "total_checklists_with_species": 4,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 4,
+    "highest_occurrence_rate": 0.0193
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L271680",
+      "name": "Seven Mile Point Conservancy (permanently closed)",
+      "coordinates": {
+        "latitude": 47.3702583,
+        "longitude": -88.4190416
+      },
+      "occurrence": {
+        "rate": 0.0193,
+        "lift": 45.76,
+        "detection_count": 4,
+        "total_checklists": 207,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.2,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "4": 0.0909,
+        "5": 0.375,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.871746Z",
+    "data_version": "Dec-2025"
+  }
+}

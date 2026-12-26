@@ -1,0 +1,60 @@
+{
+  "species": {
+    "common_name": "Red Phalarope",
+    "code": "redpha",
+    "scientific_name": "Phalaropus fulicarius"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0001,
+    "total_detections": 1,
+    "total_checklists_with_species": 1,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 1,
+    "highest_occurrence_rate": 0.0109
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1004284",
+      "name": "Hebard Park",
+      "coordinates": {
+        "latitude": 47.478863,
+        "longitude": -87.9503417
+      },
+      "occurrence": {
+        "rate": 0.0109,
+        "lift": 102.96,
+        "detection_count": 1,
+        "total_checklists": 92,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "summer": 0.0,
+        "fall": 0.0137,
+        "winter": 0.0
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0238,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.873331Z",
+    "data_version": "Dec-2025"
+  }
+}

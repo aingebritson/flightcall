@@ -1,0 +1,57 @@
+{
+  "species": {
+    "common_name": "Yellow-throated Warbler",
+    "code": "yewarb",
+    "scientific_name": "Setophaga dominica"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0001,
+    "total_detections": 1,
+    "total_checklists_with_species": 1,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 1,
+    "highest_occurrence_rate": 0.0034
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L443388",
+      "name": "Isle Royale NP (use more specific hotspot if possible)",
+      "coordinates": {
+        "latitude": 48.0099439,
+        "longitude": -88.8519405
+      },
+      "occurrence": {
+        "rate": 0.0034,
+        "lift": 32.22,
+        "detection_count": 1,
+        "total_checklists": 294,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0063,
+        "fall": 0.0
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0141,
+        "8": 0.0,
+        "9": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.837631Z",
+    "data_version": "Dec-2025"
+  }
+}

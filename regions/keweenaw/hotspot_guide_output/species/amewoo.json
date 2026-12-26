@@ -1,0 +1,129 @@
+{
+  "species": {
+    "common_name": "American Three-toed Woodpecker",
+    "code": "amewoo",
+    "scientific_name": "Picoides dorsalis"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0004,
+    "total_detections": 4,
+    "total_checklists_with_species": 4,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 3
+  },
+  "summary": {
+    "total_hotspots_detected": 3,
+    "total_detections": 4,
+    "highest_occurrence_rate": 0.04
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L2352546",
+      "name": "Lac La Belle",
+      "coordinates": {
+        "latitude": 47.3745234,
+        "longitude": -88.0106163
+      },
+      "occurrence": {
+        "rate": 0.04,
+        "lift": 94.72,
+        "detection_count": 1,
+        "total_checklists": 25,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.1667
+      },
+      "monthly": {
+        "2": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "12": 0.3333
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L985986",
+      "name": "Hunter's Point Trail",
+      "coordinates": {
+        "latitude": 47.4744323,
+        "longitude": -87.8961557
+      },
+      "occurrence": {
+        "rate": 0.007,
+        "lift": 16.56,
+        "detection_count": 2,
+        "total_checklists": 286,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.1176
+      },
+      "monthly": {
+        "1": 0.25,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L3021003",
+      "name": "Isle Royale NP--Rock Harbor VC",
+      "coordinates": {
+        "latitude": 48.1461807,
+        "longitude": -88.4856892
+      },
+      "occurrence": {
+        "rate": 0.0028,
+        "lift": 6.6,
+        "detection_count": 1,
+        "total_checklists": 359,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0455,
+        "summer": 0.0,
+        "fall": 0.0
+      },
+      "monthly": {
+        "5": 0.0455,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.714187Z",
+    "data_version": "Dec-2025"
+  }
+}

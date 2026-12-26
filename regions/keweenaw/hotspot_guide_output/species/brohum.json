@@ -1,0 +1,57 @@
+{
+  "species": {
+    "common_name": "Broad-billed Hummingbird",
+    "code": "brohum",
+    "scientific_name": "Cynanthus latirostris"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0001,
+    "total_detections": 1,
+    "total_checklists_with_species": 1,
+    "total_checklists_countywide": 9472,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 1,
+    "highest_occurrence_rate": 0.04
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L2352546",
+      "name": "Lac La Belle",
+      "coordinates": {
+        "latitude": 47.3745234,
+        "longitude": -88.0106163
+      },
+      "occurrence": {
+        "rate": 0.04,
+        "lift": 378.88,
+        "detection_count": 1,
+        "total_checklists": 25,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "summer": 0.1,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "2": 0.0,
+        "6": 0.25,
+        "7": 0.0,
+        "8": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T18:26:40.831847Z",
+    "data_version": "Dec-2025"
+  }
+}
