@@ -1,0 +1,105 @@
+{
+  "species": {
+    "common_name": "Tricolored Heron",
+    "code": "triher",
+    "scientific_name": "Egretta tricolor"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0133,
+    "total_detections": 443,
+    "total_checklists_with_species": 443,
+    "total_checklists_countywide": 33238,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 443,
+    "highest_occurrence_rate": 0.0275
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L248057",
+      "name": "Pte. Mouillee SGA (permit required Sep 1-Dec 31)",
+      "coordinates": {
+        "latitude": 42.0364452,
+        "longitude": -83.2114657
+      },
+      "occurrence": {
+        "rate": 0.0275,
+        "lift": 2.07,
+        "detection_count": 341,
+        "total_checklists": 12387,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.1,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0292,
+        "summer": 0.0224,
+        "fall": 0.0389,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0168,
+        "5": 0.0437,
+        "6": 0.0214,
+        "7": 0.0231,
+        "8": 0.0462,
+        "9": 0.0075,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L612903",
+      "name": "Erie Marsh Preserve/Gun Club (no access Sep 1-Jan 1)",
+      "coordinates": {
+        "latitude": 41.7642459,
+        "longitude": -83.4719821
+      },
+      "occurrence": {
+        "rate": 0.0212,
+        "lift": 1.59,
+        "detection_count": 102,
+        "total_checklists": 4812,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0331,
+        "summer": 0.0157,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0123,
+        "5": 0.0602,
+        "6": 0.0,
+        "7": 0.0237,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:29:55.890793Z",
+    "data_version": "Dec-2025"
+  }
+}

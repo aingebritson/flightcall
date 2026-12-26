@@ -1,0 +1,105 @@
+{
+  "species": {
+    "common_name": "Black-headed Gull",
+    "code": "blagul",
+    "scientific_name": "Chroicocephalus ridibundus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0018,
+    "total_detections": 60,
+    "total_checklists_with_species": 60,
+    "total_checklists_countywide": 33238,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 60,
+    "highest_occurrence_rate": 0.0048
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L248057",
+      "name": "Pte. Mouillee SGA (permit required Sep 1-Dec 31)",
+      "coordinates": {
+        "latitude": 42.0364452,
+        "longitude": -83.2114657
+      },
+      "occurrence": {
+        "rate": 0.0048,
+        "lift": 2.64,
+        "detection_count": 59,
+        "total_checklists": 12387,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0008,
+        "summer": 0.0003,
+        "fall": 0.0162,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0015,
+        "6": 0.0008,
+        "7": 0.0,
+        "8": 0.0195,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L612903",
+      "name": "Erie Marsh Preserve/Gun Club (no access Sep 1-Jan 1)",
+      "coordinates": {
+        "latitude": 41.7642459,
+        "longitude": -83.4719821
+      },
+      "occurrence": {
+        "rate": 0.0002,
+        "lift": 0.12,
+        "detection_count": 1,
+        "total_checklists": 4812,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.002,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0058,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:29:55.908499Z",
+    "data_version": "Dec-2025"
+  }
+}

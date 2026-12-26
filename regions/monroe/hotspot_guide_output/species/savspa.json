@@ -1,0 +1,825 @@
+{
+  "species": {
+    "common_name": "Savannah Sparrow",
+    "code": "savspa",
+    "scientific_name": "Passerculus sandwichensis"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.1281,
+    "total_detections": 4259,
+    "total_checklists_with_species": 4259,
+    "total_checklists_countywide": 33238,
+    "hotspots_detected": 21
+  },
+  "summary": {
+    "total_hotspots_detected": 21,
+    "total_detections": 4259,
+    "highest_occurrence_rate": 0.5428
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L911917",
+      "name": "Antenna Farm",
+      "coordinates": {
+        "latitude": 42.0176881,
+        "longitude": -83.2436657
+      },
+      "occurrence": {
+        "rate": 0.5428,
+        "lift": 4.24,
+        "detection_count": 1345,
+        "total_checklists": 2478,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 3.2,
+        "max_count": 25
+      },
+      "seasonal": {
+        "spring": 0.7313,
+        "summer": 0.6896,
+        "fall": 0.2089,
+        "winter": 0.005
+      },
+      "monthly": {
+        "1": 0.0068,
+        "2": 0.0,
+        "3": 0.0333,
+        "4": 0.6071,
+        "5": 0.821,
+        "6": 0.7643,
+        "7": 0.6154,
+        "8": 0.2193,
+        "9": 0.4737,
+        "10": 0.2812,
+        "11": 0.037,
+        "12": 0.0067
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L3785362",
+      "name": "Whiteford Township Community Park",
+      "coordinates": {
+        "latitude": 41.7445485,
+        "longitude": -83.66135
+      },
+      "occurrence": {
+        "rate": 0.3138,
+        "lift": 2.45,
+        "detection_count": 488,
+        "total_checklists": 1555,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 4.2,
+        "max_count": 20
+      },
+      "seasonal": {
+        "spring": 0.4363,
+        "summer": 0.7,
+        "fall": 0.0782,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0187,
+        "4": 0.5309,
+        "5": 0.5876,
+        "6": 0.7318,
+        "7": 0.6685,
+        "8": 0.1008,
+        "9": 0.0533,
+        "10": 0.125,
+        "11": 0.0167,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L17576692",
+      "name": "Crystal Waters SGA",
+      "coordinates": {
+        "latitude": 42.0718761,
+        "longitude": -83.5634372
+      },
+      "occurrence": {
+        "rate": 0.1667,
+        "lift": 1.3,
+        "detection_count": 44,
+        "total_checklists": 264,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.8,
+        "max_count": 13
+      },
+      "seasonal": {
+        "spring": 0.1795,
+        "summer": 0.4894,
+        "fall": 0.0843,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.2069,
+        "5": 0.2667,
+        "6": 0.4828,
+        "7": 0.5,
+        "8": 0.2857,
+        "9": 0.0833,
+        "10": 0.1429,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 4,
+      "locality_id": "L248057",
+      "name": "Pte. Mouillee SGA (permit required Sep 1-Dec 31)",
+      "coordinates": {
+        "latitude": 42.0364452,
+        "longitude": -83.2114657
+      },
+      "occurrence": {
+        "rate": 0.1567,
+        "lift": 1.22,
+        "detection_count": 1941,
+        "total_checklists": 12387,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.3,
+        "max_count": 40
+      },
+      "seasonal": {
+        "spring": 0.1864,
+        "summer": 0.1325,
+        "fall": 0.1778,
+        "winter": 0.0305
+      },
+      "monthly": {
+        "1": 0.0216,
+        "2": 0.0,
+        "3": 0.0081,
+        "4": 0.1682,
+        "5": 0.2454,
+        "6": 0.1339,
+        "7": 0.1316,
+        "8": 0.1768,
+        "9": 0.2285,
+        "10": 0.2045,
+        "11": 0.0551,
+        "12": 0.0578
+      }
+    },
+    {
+      "rank": 5,
+      "locality_id": "L474351",
+      "name": "Woodtick Peninsula",
+      "coordinates": {
+        "latitude": 41.7736922,
+        "longitude": -83.4398117
+      },
+      "occurrence": {
+        "rate": 0.125,
+        "lift": 0.98,
+        "detection_count": 12,
+        "total_checklists": 96,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.2,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.0455,
+        "summer": 0.0,
+        "fall": 0.1692
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0909,
+        "6": 0.0,
+        "8": 0.25,
+        "9": 0.4,
+        "10": 0.5,
+        "11": 0.0244
+      }
+    },
+    {
+      "rank": 6,
+      "locality_id": "L5630862",
+      "name": "Detroit River IWR--Fix Unit",
+      "coordinates": {
+        "latitude": 41.9719707,
+        "longitude": -83.2638114
+      },
+      "occurrence": {
+        "rate": 0.0976,
+        "lift": 0.76,
+        "detection_count": 8,
+        "total_checklists": 82,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 3.4,
+        "max_count": 16
+      },
+      "seasonal": {
+        "spring": 0.0303,
+        "summer": 0.3889,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0909,
+        "6": 0.25,
+        "7": 0.6667,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 7,
+      "locality_id": "L3504600",
+      "name": "Munson Park",
+      "coordinates": {
+        "latitude": 41.9309538,
+        "longitude": -83.4344459
+      },
+      "occurrence": {
+        "rate": 0.0785,
+        "lift": 0.61,
+        "detection_count": 19,
+        "total_checklists": 242,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.1,
+        "max_count": 6
+      },
+      "seasonal": {
+        "spring": 0.0337,
+        "summer": 0.2368,
+        "fall": 0.0959,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0833,
+        "5": 0.0417,
+        "6": 0.2,
+        "7": 0.2778,
+        "8": 0.1333,
+        "9": 0.0833,
+        "10": 0.2,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 8,
+      "locality_id": "L612903",
+      "name": "Erie Marsh Preserve/Gun Club (no access Sep 1-Jan 1)",
+      "coordinates": {
+        "latitude": 41.7642459,
+        "longitude": -83.4719821
+      },
+      "occurrence": {
+        "rate": 0.064,
+        "lift": 0.5,
+        "detection_count": 308,
+        "total_checklists": 4812,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.7,
+        "max_count": 10
+      },
+      "seasonal": {
+        "spring": 0.0898,
+        "summer": 0.0569,
+        "fall": 0.0207,
+        "winter": 0.005
+      },
+      "monthly": {
+        "1": 0.0147,
+        "2": 0.0,
+        "3": 0.0135,
+        "4": 0.0939,
+        "5": 0.1075,
+        "6": 0.0233,
+        "7": 0.074,
+        "8": 0.0224,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 9,
+      "locality_id": "L4580470",
+      "name": "Monroe County Community College",
+      "coordinates": {
+        "latitude": 41.9169803,
+        "longitude": -83.4670239
+      },
+      "occurrence": {
+        "rate": 0.0333,
+        "lift": 0.26,
+        "detection_count": 1,
+        "total_checklists": 30,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0588,
+        "summer": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "6": 0.0
+      }
+    },
+    {
+      "rank": 10,
+      "locality_id": "L4117779",
+      "name": "Monroe Charter Twp. Park",
+      "coordinates": {
+        "latitude": 41.9037903,
+        "longitude": -83.4388133
+      },
+      "occurrence": {
+        "rate": 0.0312,
+        "lift": 0.24,
+        "detection_count": 1,
+        "total_checklists": 32,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0769,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "6": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 11,
+      "locality_id": "L15773090",
+      "name": "Erie Rd. and Public Beach Access",
+      "coordinates": {
+        "latitude": 41.7944141,
+        "longitude": -83.4436941
+      },
+      "occurrence": {
+        "rate": 0.0205,
+        "lift": 0.16,
+        "detection_count": 12,
+        "total_checklists": 585,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 0.8,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0144,
+        "summer": 0.0,
+        "fall": 0.0268,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0455,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0714,
+        "10": 0.034,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 12,
+      "locality_id": "L9657202",
+      "name": "Detroit River IWR--Port Sunlight Rd. marshes",
+      "coordinates": {
+        "latitude": 41.9960818,
+        "longitude": -83.2430788
+      },
+      "occurrence": {
+        "rate": 0.0173,
+        "lift": 0.14,
+        "detection_count": 4,
+        "total_checklists": 231,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 4.0,
+        "max_count": 13
+      },
+      "seasonal": {
+        "spring": 0.05,
+        "summer": 0.0333,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0968,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0667,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 13,
+      "locality_id": "L936984",
+      "name": "Petersburg SGA",
+      "coordinates": {
+        "latitude": 41.880106,
+        "longitude": -83.6895561
+      },
+      "occurrence": {
+        "rate": 0.0147,
+        "lift": 0.11,
+        "detection_count": 10,
+        "total_checklists": 682,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.6,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.014,
+        "summer": 0.0267,
+        "fall": 0.0086,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0102,
+        "5": 0.0173,
+        "6": 0.0261,
+        "7": 0.0286,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0588,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 14,
+      "locality_id": "L18323126",
+      "name": "Wheeler Preserve",
+      "coordinates": {
+        "latitude": 41.739454,
+        "longitude": -83.6433765
+      },
+      "occurrence": {
+        "rate": 0.0145,
+        "lift": 0.11,
+        "detection_count": 1,
+        "total_checklists": 69,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.05,
+        "fall": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0588,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 15,
+      "locality_id": "L3732642",
+      "name": "West County Park",
+      "coordinates": {
+        "latitude": 41.9626534,
+        "longitude": -83.6320227
+      },
+      "occurrence": {
+        "rate": 0.0138,
+        "lift": 0.11,
+        "detection_count": 2,
+        "total_checklists": 145,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0392,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0714,
+        "5": 0.0357,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 16,
+      "locality_id": "L2318019",
+      "name": "Erie SGA--Bay Creek Rd.",
+      "coordinates": {
+        "latitude": 41.7579806,
+        "longitude": -83.4797822
+      },
+      "occurrence": {
+        "rate": 0.0132,
+        "lift": 0.1,
+        "detection_count": 14,
+        "total_checklists": 1057,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.3,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0194,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0195,
+        "5": 0.0304,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 17,
+      "locality_id": "L4559475",
+      "name": "River Raisin National Battlefield Park",
+      "coordinates": {
+        "latitude": 41.9129126,
+        "longitude": -83.377111
+      },
+      "occurrence": {
+        "rate": 0.012,
+        "lift": 0.09,
+        "detection_count": 2,
+        "total_checklists": 167,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0364,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0435,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 18,
+      "locality_id": "L391390",
+      "name": "Sterling SP",
+      "coordinates": {
+        "latitude": 41.9184523,
+        "longitude": -83.3351512
+      },
+      "occurrence": {
+        "rate": 0.0095,
+        "lift": 0.07,
+        "detection_count": 42,
+        "total_checklists": 4440,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.2,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.0125,
+        "summer": 0.0073,
+        "fall": 0.0129,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0041,
+        "4": 0.015,
+        "5": 0.0193,
+        "6": 0.0078,
+        "7": 0.0069,
+        "8": 0.0049,
+        "9": 0.0019,
+        "10": 0.0383,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 19,
+      "locality_id": "L37949010",
+      "name": "Cabela\u2019s Pond",
+      "coordinates": {
+        "latitude": 41.962366,
+        "longitude": -83.678429
+      },
+      "occurrence": {
+        "rate": 0.0086,
+        "lift": 0.07,
+        "detection_count": 1,
+        "total_checklists": 116,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.1667,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "2": 0.0,
+        "4": 0.0,
+        "6": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 20,
+      "locality_id": "L1051705",
+      "name": "Whiting Power Plant",
+      "coordinates": {
+        "latitude": 41.7923366,
+        "longitude": -83.448801
+      },
+      "occurrence": {
+        "rate": 0.0063,
+        "lift": 0.05,
+        "detection_count": 2,
+        "total_checklists": 320,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.5,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0118,
+        "summer": 0.0,
+        "fall": 0.0192,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0455,
+        "6": 0.0,
+        "8": 0.1111,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 21,
+      "locality_id": "L2806470",
+      "name": "Sterling SP--Union Camp Marsh",
+      "coordinates": {
+        "latitude": 41.906761,
+        "longitude": -83.3628953
+      },
+      "occurrence": {
+        "rate": 0.0056,
+        "lift": 0.04,
+        "detection_count": 2,
+        "total_checklists": 360,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.011,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.022,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:29:55.877237Z",
+    "data_version": "Dec-2025"
+  }
+}

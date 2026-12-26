@@ -1,0 +1,4624 @@
+{
+  "hotspot": {
+    "locality_id": "L612903",
+    "name": "Erie Marsh Preserve/Gun Club (no access Sep 1-Jan 1)",
+    "coordinates": {
+      "latitude": 41.7642459,
+      "longitude": -83.4719821
+    }
+  },
+  "effort": {
+    "total_complete_checklists": 4812,
+    "total_species_detected": 270,
+    "monthly_checklists": {
+      "1": 136,
+      "2": 177,
+      "3": 370,
+      "4": 1140,
+      "5": 1330,
+      "6": 172,
+      "7": 338,
+      "8": 981,
+      "9": 46,
+      "10": 14,
+      "11": 23,
+      "12": 85
+    }
+  },
+  "species": [
+    {
+      "rank": 1,
+      "common_name": "Red-winged Blackbird",
+      "code": "redbla",
+      "scientific_name": "Agelaius phoeniceus",
+      "occurrence_rate": 0.8608,
+      "lift": 1.23,
+      "detection_count": 4142,
+      "average_count": 118.4,
+      "max_count": 79573,
+      "seasonal": {
+        "spring": 0.9092,
+        "summer": 0.9314,
+        "fall": 0.8412,
+        "winter": 0.4774
+      }
+    },
+    {
+      "rank": 2,
+      "common_name": "Great Blue Heron",
+      "code": "greher",
+      "scientific_name": "Ardea herodias",
+      "occurrence_rate": 0.8483,
+      "lift": 1.44,
+      "detection_count": 4082,
+      "average_count": 6.7,
+      "max_count": 246,
+      "seasonal": {
+        "spring": 0.8278,
+        "summer": 0.9549,
+        "fall": 0.9342,
+        "winter": 0.6281
+      }
+    },
+    {
+      "rank": 3,
+      "common_name": "Canada Goose",
+      "code": "cangoo",
+      "scientific_name": "Branta canadensis",
+      "occurrence_rate": 0.825,
+      "lift": 1.24,
+      "detection_count": 3970,
+      "average_count": 27.3,
+      "max_count": 1500,
+      "seasonal": {
+        "spring": 0.9018,
+        "summer": 0.7941,
+        "fall": 0.7115,
+        "winter": 0.6206
+      }
+    },
+    {
+      "rank": 4,
+      "common_name": "Bald Eagle",
+      "code": "baleag",
+      "scientific_name": "Haliaeetus leucocephalus",
+      "occurrence_rate": 0.8013,
+      "lift": 1.5,
+      "detection_count": 3856,
+      "average_count": 4.3,
+      "max_count": 77,
+      "seasonal": {
+        "spring": 0.8426,
+        "summer": 0.7647,
+        "fall": 0.7274,
+        "winter": 0.7513
+      }
+    },
+    {
+      "rank": 5,
+      "common_name": "Mallard",
+      "code": "mallar",
+      "scientific_name": "Anas platyrhynchos",
+      "occurrence_rate": 0.7916,
+      "lift": 1.23,
+      "detection_count": 3809,
+      "average_count": 28.1,
+      "max_count": 2575,
+      "seasonal": {
+        "spring": 0.8021,
+        "summer": 0.7529,
+        "fall": 0.7773,
+        "winter": 0.804
+      }
+    },
+    {
+      "rank": 6,
+      "common_name": "Great Egret",
+      "code": "greegr",
+      "scientific_name": "Ardea alba",
+      "occurrence_rate": 0.7818,
+      "lift": 1.51,
+      "detection_count": 3762,
+      "average_count": 17.3,
+      "max_count": 413,
+      "seasonal": {
+        "spring": 0.7989,
+        "summer": 0.9529,
+        "fall": 0.9436,
+        "winter": 0.0075
+      }
+    },
+    {
+      "rank": 7,
+      "common_name": "Killdeer",
+      "code": "killde",
+      "scientific_name": "Charadrius vociferus",
+      "occurrence_rate": 0.7598,
+      "lift": 1.31,
+      "detection_count": 3656,
+      "average_count": 9.1,
+      "max_count": 174,
+      "seasonal": {
+        "spring": 0.7743,
+        "summer": 0.9,
+        "fall": 0.859,
+        "winter": 0.2111
+      }
+    },
+    {
+      "rank": 8,
+      "common_name": "Tree Swallow",
+      "code": "treswa",
+      "scientific_name": "Tachycineta bicolor",
+      "occurrence_rate": 0.7537,
+      "lift": 1.49,
+      "detection_count": 3627,
+      "average_count": 43.0,
+      "max_count": 4496,
+      "seasonal": {
+        "spring": 0.8556,
+        "summer": 0.9,
+        "fall": 0.6936,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 9,
+      "common_name": "Ring-billed Gull",
+      "code": "ringul",
+      "scientific_name": "Larus delawarensis",
+      "occurrence_rate": 0.7352,
+      "lift": 1.19,
+      "detection_count": 3538,
+      "average_count": 26.9,
+      "max_count": 2000,
+      "seasonal": {
+        "spring": 0.7447,
+        "summer": 0.6353,
+        "fall": 0.7791,
+        "winter": 0.6784
+      }
+    },
+    {
+      "rank": 10,
+      "common_name": "Song Sparrow",
+      "code": "sonspa",
+      "scientific_name": "Melospiza melodia",
+      "occurrence_rate": 0.7294,
+      "lift": 1.29,
+      "detection_count": 3510,
+      "average_count": 4.9,
+      "max_count": 103,
+      "seasonal": {
+        "spring": 0.7715,
+        "summer": 0.849,
+        "fall": 0.6429,
+        "winter": 0.5075
+      }
+    },
+    {
+      "rank": 11,
+      "common_name": "American Robin",
+      "code": "amerob",
+      "scientific_name": "Turdus migratorius",
+      "occurrence_rate": 0.7032,
+      "lift": 1.24,
+      "detection_count": 3384,
+      "average_count": 7.4,
+      "max_count": 247,
+      "seasonal": {
+        "spring": 0.8123,
+        "summer": 0.7922,
+        "fall": 0.5028,
+        "winter": 0.3467
+      }
+    },
+    {
+      "rank": 12,
+      "common_name": "Double-crested Cormorant",
+      "code": "doucor",
+      "scientific_name": "Nannopterum auritum",
+      "occurrence_rate": 0.6914,
+      "lift": 1.36,
+      "detection_count": 3327,
+      "average_count": 20.7,
+      "max_count": 750,
+      "seasonal": {
+        "spring": 0.7232,
+        "summer": 0.6843,
+        "fall": 0.8487,
+        "winter": 0.0528
+      }
+    },
+    {
+      "rank": 13,
+      "common_name": "Barn Swallow",
+      "code": "barswa",
+      "scientific_name": "Hirundo rustica",
+      "occurrence_rate": 0.6081,
+      "lift": 1.49,
+      "detection_count": 2926,
+      "average_count": 12.9,
+      "max_count": 560,
+      "seasonal": {
+        "spring": 0.5831,
+        "summer": 0.8667,
+        "fall": 0.7782,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 14,
+      "common_name": "Common Grackle",
+      "code": "comgra",
+      "scientific_name": "Quiscalus quiscula",
+      "occurrence_rate": 0.6076,
+      "lift": 1.29,
+      "detection_count": 2924,
+      "average_count": 48.7,
+      "max_count": 50000,
+      "seasonal": {
+        "spring": 0.7317,
+        "summer": 0.6373,
+        "fall": 0.4267,
+        "winter": 0.1683
+      }
+    },
+    {
+      "rank": 15,
+      "common_name": "Mute Swan",
+      "code": "mutswa",
+      "scientific_name": "Cygnus olor",
+      "occurrence_rate": 0.5923,
+      "lift": 1.38,
+      "detection_count": 2850,
+      "average_count": 8.3,
+      "max_count": 80,
+      "seasonal": {
+        "spring": 0.6004,
+        "summer": 0.4882,
+        "fall": 0.5799,
+        "winter": 0.701
+      }
+    },
+    {
+      "rank": 16,
+      "common_name": "Northern Cardinal",
+      "code": "norcar",
+      "scientific_name": "Cardinalis cardinalis",
+      "occurrence_rate": 0.5898,
+      "lift": 1.24,
+      "detection_count": 2838,
+      "average_count": 2.9,
+      "max_count": 38,
+      "seasonal": {
+        "spring": 0.6204,
+        "summer": 0.5863,
+        "fall": 0.5028,
+        "winter": 0.608
+      }
+    },
+    {
+      "rank": 17,
+      "common_name": "European Starling",
+      "code": "eursta",
+      "scientific_name": "Sturnus vulgaris",
+      "occurrence_rate": 0.5565,
+      "lift": 1.04,
+      "detection_count": 2678,
+      "average_count": 300.0,
+      "max_count": 290000,
+      "seasonal": {
+        "spring": 0.5162,
+        "summer": 0.6137,
+        "fall": 0.7011,
+        "winter": 0.3844
+      }
+    },
+    {
+      "rank": 18,
+      "common_name": "Wood Duck",
+      "code": "wooduc",
+      "scientific_name": "Aix sponsa",
+      "occurrence_rate": 0.517,
+      "lift": 1.55,
+      "detection_count": 2488,
+      "average_count": 6.2,
+      "max_count": 200,
+      "seasonal": {
+        "spring": 0.5285,
+        "summer": 0.5608,
+        "fall": 0.625,
+        "winter": 0.0905
+      }
+    },
+    {
+      "rank": 19,
+      "common_name": "Lesser Yellowlegs",
+      "code": "lesyel",
+      "scientific_name": "Tringa flavipes",
+      "occurrence_rate": 0.5017,
+      "lift": 1.81,
+      "detection_count": 2414,
+      "average_count": 13.9,
+      "max_count": 391,
+      "seasonal": {
+        "spring": 0.4426,
+        "summer": 0.5745,
+        "fall": 0.812,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 20,
+      "common_name": "Northern Yellow Warbler",
+      "code": "norwar",
+      "scientific_name": "Setophaga aestiva",
+      "occurrence_rate": 0.4857,
+      "lift": 1.58,
+      "detection_count": 2337,
+      "average_count": 15.6,
+      "max_count": 350,
+      "seasonal": {
+        "spring": 0.5982,
+        "summer": 0.7412,
+        "fall": 0.2444,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 21,
+      "common_name": "American Goldfinch",
+      "code": "amegol",
+      "scientific_name": "Spinus tristis",
+      "occurrence_rate": 0.4701,
+      "lift": 1.07,
+      "detection_count": 2262,
+      "average_count": 4.4,
+      "max_count": 60,
+      "seasonal": {
+        "spring": 0.3465,
+        "summer": 0.6765,
+        "fall": 0.7303,
+        "winter": 0.392
+      }
+    },
+    {
+      "rank": 22,
+      "common_name": "House Sparrow",
+      "code": "houspa",
+      "scientific_name": "Passer domesticus",
+      "occurrence_rate": 0.4576,
+      "lift": 2.07,
+      "detection_count": 2202,
+      "average_count": 3.7,
+      "max_count": 60,
+      "seasonal": {
+        "spring": 0.5116,
+        "summer": 0.5627,
+        "fall": 0.3581,
+        "winter": 0.2035
+      }
+    },
+    {
+      "rank": 23,
+      "common_name": "Mourning Dove",
+      "code": "moudov",
+      "scientific_name": "Zenaida macroura",
+      "occurrence_rate": 0.4551,
+      "lift": 1.03,
+      "detection_count": 2190,
+      "average_count": 3.0,
+      "max_count": 185,
+      "seasonal": {
+        "spring": 0.4229,
+        "summer": 0.5745,
+        "fall": 0.5526,
+        "winter": 0.2714
+      }
+    },
+    {
+      "rank": 24,
+      "common_name": "Caspian Tern",
+      "code": "caster",
+      "scientific_name": "Hydroprogne caspia",
+      "occurrence_rate": 0.451,
+      "lift": 1.4,
+      "detection_count": 2170,
+      "average_count": 11.5,
+      "max_count": 150,
+      "seasonal": {
+        "spring": 0.3602,
+        "summer": 0.5294,
+        "fall": 0.8242,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 25,
+      "common_name": "Downy Woodpecker",
+      "code": "dowwoo",
+      "scientific_name": "Dryobates pubescens",
+      "occurrence_rate": 0.4167,
+      "lift": 1.39,
+      "detection_count": 2005,
+      "average_count": 2.2,
+      "max_count": 30,
+      "seasonal": {
+        "spring": 0.4592,
+        "summer": 0.3333,
+        "fall": 0.3008,
+        "winter": 0.5302
+      }
+    },
+    {
+      "rank": 26,
+      "common_name": "Blue-winged Teal",
+      "code": "blutea",
+      "scientific_name": "Spatula discors",
+      "occurrence_rate": 0.4131,
+      "lift": 1.48,
+      "detection_count": 1988,
+      "average_count": 11.3,
+      "max_count": 150,
+      "seasonal": {
+        "spring": 0.4951,
+        "summer": 0.2431,
+        "fall": 0.4305,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 27,
+      "common_name": "Pied-billed Grebe",
+      "code": "piegre",
+      "scientific_name": "Podilymbus podiceps",
+      "occurrence_rate": 0.4067,
+      "lift": 1.16,
+      "detection_count": 1957,
+      "average_count": 3.2,
+      "max_count": 68,
+      "seasonal": {
+        "spring": 0.3951,
+        "summer": 0.4882,
+        "fall": 0.5442,
+        "winter": 0.0176
+      }
+    },
+    {
+      "rank": 28,
+      "common_name": "Eastern Kingbird",
+      "code": "easkin",
+      "scientific_name": "Tyrannus tyrannus",
+      "occurrence_rate": 0.4038,
+      "lift": 1.41,
+      "detection_count": 1943,
+      "average_count": 3.0,
+      "max_count": 43,
+      "seasonal": {
+        "spring": 0.3208,
+        "summer": 0.7255,
+        "fall": 0.6222,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 29,
+      "common_name": "Spotted Sandpiper",
+      "code": "sposan",
+      "scientific_name": "Actitis macularius",
+      "occurrence_rate": 0.4011,
+      "lift": 1.66,
+      "detection_count": 1930,
+      "average_count": 3.0,
+      "max_count": 35,
+      "seasonal": {
+        "spring": 0.3937,
+        "summer": 0.7373,
+        "fall": 0.4098,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 30,
+      "common_name": "Trumpeter Swan",
+      "code": "truswa",
+      "scientific_name": "Cygnus buccinator",
+      "occurrence_rate": 0.3973,
+      "lift": 4.3,
+      "detection_count": 1912,
+      "average_count": 3.2,
+      "max_count": 30,
+      "seasonal": {
+        "spring": 0.394,
+        "summer": 0.5157,
+        "fall": 0.3759,
+        "winter": 0.3266
+      }
+    },
+    {
+      "rank": 31,
+      "common_name": "Greater Yellowlegs",
+      "code": "greyel",
+      "scientific_name": "Tringa melanoleuca",
+      "occurrence_rate": 0.3946,
+      "lift": 2.0,
+      "detection_count": 1899,
+      "average_count": 4.5,
+      "max_count": 100,
+      "seasonal": {
+        "spring": 0.3475,
+        "summer": 0.4078,
+        "fall": 0.6617,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 32,
+      "common_name": "American Herring Gull",
+      "code": "amegul",
+      "scientific_name": "Larus smithsonianus",
+      "occurrence_rate": 0.3845,
+      "lift": 0.94,
+      "detection_count": 1850,
+      "average_count": 9.6,
+      "max_count": 800,
+      "seasonal": {
+        "spring": 0.4789,
+        "summer": 0.1353,
+        "fall": 0.1814,
+        "winter": 0.5729
+      }
+    },
+    {
+      "rank": 33,
+      "common_name": "American White Pelican",
+      "code": "amepel",
+      "scientific_name": "Pelecanus erythrorhynchos",
+      "occurrence_rate": 0.3803,
+      "lift": 1.59,
+      "detection_count": 1830,
+      "average_count": 30.8,
+      "max_count": 812,
+      "seasonal": {
+        "spring": 0.5465,
+        "summer": 0.2,
+        "fall": 0.1617,
+        "winter": 0.0101
+      }
+    },
+    {
+      "rank": 34,
+      "common_name": "Brown-headed Cowbird",
+      "code": "brocow",
+      "scientific_name": "Molothrus ater",
+      "occurrence_rate": 0.3628,
+      "lift": 1.4,
+      "detection_count": 1746,
+      "average_count": 6.0,
+      "max_count": 1000,
+      "seasonal": {
+        "spring": 0.5113,
+        "summer": 0.351,
+        "fall": 0.0912,
+        "winter": 0.0452
+      }
+    },
+    {
+      "rank": 35,
+      "common_name": "Common Yellowthroat",
+      "code": "comyel",
+      "scientific_name": "Geothlypis trichas",
+      "occurrence_rate": 0.335,
+      "lift": 1.16,
+      "detection_count": 1612,
+      "average_count": 3.1,
+      "max_count": 73,
+      "seasonal": {
+        "spring": 0.3092,
+        "summer": 0.7725,
+        "fall": 0.313,
+        "winter": 0.0176
+      }
+    },
+    {
+      "rank": 36,
+      "common_name": "Purple Martin",
+      "code": "purmar",
+      "scientific_name": "Progne subis",
+      "occurrence_rate": 0.3275,
+      "lift": 1.63,
+      "detection_count": 1576,
+      "average_count": 73.3,
+      "max_count": 1400,
+      "seasonal": {
+        "spring": 0.2268,
+        "summer": 0.4451,
+        "fall": 0.6626,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 37,
+      "common_name": "Eastern Warbling Vireo",
+      "code": "easvir",
+      "scientific_name": "Vireo gilvus",
+      "occurrence_rate": 0.3148,
+      "lift": 1.54,
+      "detection_count": 1515,
+      "average_count": 3.7,
+      "max_count": 50,
+      "seasonal": {
+        "spring": 0.3813,
+        "summer": 0.451,
+        "fall": 0.1898,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 38,
+      "common_name": "Gray Catbird",
+      "code": "gracat",
+      "scientific_name": "Dumetella carolinensis",
+      "occurrence_rate": 0.3121,
+      "lift": 1.43,
+      "detection_count": 1502,
+      "average_count": 3.8,
+      "max_count": 50,
+      "seasonal": {
+        "spring": 0.3356,
+        "summer": 0.4137,
+        "fall": 0.3177,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 39,
+      "common_name": "Belted Kingfisher",
+      "code": "belkin",
+      "scientific_name": "Megaceryle alcyon",
+      "occurrence_rate": 0.3074,
+      "lift": 1.79,
+      "detection_count": 1479,
+      "average_count": 1.3,
+      "max_count": 8,
+      "seasonal": {
+        "spring": 0.1894,
+        "summer": 0.2902,
+        "fall": 0.6109,
+        "winter": 0.3593
+      }
+    },
+    {
+      "rank": 40,
+      "common_name": "Gadwall",
+      "code": "gadwal",
+      "scientific_name": "Mareca strepera",
+      "occurrence_rate": 0.3063,
+      "lift": 1.43,
+      "detection_count": 1474,
+      "average_count": 46.1,
+      "max_count": 1360,
+      "seasonal": {
+        "spring": 0.4035,
+        "summer": 0.0627,
+        "fall": 0.0301,
+        "winter": 0.6633
+      }
+    },
+    {
+      "rank": 41,
+      "common_name": "Green-winged Teal",
+      "code": "gretea",
+      "scientific_name": "Anas crecca",
+      "occurrence_rate": 0.3013,
+      "lift": 1.6,
+      "detection_count": 1450,
+      "average_count": 14.9,
+      "max_count": 467,
+      "seasonal": {
+        "spring": 0.3303,
+        "summer": 0.2039,
+        "fall": 0.2782,
+        "winter": 0.2814
+      }
+    },
+    {
+      "rank": 42,
+      "common_name": "Pectoral Sandpiper",
+      "code": "pecsan",
+      "scientific_name": "Calidris melanotos",
+      "occurrence_rate": 0.2972,
+      "lift": 2.1,
+      "detection_count": 1430,
+      "average_count": 12.9,
+      "max_count": 200,
+      "seasonal": {
+        "spring": 0.2201,
+        "summer": 0.298,
+        "fall": 0.6137,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 43,
+      "common_name": "Least Sandpiper",
+      "code": "leasan",
+      "scientific_name": "Calidris minutilla",
+      "occurrence_rate": 0.2934,
+      "lift": 1.53,
+      "detection_count": 1412,
+      "average_count": 8.9,
+      "max_count": 160,
+      "seasonal": {
+        "spring": 0.1736,
+        "summer": 0.4255,
+        "fall": 0.6382,
+        "winter": 0.0578
+      }
+    },
+    {
+      "rank": 44,
+      "common_name": "Osprey",
+      "code": "osprey",
+      "scientific_name": "Pandion haliaetus",
+      "occurrence_rate": 0.2907,
+      "lift": 0.92,
+      "detection_count": 1399,
+      "average_count": 1.4,
+      "max_count": 12,
+      "seasonal": {
+        "spring": 0.2165,
+        "summer": 0.3824,
+        "fall": 0.5526,
+        "winter": 0.0025
+      }
+    },
+    {
+      "rank": 45,
+      "common_name": "American Coot",
+      "code": "amecoo",
+      "scientific_name": "Fulica americana",
+      "occurrence_rate": 0.2833,
+      "lift": 1.3,
+      "detection_count": 1363,
+      "average_count": 43.5,
+      "max_count": 2198,
+      "seasonal": {
+        "spring": 0.4187,
+        "summer": 0.1275,
+        "fall": 0.0348,
+        "winter": 0.1809
+      }
+    },
+    {
+      "rank": 46,
+      "common_name": "Northern House Wren",
+      "code": "norwre",
+      "scientific_name": "Troglodytes aedon",
+      "occurrence_rate": 0.2803,
+      "lift": 1.62,
+      "detection_count": 1349,
+      "average_count": 2.8,
+      "max_count": 42,
+      "seasonal": {
+        "spring": 0.3225,
+        "summer": 0.4039,
+        "fall": 0.2133,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 47,
+      "common_name": "Northern Flicker",
+      "code": "norfli",
+      "scientific_name": "Colaptes auratus",
+      "occurrence_rate": 0.2783,
+      "lift": 1.19,
+      "detection_count": 1339,
+      "average_count": 1.6,
+      "max_count": 25,
+      "seasonal": {
+        "spring": 0.3225,
+        "summer": 0.2824,
+        "fall": 0.2481,
+        "winter": 0.0377
+      }
+    },
+    {
+      "rank": 48,
+      "common_name": "Lesser Scaup",
+      "code": "lessca",
+      "scientific_name": "Aythya affinis",
+      "occurrence_rate": 0.2695,
+      "lift": 1.19,
+      "detection_count": 1297,
+      "average_count": 81.6,
+      "max_count": 6500,
+      "seasonal": {
+        "spring": 0.3813,
+        "summer": 0.0725,
+        "fall": 0.0611,
+        "winter": 0.2814
+      }
+    },
+    {
+      "rank": 49,
+      "common_name": "Northern Shoveler",
+      "code": "norsho",
+      "scientific_name": "Spatula clypeata",
+      "occurrence_rate": 0.2679,
+      "lift": 1.53,
+      "detection_count": 1289,
+      "average_count": 13.0,
+      "max_count": 352,
+      "seasonal": {
+        "spring": 0.375,
+        "summer": 0.0078,
+        "fall": 0.0789,
+        "winter": 0.3417
+      }
+    },
+    {
+      "rank": 50,
+      "common_name": "Dunlin",
+      "code": "dunlin",
+      "scientific_name": "Calidris alpina",
+      "occurrence_rate": 0.2664,
+      "lift": 1.57,
+      "detection_count": 1282,
+      "average_count": 67.6,
+      "max_count": 2000,
+      "seasonal": {
+        "spring": 0.4035,
+        "summer": 0.151,
+        "fall": 0.0498,
+        "winter": 0.0151
+      }
+    },
+    {
+      "rank": 51,
+      "common_name": "Bonaparte's Gull",
+      "code": "bongul",
+      "scientific_name": "Chroicocephalus philadelphia",
+      "occurrence_rate": 0.251,
+      "lift": 1.03,
+      "detection_count": 1208,
+      "average_count": 22.1,
+      "max_count": 1000,
+      "seasonal": {
+        "spring": 0.356,
+        "summer": 0.0333,
+        "fall": 0.1513,
+        "winter": 0.0477
+      }
+    },
+    {
+      "rank": 52,
+      "common_name": "Swamp Sparrow",
+      "code": "swaspa",
+      "scientific_name": "Melospiza georgiana",
+      "occurrence_rate": 0.2508,
+      "lift": 1.45,
+      "detection_count": 1207,
+      "average_count": 2.7,
+      "max_count": 116,
+      "seasonal": {
+        "spring": 0.2239,
+        "summer": 0.5235,
+        "fall": 0.1776,
+        "winter": 0.2889
+      }
+    },
+    {
+      "rank": 53,
+      "common_name": "Northern Rough-winged Swallow",
+      "code": "norswa",
+      "scientific_name": "Stelgidopteryx serripennis",
+      "occurrence_rate": 0.2498,
+      "lift": 1.58,
+      "detection_count": 1202,
+      "average_count": 6.0,
+      "max_count": 100,
+      "seasonal": {
+        "spring": 0.2683,
+        "summer": 0.2627,
+        "fall": 0.2876,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 54,
+      "common_name": "Carolina Wren",
+      "code": "carwre",
+      "scientific_name": "Thryothorus ludovicianus",
+      "occurrence_rate": 0.2384,
+      "lift": 1.94,
+      "detection_count": 1147,
+      "average_count": 1.3,
+      "max_count": 7,
+      "seasonal": {
+        "spring": 0.2595,
+        "summer": 0.2118,
+        "fall": 0.2096,
+        "winter": 0.1985
+      }
+    },
+    {
+      "rank": 55,
+      "common_name": "Bank Swallow",
+      "code": "banswa",
+      "scientific_name": "Riparia riparia",
+      "occurrence_rate": 0.2379,
+      "lift": 1.45,
+      "detection_count": 1145,
+      "average_count": 14.0,
+      "max_count": 300,
+      "seasonal": {
+        "spring": 0.2204,
+        "summer": 0.3118,
+        "fall": 0.3383,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 56,
+      "common_name": "Green Heron",
+      "code": "grhero",
+      "scientific_name": "Butorides virescens",
+      "occurrence_rate": 0.2249,
+      "lift": 1.69,
+      "detection_count": 1082,
+      "average_count": 1.8,
+      "max_count": 8,
+      "seasonal": {
+        "spring": 0.0993,
+        "summer": 0.2706,
+        "fall": 0.6222,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 57,
+      "common_name": "Semipalmated Plover",
+      "code": "semplo",
+      "scientific_name": "Charadrius semipalmatus",
+      "occurrence_rate": 0.2238,
+      "lift": 1.45,
+      "detection_count": 1077,
+      "average_count": 5.3,
+      "max_count": 58,
+      "seasonal": {
+        "spring": 0.1004,
+        "summer": 0.2569,
+        "fall": 0.6212,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 58,
+      "common_name": "Black-crowned Night Heron",
+      "code": "blaher",
+      "scientific_name": "Nycticorax nycticorax",
+      "occurrence_rate": 0.2186,
+      "lift": 1.06,
+      "detection_count": 1052,
+      "average_count": 2.5,
+      "max_count": 50,
+      "seasonal": {
+        "spring": 0.1394,
+        "summer": 0.1765,
+        "fall": 0.5244,
+        "winter": 0.0201
+      }
+    },
+    {
+      "rank": 59,
+      "common_name": "Forster's Tern",
+      "code": "forter",
+      "scientific_name": "Sterna forsteri",
+      "occurrence_rate": 0.218,
+      "lift": 0.96,
+      "detection_count": 1049,
+      "average_count": 7.0,
+      "max_count": 217,
+      "seasonal": {
+        "spring": 0.2849,
+        "summer": 0.0863,
+        "fall": 0.1842,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 60,
+      "common_name": "Eastern Marsh Wren",
+      "code": "easwre",
+      "scientific_name": "Cistothorus palustris",
+      "occurrence_rate": 0.2122,
+      "lift": 1.09,
+      "detection_count": 1021,
+      "average_count": 2.7,
+      "max_count": 45,
+      "seasonal": {
+        "spring": 0.1504,
+        "summer": 0.6765,
+        "fall": 0.2274,
+        "winter": 0.0176
+      }
+    },
+    {
+      "rank": 61,
+      "common_name": "Sandhill Crane",
+      "code": "sancra",
+      "scientific_name": "Antigone canadensis",
+      "occurrence_rate": 0.2118,
+      "lift": 1.19,
+      "detection_count": 1019,
+      "average_count": 3.3,
+      "max_count": 38,
+      "seasonal": {
+        "spring": 0.2169,
+        "summer": 0.3176,
+        "fall": 0.1861,
+        "winter": 0.108
+      }
+    },
+    {
+      "rank": 62,
+      "common_name": "Ruddy Duck",
+      "code": "rudduc",
+      "scientific_name": "Oxyura jamaicensis",
+      "occurrence_rate": 0.2093,
+      "lift": 1.28,
+      "detection_count": 1007,
+      "average_count": 23.0,
+      "max_count": 595,
+      "seasonal": {
+        "spring": 0.3254,
+        "summer": 0.0275,
+        "fall": 0.0085,
+        "winter": 0.1508
+      }
+    },
+    {
+      "rank": 63,
+      "common_name": "Red-tailed Hawk",
+      "code": "rehawk",
+      "scientific_name": "Buteo jamaicensis",
+      "occurrence_rate": 0.2084,
+      "lift": 0.98,
+      "detection_count": 1003,
+      "average_count": 1.4,
+      "max_count": 7,
+      "seasonal": {
+        "spring": 0.1827,
+        "summer": 0.0824,
+        "fall": 0.235,
+        "winter": 0.4824
+      }
+    },
+    {
+      "rank": 64,
+      "common_name": "Semipalmated Sandpiper",
+      "code": "semsan",
+      "scientific_name": "Calidris pusilla",
+      "occurrence_rate": 0.2059,
+      "lift": 1.28,
+      "detection_count": 991,
+      "average_count": 14.4,
+      "max_count": 209,
+      "seasonal": {
+        "spring": 0.0384,
+        "summer": 0.4118,
+        "fall": 0.6316,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 65,
+      "common_name": "Baltimore Oriole",
+      "code": "balori",
+      "scientific_name": "Icterus galbula",
+      "occurrence_rate": 0.2022,
+      "lift": 1.23,
+      "detection_count": 973,
+      "average_count": 2.8,
+      "max_count": 40,
+      "seasonal": {
+        "spring": 0.2673,
+        "summer": 0.2235,
+        "fall": 0.094,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 66,
+      "common_name": "Yellow-rumped Warbler",
+      "code": "yelwar",
+      "scientific_name": "Setophaga coronata",
+      "occurrence_rate": 0.1964,
+      "lift": 2.11,
+      "detection_count": 945,
+      "average_count": 7.9,
+      "max_count": 150,
+      "seasonal": {
+        "spring": 0.3208,
+        "summer": 0.0,
+        "fall": 0.031,
+        "winter": 0.0025
+      }
+    },
+    {
+      "rank": 67,
+      "common_name": "Short-billed Dowitcher",
+      "code": "shodow",
+      "scientific_name": "Limnodromus griseus",
+      "occurrence_rate": 0.1899,
+      "lift": 1.43,
+      "detection_count": 914,
+      "average_count": 7.4,
+      "max_count": 102,
+      "seasonal": {
+        "spring": 0.0514,
+        "summer": 0.3608,
+        "fall": 0.5489,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 68,
+      "common_name": "Hooded Merganser",
+      "code": "hoomer",
+      "scientific_name": "Lophodytes cucullatus",
+      "occurrence_rate": 0.1825,
+      "lift": 1.51,
+      "detection_count": 878,
+      "average_count": 5.8,
+      "max_count": 100,
+      "seasonal": {
+        "spring": 0.2268,
+        "summer": 0.0902,
+        "fall": 0.0827,
+        "winter": 0.2513
+      }
+    },
+    {
+      "rank": 69,
+      "common_name": "Bufflehead",
+      "code": "buffle",
+      "scientific_name": "Bucephala albeola",
+      "occurrence_rate": 0.1762,
+      "lift": 1.11,
+      "detection_count": 848,
+      "average_count": 8.6,
+      "max_count": 200,
+      "seasonal": {
+        "spring": 0.2697,
+        "summer": 0.0059,
+        "fall": 0.0103,
+        "winter": 0.1709
+      }
+    },
+    {
+      "rank": 70,
+      "common_name": "American Wigeon",
+      "code": "amewig",
+      "scientific_name": "Mareca americana",
+      "occurrence_rate": 0.1746,
+      "lift": 1.43,
+      "detection_count": 840,
+      "average_count": 13.5,
+      "max_count": 620,
+      "seasonal": {
+        "spring": 0.2426,
+        "summer": 0.0373,
+        "fall": 0.0301,
+        "winter": 0.2513
+      }
+    },
+    {
+      "rank": 71,
+      "common_name": "White-throated Sparrow",
+      "code": "whspar",
+      "scientific_name": "Zonotrichia albicollis",
+      "occurrence_rate": 0.1719,
+      "lift": 1.58,
+      "detection_count": 827,
+      "average_count": 6.4,
+      "max_count": 200,
+      "seasonal": {
+        "spring": 0.2609,
+        "summer": 0.0,
+        "fall": 0.0113,
+        "winter": 0.1859
+      }
+    },
+    {
+      "rank": 72,
+      "common_name": "Blue Jay",
+      "code": "blujay",
+      "scientific_name": "Cyanocitta cristata",
+      "occurrence_rate": 0.1671,
+      "lift": 0.64,
+      "detection_count": 804,
+      "average_count": 8.7,
+      "max_count": 250,
+      "seasonal": {
+        "spring": 0.2173,
+        "summer": 0.0706,
+        "fall": 0.1184,
+        "winter": 0.0628
+      }
+    },
+    {
+      "rank": 73,
+      "common_name": "Solitary Sandpiper",
+      "code": "solsan",
+      "scientific_name": "Tringa solitaria",
+      "occurrence_rate": 0.1579,
+      "lift": 1.98,
+      "detection_count": 760,
+      "average_count": 1.7,
+      "max_count": 14,
+      "seasonal": {
+        "spring": 0.1243,
+        "summer": 0.1843,
+        "fall": 0.2942,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 74,
+      "common_name": "Palm Warbler",
+      "code": "palwar",
+      "scientific_name": "Setophaga palmarum",
+      "occurrence_rate": 0.1567,
+      "lift": 2.69,
+      "detection_count": 754,
+      "average_count": 4.2,
+      "max_count": 52,
+      "seasonal": {
+        "spring": 0.263,
+        "summer": 0.0,
+        "fall": 0.0066,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 75,
+      "common_name": "Turkey Vulture",
+      "code": "turvul",
+      "scientific_name": "Cathartes aura",
+      "occurrence_rate": 0.1509,
+      "lift": 0.68,
+      "detection_count": 726,
+      "average_count": 2.6,
+      "max_count": 120,
+      "seasonal": {
+        "spring": 0.1905,
+        "summer": 0.1373,
+        "fall": 0.1053,
+        "winter": 0.0075
+      }
+    },
+    {
+      "rank": 76,
+      "common_name": "Ring-necked Duck",
+      "code": "rinduc",
+      "scientific_name": "Aythya collaris",
+      "occurrence_rate": 0.149,
+      "lift": 1.48,
+      "detection_count": 717,
+      "average_count": 17.7,
+      "max_count": 400,
+      "seasonal": {
+        "spring": 0.2218,
+        "summer": 0.0059,
+        "fall": 0.0009,
+        "winter": 0.2085
+      }
+    },
+    {
+      "rank": 77,
+      "common_name": "Black-capped Chickadee",
+      "code": "blachi",
+      "scientific_name": "Poecile atricapillus",
+      "occurrence_rate": 0.1482,
+      "lift": 0.83,
+      "detection_count": 713,
+      "average_count": 2.2,
+      "max_count": 28,
+      "seasonal": {
+        "spring": 0.1539,
+        "summer": 0.0902,
+        "fall": 0.109,
+        "winter": 0.2864
+      }
+    },
+    {
+      "rank": 78,
+      "common_name": "Indigo Bunting",
+      "code": "indbun",
+      "scientific_name": "Passerina cyanea",
+      "occurrence_rate": 0.144,
+      "lift": 0.73,
+      "detection_count": 693,
+      "average_count": 1.8,
+      "max_count": 15,
+      "seasonal": {
+        "spring": 0.0553,
+        "summer": 0.5235,
+        "fall": 0.2528,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 79,
+      "common_name": "House Finch",
+      "code": "houfin",
+      "scientific_name": "Haemorhous mexicanus",
+      "occurrence_rate": 0.1438,
+      "lift": 1.67,
+      "detection_count": 692,
+      "average_count": 4.4,
+      "max_count": 50,
+      "seasonal": {
+        "spring": 0.0387,
+        "summer": 0.2725,
+        "fall": 0.3835,
+        "winter": 0.0879
+      }
+    },
+    {
+      "rank": 80,
+      "common_name": "White-crowned Sparrow",
+      "code": "whispa",
+      "scientific_name": "Zonotrichia leucophrys",
+      "occurrence_rate": 0.1434,
+      "lift": 2.53,
+      "detection_count": 690,
+      "average_count": 4.7,
+      "max_count": 200,
+      "seasonal": {
+        "spring": 0.2384,
+        "summer": 0.0,
+        "fall": 0.0019,
+        "winter": 0.0276
+      }
+    },
+    {
+      "rank": 81,
+      "common_name": "American Tree Sparrow",
+      "code": "amespa",
+      "scientific_name": "Spizelloides arborea",
+      "occurrence_rate": 0.1382,
+      "lift": 1.04,
+      "detection_count": 665,
+      "average_count": 10.7,
+      "max_count": 130,
+      "seasonal": {
+        "spring": 0.1349,
+        "summer": 0.0,
+        "fall": 0.0066,
+        "winter": 0.691
+      }
+    },
+    {
+      "rank": 82,
+      "common_name": "Common Gallinule",
+      "code": "comgal",
+      "scientific_name": "Gallinula galeata",
+      "occurrence_rate": 0.1374,
+      "lift": 0.74,
+      "detection_count": 661,
+      "average_count": 1.9,
+      "max_count": 14,
+      "seasonal": {
+        "spring": 0.1113,
+        "summer": 0.3451,
+        "fall": 0.1588,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 83,
+      "common_name": "Stilt Sandpiper",
+      "code": "stisan",
+      "scientific_name": "Calidris himantopus",
+      "occurrence_rate": 0.1332,
+      "lift": 1.78,
+      "detection_count": 641,
+      "average_count": 4.4,
+      "max_count": 91,
+      "seasonal": {
+        "spring": 0.0018,
+        "summer": 0.1922,
+        "fall": 0.5056,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 84,
+      "common_name": "Blue-gray Gnatcatcher",
+      "code": "blugna",
+      "scientific_name": "Polioptila caerulea",
+      "occurrence_rate": 0.1326,
+      "lift": 2.01,
+      "detection_count": 638,
+      "average_count": 2.2,
+      "max_count": 15,
+      "seasonal": {
+        "spring": 0.1954,
+        "summer": 0.0569,
+        "fall": 0.0508,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 85,
+      "common_name": "Ruby-crowned Kinglet",
+      "code": "rubkin",
+      "scientific_name": "Corthylio calendula",
+      "occurrence_rate": 0.1313,
+      "lift": 1.86,
+      "detection_count": 632,
+      "average_count": 2.4,
+      "max_count": 26,
+      "seasonal": {
+        "spring": 0.2165,
+        "summer": 0.0,
+        "fall": 0.0113,
+        "winter": 0.0126
+      }
+    },
+    {
+      "rank": 86,
+      "common_name": "Wilson's Snipe",
+      "code": "wilsni",
+      "scientific_name": "Gallinago delicata",
+      "occurrence_rate": 0.1297,
+      "lift": 1.9,
+      "detection_count": 624,
+      "average_count": 3.4,
+      "max_count": 55,
+      "seasonal": {
+        "spring": 0.1437,
+        "summer": 0.0569,
+        "fall": 0.1645,
+        "winter": 0.0302
+      }
+    },
+    {
+      "rank": 87,
+      "common_name": "Chimney Swift",
+      "code": "chiswi",
+      "scientific_name": "Chaetura pelagica",
+      "occurrence_rate": 0.1216,
+      "lift": 1.3,
+      "detection_count": 585,
+      "average_count": 3.4,
+      "max_count": 84,
+      "seasonal": {
+        "spring": 0.1419,
+        "summer": 0.1,
+        "fall": 0.1231,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 88,
+      "common_name": "Redhead",
+      "code": "redhea",
+      "scientific_name": "Aythya americana",
+      "occurrence_rate": 0.1216,
+      "lift": 0.66,
+      "detection_count": 585,
+      "average_count": 15.3,
+      "max_count": 1970,
+      "seasonal": {
+        "spring": 0.1676,
+        "summer": 0.0118,
+        "fall": 0.0103,
+        "winter": 0.2312
+      }
+    },
+    {
+      "rank": 89,
+      "common_name": "Black-necked Stilt",
+      "code": "blasti",
+      "scientific_name": "Himantopus mexicanus",
+      "occurrence_rate": 0.1185,
+      "lift": 1.94,
+      "detection_count": 570,
+      "average_count": 2.7,
+      "max_count": 11,
+      "seasonal": {
+        "spring": 0.0736,
+        "summer": 0.2745,
+        "fall": 0.2077,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 90,
+      "common_name": "Northern Pintail",
+      "code": "norpin",
+      "scientific_name": "Anas acuta",
+      "occurrence_rate": 0.118,
+      "lift": 1.57,
+      "detection_count": 568,
+      "average_count": 14.0,
+      "max_count": 495,
+      "seasonal": {
+        "spring": 0.1444,
+        "summer": 0.0196,
+        "fall": 0.0329,
+        "winter": 0.2839
+      }
+    },
+    {
+      "rank": 91,
+      "common_name": "Sora",
+      "code": "soraso",
+      "scientific_name": "Porzana carolina",
+      "occurrence_rate": 0.1155,
+      "lift": 1.56,
+      "detection_count": 556,
+      "average_count": 1.8,
+      "max_count": 15,
+      "seasonal": {
+        "spring": 0.1644,
+        "summer": 0.051,
+        "fall": 0.0592,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 92,
+      "common_name": "Eastern Phoebe",
+      "code": "easpho",
+      "scientific_name": "Sayornis phoebe",
+      "occurrence_rate": 0.1083,
+      "lift": 1.83,
+      "detection_count": 521,
+      "average_count": 1.4,
+      "max_count": 10,
+      "seasonal": {
+        "spring": 0.0993,
+        "summer": 0.1,
+        "fall": 0.1767,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 93,
+      "common_name": "Northern Harrier",
+      "code": "norhar",
+      "scientific_name": "Circus hudsonius",
+      "occurrence_rate": 0.1054,
+      "lift": 0.76,
+      "detection_count": 507,
+      "average_count": 1.3,
+      "max_count": 6,
+      "seasonal": {
+        "spring": 0.0813,
+        "summer": 0.0059,
+        "fall": 0.0987,
+        "winter": 0.4221
+      }
+    },
+    {
+      "rank": 94,
+      "common_name": "American Redstart",
+      "code": "amered",
+      "scientific_name": "Setophaga ruticilla",
+      "occurrence_rate": 0.0998,
+      "lift": 1.84,
+      "detection_count": 480,
+      "average_count": 2.5,
+      "max_count": 47,
+      "seasonal": {
+        "spring": 0.1546,
+        "summer": 0.002,
+        "fall": 0.0376,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 95,
+      "common_name": "Cliff Swallow",
+      "code": "cliswa",
+      "scientific_name": "Petrochelidon pyrrhonota",
+      "occurrence_rate": 0.0956,
+      "lift": 1.66,
+      "detection_count": 460,
+      "average_count": 4.3,
+      "max_count": 125,
+      "seasonal": {
+        "spring": 0.1123,
+        "summer": 0.102,
+        "fall": 0.0836,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 96,
+      "common_name": "American Black Duck",
+      "code": "ameduc",
+      "scientific_name": "Anas rubripes",
+      "occurrence_rate": 0.0885,
+      "lift": 0.93,
+      "detection_count": 426,
+      "average_count": 8.7,
+      "max_count": 275,
+      "seasonal": {
+        "spring": 0.0599,
+        "summer": 0.0275,
+        "fall": 0.0602,
+        "winter": 0.4472
+      }
+    },
+    {
+      "rank": 97,
+      "common_name": "Snowy Egret",
+      "code": "snoegr",
+      "scientific_name": "Egretta thula",
+      "occurrence_rate": 0.0885,
+      "lift": 1.71,
+      "detection_count": 426,
+      "average_count": 2.4,
+      "max_count": 12,
+      "seasonal": {
+        "spring": 0.0141,
+        "summer": 0.0627,
+        "fall": 0.3327,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 98,
+      "common_name": "Cedar Waxwing",
+      "code": "cedwax",
+      "scientific_name": "Bombycilla cedrorum",
+      "occurrence_rate": 0.0844,
+      "lift": 0.76,
+      "detection_count": 406,
+      "average_count": 5.4,
+      "max_count": 100,
+      "seasonal": {
+        "spring": 0.0405,
+        "summer": 0.1529,
+        "fall": 0.1992,
+        "winter": 0.0025
+      }
+    },
+    {
+      "rank": 99,
+      "common_name": "Common Merganser",
+      "code": "commer",
+      "scientific_name": "Mergus merganser",
+      "occurrence_rate": 0.0842,
+      "lift": 0.9,
+      "detection_count": 405,
+      "average_count": 20.5,
+      "max_count": 1194,
+      "seasonal": {
+        "spring": 0.1081,
+        "summer": 0.0059,
+        "fall": 0.0028,
+        "winter": 0.2312
+      }
+    },
+    {
+      "rank": 100,
+      "common_name": "Field Sparrow",
+      "code": "fiespa",
+      "scientific_name": "Spizella pusilla",
+      "occurrence_rate": 0.0827,
+      "lift": 1.02,
+      "detection_count": 398,
+      "average_count": 2.1,
+      "max_count": 25,
+      "seasonal": {
+        "spring": 0.1208,
+        "summer": 0.0549,
+        "fall": 0.0235,
+        "winter": 0.005
+      }
+    },
+    {
+      "rank": 101,
+      "common_name": "Chipping Sparrow",
+      "code": "chispa",
+      "scientific_name": "Spizella passerina",
+      "occurrence_rate": 0.0769,
+      "lift": 1.41,
+      "detection_count": 370,
+      "average_count": 2.7,
+      "max_count": 50,
+      "seasonal": {
+        "spring": 0.1194,
+        "summer": 0.0392,
+        "fall": 0.0103,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 102,
+      "common_name": "Red-breasted Merganser",
+      "code": "redmer",
+      "scientific_name": "Mergus serrator",
+      "occurrence_rate": 0.0767,
+      "lift": 0.68,
+      "detection_count": 369,
+      "average_count": 14.3,
+      "max_count": 350,
+      "seasonal": {
+        "spring": 0.1204,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0678
+      }
+    },
+    {
+      "rank": 103,
+      "common_name": "Common Tern",
+      "code": "comter",
+      "scientific_name": "Sterna hirundo",
+      "occurrence_rate": 0.0707,
+      "lift": 0.64,
+      "detection_count": 340,
+      "average_count": 7.5,
+      "max_count": 1000,
+      "seasonal": {
+        "spring": 0.0856,
+        "summer": 0.0392,
+        "fall": 0.0724,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 104,
+      "common_name": "Black-bellied Plover",
+      "code": "blaplo",
+      "scientific_name": "Pluvialis squatarola",
+      "occurrence_rate": 0.0696,
+      "lift": 0.91,
+      "detection_count": 335,
+      "average_count": 3.4,
+      "max_count": 137,
+      "seasonal": {
+        "spring": 0.0451,
+        "summer": 0.0,
+        "fall": 0.1945,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 105,
+      "common_name": "American Crow",
+      "code": "amecro",
+      "scientific_name": "Corvus brachyrhynchos",
+      "occurrence_rate": 0.0694,
+      "lift": 0.65,
+      "detection_count": 334,
+      "average_count": 2.1,
+      "max_count": 35,
+      "seasonal": {
+        "spring": 0.0782,
+        "summer": 0.0471,
+        "fall": 0.0517,
+        "winter": 0.0829
+      }
+    },
+    {
+      "rank": 106,
+      "common_name": "Willow Flycatcher",
+      "code": "wilfly",
+      "scientific_name": "Empidonax traillii",
+      "occurrence_rate": 0.069,
+      "lift": 0.84,
+      "detection_count": 332,
+      "average_count": 1.7,
+      "max_count": 23,
+      "seasonal": {
+        "spring": 0.043,
+        "summer": 0.2902,
+        "fall": 0.0583,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 107,
+      "common_name": "Red-bellied Woodpecker",
+      "code": "redwoo",
+      "scientific_name": "Melanerpes carolinus",
+      "occurrence_rate": 0.0684,
+      "lift": 0.48,
+      "detection_count": 329,
+      "average_count": 1.2,
+      "max_count": 10,
+      "seasonal": {
+        "spring": 0.0827,
+        "summer": 0.0353,
+        "fall": 0.0301,
+        "winter": 0.1106
+      }
+    },
+    {
+      "rank": 108,
+      "common_name": "Dark-eyed Junco",
+      "code": "darjun",
+      "scientific_name": "Junco hyemalis",
+      "occurrence_rate": 0.0671,
+      "lift": 0.92,
+      "detection_count": 323,
+      "average_count": 4.7,
+      "max_count": 95,
+      "seasonal": {
+        "spring": 0.0824,
+        "summer": 0.0,
+        "fall": 0.0103,
+        "winter": 0.196
+      }
+    },
+    {
+      "rank": 109,
+      "common_name": "American Avocet",
+      "code": "ameavo",
+      "scientific_name": "Recurvirostra americana",
+      "occurrence_rate": 0.0663,
+      "lift": 1.99,
+      "detection_count": 319,
+      "average_count": 34.7,
+      "max_count": 250,
+      "seasonal": {
+        "spring": 0.0954,
+        "summer": 0.0216,
+        "fall": 0.0348,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 110,
+      "common_name": "Northern Parula",
+      "code": "norpar",
+      "scientific_name": "Setophaga americana",
+      "occurrence_rate": 0.0659,
+      "lift": 2.08,
+      "detection_count": 317,
+      "average_count": 2.0,
+      "max_count": 16,
+      "seasonal": {
+        "spring": 0.1095,
+        "summer": 0.0,
+        "fall": 0.0056,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 111,
+      "common_name": "Wilson's Phalarope",
+      "code": "wilpha",
+      "scientific_name": "Phalaropus tricolor",
+      "occurrence_rate": 0.0657,
+      "lift": 1.8,
+      "detection_count": 316,
+      "average_count": 2.5,
+      "max_count": 16,
+      "seasonal": {
+        "spring": 0.0331,
+        "summer": 0.0627,
+        "fall": 0.1786,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 112,
+      "common_name": "Savannah Sparrow",
+      "code": "savspa",
+      "scientific_name": "Passerculus sandwichensis",
+      "occurrence_rate": 0.064,
+      "lift": 0.5,
+      "detection_count": 308,
+      "average_count": 1.7,
+      "max_count": 10,
+      "seasonal": {
+        "spring": 0.0898,
+        "summer": 0.0569,
+        "fall": 0.0207,
+        "winter": 0.005
+      }
+    },
+    {
+      "rank": 113,
+      "common_name": "Northern Waterthrush",
+      "code": "norwat",
+      "scientific_name": "Parkesia noveboracensis",
+      "occurrence_rate": 0.0638,
+      "lift": 3.11,
+      "detection_count": 307,
+      "average_count": 1.6,
+      "max_count": 7,
+      "seasonal": {
+        "spring": 0.106,
+        "summer": 0.0,
+        "fall": 0.0056,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 114,
+      "common_name": "Nashville Warbler",
+      "code": "naswar",
+      "scientific_name": "Leiothlypis ruficapilla",
+      "occurrence_rate": 0.058,
+      "lift": 1.65,
+      "detection_count": 279,
+      "average_count": 1.9,
+      "max_count": 30,
+      "seasonal": {
+        "spring": 0.0954,
+        "summer": 0.0,
+        "fall": 0.0075,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 115,
+      "common_name": "Greater Scaup",
+      "code": "gresca",
+      "scientific_name": "Aythya marila",
+      "occurrence_rate": 0.0571,
+      "lift": 0.62,
+      "detection_count": 275,
+      "average_count": 11.5,
+      "max_count": 600,
+      "seasonal": {
+        "spring": 0.087,
+        "summer": 0.002,
+        "fall": 0.0009,
+        "winter": 0.0653
+      }
+    },
+    {
+      "rank": 116,
+      "common_name": "Magnolia Warbler",
+      "code": "magwar",
+      "scientific_name": "Setophaga magnolia",
+      "occurrence_rate": 0.0555,
+      "lift": 1.53,
+      "detection_count": 267,
+      "average_count": 2.4,
+      "max_count": 28,
+      "seasonal": {
+        "spring": 0.0813,
+        "summer": 0.0,
+        "fall": 0.0338,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 117,
+      "common_name": "Rusty Blackbird",
+      "code": "rusbla",
+      "scientific_name": "Euphagus carolinus",
+      "occurrence_rate": 0.0547,
+      "lift": 1.47,
+      "detection_count": 263,
+      "average_count": 5.1,
+      "max_count": 156,
+      "seasonal": {
+        "spring": 0.082,
+        "summer": 0.0,
+        "fall": 0.0038,
+        "winter": 0.0653
+      }
+    },
+    {
+      "rank": 118,
+      "common_name": "Marbled Godwit",
+      "code": "margod",
+      "scientific_name": "Limosa fedoa",
+      "occurrence_rate": 0.0538,
+      "lift": 3.14,
+      "detection_count": 259,
+      "average_count": 8.3,
+      "max_count": 45,
+      "seasonal": {
+        "spring": 0.0518,
+        "summer": 0.0,
+        "fall": 0.1053,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 119,
+      "common_name": "Chestnut-sided Warbler",
+      "code": "chewar",
+      "scientific_name": "Setophaga pensylvanica",
+      "occurrence_rate": 0.053,
+      "lift": 1.98,
+      "detection_count": 255,
+      "average_count": 1.7,
+      "max_count": 15,
+      "seasonal": {
+        "spring": 0.0835,
+        "summer": 0.0,
+        "fall": 0.0169,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 120,
+      "common_name": "Tennessee Warbler",
+      "code": "tenwar",
+      "scientific_name": "Leiothlypis peregrina",
+      "occurrence_rate": 0.0517,
+      "lift": 1.92,
+      "detection_count": 249,
+      "average_count": 2.5,
+      "max_count": 47,
+      "seasonal": {
+        "spring": 0.0813,
+        "summer": 0.0,
+        "fall": 0.0169,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 121,
+      "common_name": "Canvasback",
+      "code": "canvas",
+      "scientific_name": "Aythya valisineria",
+      "occurrence_rate": 0.0515,
+      "lift": 0.51,
+      "detection_count": 248,
+      "average_count": 22.3,
+      "max_count": 500,
+      "seasonal": {
+        "spring": 0.0669,
+        "summer": 0.0196,
+        "fall": 0.0009,
+        "winter": 0.1181
+      }
+    },
+    {
+      "rank": 122,
+      "common_name": "Golden-crowned Kinglet",
+      "code": "golkin",
+      "scientific_name": "Regulus satrapa",
+      "occurrence_rate": 0.0515,
+      "lift": 1.01,
+      "detection_count": 248,
+      "average_count": 3.9,
+      "max_count": 54,
+      "seasonal": {
+        "spring": 0.0711,
+        "summer": 0.0,
+        "fall": 0.0075,
+        "winter": 0.0955
+      }
+    },
+    {
+      "rank": 123,
+      "common_name": "Tundra Swan",
+      "code": "tunswa",
+      "scientific_name": "Cygnus columbianus",
+      "occurrence_rate": 0.0505,
+      "lift": 0.82,
+      "detection_count": 243,
+      "average_count": 31.0,
+      "max_count": 350,
+      "seasonal": {
+        "spring": 0.0465,
+        "summer": 0.0,
+        "fall": 0.0047,
+        "winter": 0.2663
+      }
+    },
+    {
+      "rank": 124,
+      "common_name": "Black-throated Green Warbler",
+      "code": "blacwa",
+      "scientific_name": "Setophaga virens",
+      "occurrence_rate": 0.0501,
+      "lift": 1.89,
+      "detection_count": 241,
+      "average_count": 1.7,
+      "max_count": 30,
+      "seasonal": {
+        "spring": 0.0806,
+        "summer": 0.0,
+        "fall": 0.0113,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 125,
+      "common_name": "Eastern Wood-Pewee",
+      "code": "easpew",
+      "scientific_name": "Contopus virens",
+      "occurrence_rate": 0.0497,
+      "lift": 0.94,
+      "detection_count": 239,
+      "average_count": 1.3,
+      "max_count": 12,
+      "seasonal": {
+        "spring": 0.0356,
+        "summer": 0.0667,
+        "fall": 0.0977,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 126,
+      "common_name": "Cooper's Hawk",
+      "code": "coohaw",
+      "scientific_name": "Astur cooperii",
+      "occurrence_rate": 0.0493,
+      "lift": 0.88,
+      "detection_count": 237,
+      "average_count": 1.1,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0331,
+        "summer": 0.0078,
+        "fall": 0.0883,
+        "winter": 0.1131
+      }
+    },
+    {
+      "rank": 127,
+      "common_name": "Peregrine Falcon",
+      "code": "perfal",
+      "scientific_name": "Falco peregrinus",
+      "occurrence_rate": 0.0488,
+      "lift": 1.26,
+      "detection_count": 235,
+      "average_count": 1.0,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0289,
+        "summer": 0.0118,
+        "fall": 0.1335,
+        "winter": 0.0126
+      }
+    },
+    {
+      "rank": 128,
+      "common_name": "Least Flycatcher",
+      "code": "leafly",
+      "scientific_name": "Empidonax minimus",
+      "occurrence_rate": 0.047,
+      "lift": 1.53,
+      "detection_count": 226,
+      "average_count": 1.6,
+      "max_count": 8,
+      "seasonal": {
+        "spring": 0.0613,
+        "summer": 0.0039,
+        "fall": 0.047,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 129,
+      "common_name": "Brown Thrasher",
+      "code": "brothr",
+      "scientific_name": "Toxostoma rufum",
+      "occurrence_rate": 0.0461,
+      "lift": 1.3,
+      "detection_count": 222,
+      "average_count": 1.5,
+      "max_count": 16,
+      "seasonal": {
+        "spring": 0.0757,
+        "summer": 0.0078,
+        "fall": 0.0028,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 130,
+      "common_name": "Cape May Warbler",
+      "code": "capwar",
+      "scientific_name": "Setophaga tigrina",
+      "occurrence_rate": 0.0457,
+      "lift": 1.79,
+      "detection_count": 220,
+      "average_count": 2.8,
+      "max_count": 56,
+      "seasonal": {
+        "spring": 0.057,
+        "summer": 0.0,
+        "fall": 0.0545,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 131,
+      "common_name": "Hermit Thrush",
+      "code": "herthr",
+      "scientific_name": "Catharus guttatus",
+      "occurrence_rate": 0.0447,
+      "lift": 1.79,
+      "detection_count": 215,
+      "average_count": 2.0,
+      "max_count": 21,
+      "seasonal": {
+        "spring": 0.0725,
+        "summer": 0.0,
+        "fall": 0.0038,
+        "winter": 0.0126
+      }
+    },
+    {
+      "rank": 132,
+      "common_name": "Rose-breasted Grosbeak",
+      "code": "rosgro",
+      "scientific_name": "Pheucticus ludovicianus",
+      "occurrence_rate": 0.0441,
+      "lift": 1.31,
+      "detection_count": 212,
+      "average_count": 1.3,
+      "max_count": 6,
+      "seasonal": {
+        "spring": 0.0708,
+        "summer": 0.0157,
+        "fall": 0.0028,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 133,
+      "common_name": "Horned Grebe",
+      "code": "horgre",
+      "scientific_name": "Podiceps auritus",
+      "occurrence_rate": 0.0432,
+      "lift": 0.7,
+      "detection_count": 208,
+      "average_count": 1.8,
+      "max_count": 8,
+      "seasonal": {
+        "spring": 0.0718,
+        "summer": 0.0,
+        "fall": 0.0038,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 134,
+      "common_name": "Black-and-white Warbler",
+      "code": "blawar",
+      "scientific_name": "Mniotilta varia",
+      "occurrence_rate": 0.043,
+      "lift": 1.79,
+      "detection_count": 207,
+      "average_count": 1.5,
+      "max_count": 8,
+      "seasonal": {
+        "spring": 0.0648,
+        "summer": 0.0,
+        "fall": 0.0216,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 135,
+      "common_name": "Blackpoll Warbler",
+      "code": "blawa3",
+      "scientific_name": "Setophaga striata",
+      "occurrence_rate": 0.043,
+      "lift": 1.38,
+      "detection_count": 207,
+      "average_count": 2.4,
+      "max_count": 51,
+      "seasonal": {
+        "spring": 0.0655,
+        "summer": 0.0,
+        "fall": 0.0197,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 136,
+      "common_name": "Baird's Sandpiper",
+      "code": "baisan",
+      "scientific_name": "Calidris bairdii",
+      "occurrence_rate": 0.0426,
+      "lift": 1.41,
+      "detection_count": 205,
+      "average_count": 1.4,
+      "max_count": 7,
+      "seasonal": {
+        "spring": 0.0056,
+        "summer": 0.0235,
+        "fall": 0.1664,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 137,
+      "common_name": "Orchard Oriole",
+      "code": "orcori",
+      "scientific_name": "Icterus spurius",
+      "occurrence_rate": 0.0403,
+      "lift": 1.56,
+      "detection_count": 194,
+      "average_count": 1.1,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0588,
+        "summer": 0.051,
+        "fall": 0.0009,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 138,
+      "common_name": "Ruby-throated Hummingbird",
+      "code": "rubhum",
+      "scientific_name": "Archilochus colubris",
+      "occurrence_rate": 0.0397,
+      "lift": 0.87,
+      "detection_count": 191,
+      "average_count": 1.4,
+      "max_count": 10,
+      "seasonal": {
+        "spring": 0.0433,
+        "summer": 0.0255,
+        "fall": 0.0517,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 139,
+      "common_name": "Bay-breasted Warbler",
+      "code": "baywar",
+      "scientific_name": "Setophaga castanea",
+      "occurrence_rate": 0.0384,
+      "lift": 1.54,
+      "detection_count": 185,
+      "average_count": 2.1,
+      "max_count": 17,
+      "seasonal": {
+        "spring": 0.0542,
+        "summer": 0.0,
+        "fall": 0.0291,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 140,
+      "common_name": "Red-eyed Vireo",
+      "code": "redvir",
+      "scientific_name": "Vireo olivaceus",
+      "occurrence_rate": 0.0384,
+      "lift": 0.81,
+      "detection_count": 185,
+      "average_count": 1.7,
+      "max_count": 10,
+      "seasonal": {
+        "spring": 0.0444,
+        "summer": 0.0176,
+        "fall": 0.047,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 141,
+      "common_name": "Red-necked Phalarope",
+      "code": "rephal",
+      "scientific_name": "Phalaropus lobatus",
+      "occurrence_rate": 0.0384,
+      "lift": 2.2,
+      "detection_count": 185,
+      "average_count": 2.0,
+      "max_count": 7,
+      "seasonal": {
+        "spring": 0.0021,
+        "summer": 0.0098,
+        "fall": 0.1635,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 142,
+      "common_name": "Common Goldeneye",
+      "code": "comgol",
+      "scientific_name": "Bucephala clangula",
+      "occurrence_rate": 0.037,
+      "lift": 0.42,
+      "detection_count": 178,
+      "average_count": 78.1,
+      "max_count": 3350,
+      "seasonal": {
+        "spring": 0.025,
+        "summer": 0.0,
+        "fall": 0.0009,
+        "winter": 0.2663
+      }
+    },
+    {
+      "rank": 143,
+      "common_name": "Blackburnian Warbler",
+      "code": "blawa2",
+      "scientific_name": "Setophaga fusca",
+      "occurrence_rate": 0.0368,
+      "lift": 1.65,
+      "detection_count": 177,
+      "average_count": 1.9,
+      "max_count": 10,
+      "seasonal": {
+        "spring": 0.0532,
+        "summer": 0.0,
+        "fall": 0.0244,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 144,
+      "common_name": "Wilson's Warbler",
+      "code": "wilwar",
+      "scientific_name": "Cardellina pusilla",
+      "occurrence_rate": 0.0364,
+      "lift": 2.13,
+      "detection_count": 175,
+      "average_count": 1.8,
+      "max_count": 12,
+      "seasonal": {
+        "spring": 0.0581,
+        "summer": 0.0,
+        "fall": 0.0094,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 145,
+      "common_name": "White-rumped Sandpiper",
+      "code": "whisan",
+      "scientific_name": "Calidris fuscicollis",
+      "occurrence_rate": 0.0362,
+      "lift": 0.82,
+      "detection_count": 174,
+      "average_count": 1.8,
+      "max_count": 13,
+      "seasonal": {
+        "spring": 0.0137,
+        "summer": 0.0824,
+        "fall": 0.0874,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 146,
+      "common_name": "American Kestrel",
+      "code": "amekes",
+      "scientific_name": "Falco sparverius",
+      "occurrence_rate": 0.0353,
+      "lift": 0.43,
+      "detection_count": 170,
+      "average_count": 1.0,
+      "max_count": 10,
+      "seasonal": {
+        "spring": 0.0377,
+        "summer": 0.0098,
+        "fall": 0.0179,
+        "winter": 0.098
+      }
+    },
+    {
+      "rank": 147,
+      "common_name": "Eastern Towhee",
+      "code": "eastow",
+      "scientific_name": "Pipilo erythrophthalmus",
+      "occurrence_rate": 0.0347,
+      "lift": 0.98,
+      "detection_count": 167,
+      "average_count": 1.4,
+      "max_count": 14,
+      "seasonal": {
+        "spring": 0.0577,
+        "summer": 0.0059,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 148,
+      "common_name": "Virginia Rail",
+      "code": "virrai",
+      "scientific_name": "Rallus limicola",
+      "occurrence_rate": 0.0335,
+      "lift": 1.17,
+      "detection_count": 161,
+      "average_count": 1.1,
+      "max_count": 4,
+      "seasonal": {
+        "spring": 0.0387,
+        "summer": 0.0373,
+        "fall": 0.0301,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 149,
+      "common_name": "Prairie Willet",
+      "code": "prawil",
+      "scientific_name": "Tringa inornata",
+      "occurrence_rate": 0.033,
+      "lift": 1.55,
+      "detection_count": 159,
+      "average_count": 13.6,
+      "max_count": 127,
+      "seasonal": {
+        "spring": 0.0394,
+        "summer": 0.0275,
+        "fall": 0.031,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 150,
+      "common_name": "Swainson's Thrush",
+      "code": "swathr",
+      "scientific_name": "Catharus ustulatus",
+      "occurrence_rate": 0.0312,
+      "lift": 1.28,
+      "detection_count": 150,
+      "average_count": 1.9,
+      "max_count": 10,
+      "seasonal": {
+        "spring": 0.0493,
+        "summer": 0.0,
+        "fall": 0.0094,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 151,
+      "common_name": "White-breasted Nuthatch",
+      "code": "whinut",
+      "scientific_name": "Sitta carolinensis",
+      "occurrence_rate": 0.0305,
+      "lift": 0.41,
+      "detection_count": 147,
+      "average_count": 1.1,
+      "max_count": 4,
+      "seasonal": {
+        "spring": 0.0356,
+        "summer": 0.0137,
+        "fall": 0.0179,
+        "winter": 0.0503
+      }
+    },
+    {
+      "rank": 152,
+      "common_name": "Black-throated Blue Warbler",
+      "code": "blwarb",
+      "scientific_name": "Setophaga caerulescens",
+      "occurrence_rate": 0.0295,
+      "lift": 1.75,
+      "detection_count": 142,
+      "average_count": 1.4,
+      "max_count": 6,
+      "seasonal": {
+        "spring": 0.0468,
+        "summer": 0.0,
+        "fall": 0.0085,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 153,
+      "common_name": "Long-billed Dowitcher",
+      "code": "londow",
+      "scientific_name": "Limnodromus scolopaceus",
+      "occurrence_rate": 0.0278,
+      "lift": 1.24,
+      "detection_count": 134,
+      "average_count": 2.5,
+      "max_count": 20,
+      "seasonal": {
+        "spring": 0.0373,
+        "summer": 0.0078,
+        "fall": 0.0226,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 154,
+      "common_name": "Horned Lark",
+      "code": "horlar",
+      "scientific_name": "Eremophila alpestris",
+      "occurrence_rate": 0.0274,
+      "lift": 0.24,
+      "detection_count": 132,
+      "average_count": 2.4,
+      "max_count": 16,
+      "seasonal": {
+        "spring": 0.0225,
+        "summer": 0.0275,
+        "fall": 0.016,
+        "winter": 0.093
+      }
+    },
+    {
+      "rank": 155,
+      "common_name": "Black Tern",
+      "code": "blater",
+      "scientific_name": "Chlidonias niger",
+      "occurrence_rate": 0.0247,
+      "lift": 0.43,
+      "detection_count": 119,
+      "average_count": 1.4,
+      "max_count": 16,
+      "seasonal": {
+        "spring": 0.0324,
+        "summer": 0.0275,
+        "fall": 0.0122,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 156,
+      "common_name": "Lincoln's Sparrow",
+      "code": "linspa",
+      "scientific_name": "Melospiza lincolnii",
+      "occurrence_rate": 0.0241,
+      "lift": 1.77,
+      "detection_count": 116,
+      "average_count": 1.7,
+      "max_count": 20,
+      "seasonal": {
+        "spring": 0.0405,
+        "summer": 0.0,
+        "fall": 0.0009,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 157,
+      "common_name": "American Golden-Plover",
+      "code": "ameplo",
+      "scientific_name": "Pluvialis dominica",
+      "occurrence_rate": 0.0224,
+      "lift": 1.2,
+      "detection_count": 108,
+      "average_count": 13.8,
+      "max_count": 110,
+      "seasonal": {
+        "spring": 0.0211,
+        "summer": 0.0,
+        "fall": 0.0451,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 158,
+      "common_name": "Fox Sparrow",
+      "code": "foxspa",
+      "scientific_name": "Passerella iliaca",
+      "occurrence_rate": 0.022,
+      "lift": 1.51,
+      "detection_count": 106,
+      "average_count": 3.1,
+      "max_count": 19,
+      "seasonal": {
+        "spring": 0.0338,
+        "summer": 0.0,
+        "fall": 0.0019,
+        "winter": 0.0201
+      }
+    },
+    {
+      "rank": 159,
+      "common_name": "Sharp-shinned Hawk",
+      "code": "shahaw",
+      "scientific_name": "Accipiter striatus",
+      "occurrence_rate": 0.0214,
+      "lift": 1.23,
+      "detection_count": 103,
+      "average_count": 1.0,
+      "max_count": 6,
+      "seasonal": {
+        "spring": 0.0275,
+        "summer": 0.0,
+        "fall": 0.0103,
+        "winter": 0.0352
+      }
+    },
+    {
+      "rank": 160,
+      "common_name": "Tricolored Heron",
+      "code": "triher",
+      "scientific_name": "Egretta tricolor",
+      "occurrence_rate": 0.0212,
+      "lift": 1.59,
+      "detection_count": 102,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0331,
+        "summer": 0.0157,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 161,
+      "common_name": "Ruddy Turnstone",
+      "code": "rudtur",
+      "scientific_name": "Arenaria interpres",
+      "occurrence_rate": 0.0208,
+      "lift": 0.56,
+      "detection_count": 100,
+      "average_count": 2.5,
+      "max_count": 55,
+      "seasonal": {
+        "spring": 0.0148,
+        "summer": 0.0098,
+        "fall": 0.0498,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 162,
+      "common_name": "Veery",
+      "code": "veeryv",
+      "scientific_name": "Catharus fuscescens",
+      "occurrence_rate": 0.0204,
+      "lift": 1.59,
+      "detection_count": 98,
+      "average_count": 1.3,
+      "max_count": 4,
+      "seasonal": {
+        "spring": 0.0331,
+        "summer": 0.002,
+        "fall": 0.0028,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 163,
+      "common_name": "Great Crested Flycatcher",
+      "code": "grefly",
+      "scientific_name": "Myiarchus crinitus",
+      "occurrence_rate": 0.0195,
+      "lift": 0.75,
+      "detection_count": 94,
+      "average_count": 1.1,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0222,
+        "summer": 0.0137,
+        "fall": 0.0226,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 164,
+      "common_name": "Hairy Woodpecker",
+      "code": "haiwoo",
+      "scientific_name": "Leuconotopicus villosus",
+      "occurrence_rate": 0.0193,
+      "lift": 0.64,
+      "detection_count": 93,
+      "average_count": 1.1,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0158,
+        "summer": 0.0078,
+        "fall": 0.016,
+        "winter": 0.0678
+      }
+    },
+    {
+      "rank": 165,
+      "common_name": "Ring-necked Pheasant",
+      "code": "rinphe",
+      "scientific_name": "Phasianus colchicus",
+      "occurrence_rate": 0.0191,
+      "lift": 0.6,
+      "detection_count": 92,
+      "average_count": 1.2,
+      "max_count": 9,
+      "seasonal": {
+        "spring": 0.0215,
+        "summer": 0.0078,
+        "fall": 0.0132,
+        "winter": 0.0327
+      }
+    },
+    {
+      "rank": 166,
+      "common_name": "Bobolink",
+      "code": "boboli",
+      "scientific_name": "Dolichonyx oryzivorus",
+      "occurrence_rate": 0.0185,
+      "lift": 0.23,
+      "detection_count": 89,
+      "average_count": 2.9,
+      "max_count": 20,
+      "seasonal": {
+        "spring": 0.0077,
+        "summer": 0.0176,
+        "fall": 0.0545,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 167,
+      "common_name": "Blue-headed Vireo",
+      "code": "bluvir",
+      "scientific_name": "Vireo solitarius",
+      "occurrence_rate": 0.0179,
+      "lift": 1.5,
+      "detection_count": 86,
+      "average_count": 1.2,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0299,
+        "summer": 0.0,
+        "fall": 0.0009,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 168,
+      "common_name": "Western Sandpiper",
+      "code": "wessan",
+      "scientific_name": "Calidris mauri",
+      "occurrence_rate": 0.0177,
+      "lift": 2.77,
+      "detection_count": 85,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0039,
+        "summer": 0.0294,
+        "fall": 0.0555,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 169,
+      "common_name": "Hudsonian Godwit",
+      "code": "hudgod",
+      "scientific_name": "Limosa haemastica",
+      "occurrence_rate": 0.0177,
+      "lift": 1.73,
+      "detection_count": 85,
+      "average_count": 4.7,
+      "max_count": 240,
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0176,
+        "fall": 0.0714,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 170,
+      "common_name": "Winter Wren",
+      "code": "winwre",
+      "scientific_name": "Nannus hiemalis",
+      "occurrence_rate": 0.0172,
+      "lift": 1.13,
+      "detection_count": 83,
+      "average_count": 1.6,
+      "max_count": 11,
+      "seasonal": {
+        "spring": 0.0088,
+        "summer": 0.0,
+        "fall": 0.0028,
+        "winter": 0.1382
+      }
+    },
+    {
+      "rank": 171,
+      "common_name": "Neotropic Cormorant",
+      "code": "neocor",
+      "scientific_name": "Nannopterum brasilianum",
+      "occurrence_rate": 0.0172,
+      "lift": 6.16,
+      "detection_count": 83,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0292,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 172,
+      "common_name": "Lesser Black-backed Gull",
+      "code": "lesgul",
+      "scientific_name": "Larus fuscus",
+      "occurrence_rate": 0.0168,
+      "lift": 0.54,
+      "detection_count": 81,
+      "average_count": 2.8,
+      "max_count": 48,
+      "seasonal": {
+        "spring": 0.013,
+        "summer": 0.0,
+        "fall": 0.0038,
+        "winter": 0.1005
+      }
+    },
+    {
+      "rank": 173,
+      "common_name": "Great Black-backed Gull",
+      "code": "gregul",
+      "scientific_name": "Larus marinus",
+      "occurrence_rate": 0.0166,
+      "lift": 0.33,
+      "detection_count": 80,
+      "average_count": 2.0,
+      "max_count": 11,
+      "seasonal": {
+        "spring": 0.0088,
+        "summer": 0.0,
+        "fall": 0.0047,
+        "winter": 0.1256
+      }
+    },
+    {
+      "rank": 174,
+      "common_name": "Tufted Titmouse",
+      "code": "tuftit",
+      "scientific_name": "Baeolophus bicolor",
+      "occurrence_rate": 0.0166,
+      "lift": 0.41,
+      "detection_count": 80,
+      "average_count": 1.1,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0204,
+        "summer": 0.0039,
+        "fall": 0.016,
+        "winter": 0.0075
+      }
+    },
+    {
+      "rank": 175,
+      "common_name": "Great Horned Owl",
+      "code": "greowl",
+      "scientific_name": "Bubo virginianus",
+      "occurrence_rate": 0.0164,
+      "lift": 1.41,
+      "detection_count": 79,
+      "average_count": 1.3,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0134,
+        "summer": 0.0039,
+        "fall": 0.0075,
+        "winter": 0.0779
+      }
+    },
+    {
+      "rank": 176,
+      "common_name": "Eastern Meadowlark",
+      "code": "easmea",
+      "scientific_name": "Sturnella magna",
+      "occurrence_rate": 0.0156,
+      "lift": 0.25,
+      "detection_count": 75,
+      "average_count": 1.1,
+      "max_count": 4,
+      "seasonal": {
+        "spring": 0.0215,
+        "summer": 0.0216,
+        "fall": 0.0019,
+        "winter": 0.0025
+      }
+    },
+    {
+      "rank": 177,
+      "common_name": "Least Bittern",
+      "code": "leabit",
+      "scientific_name": "Botaurus exilis",
+      "occurrence_rate": 0.0152,
+      "lift": 0.52,
+      "detection_count": 73,
+      "average_count": 1.2,
+      "max_count": 4,
+      "seasonal": {
+        "spring": 0.0032,
+        "summer": 0.0373,
+        "fall": 0.0423,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 178,
+      "common_name": "Brown Creeper",
+      "code": "brocre",
+      "scientific_name": "Certhia americana",
+      "occurrence_rate": 0.0152,
+      "lift": 0.95,
+      "detection_count": 73,
+      "average_count": 1.5,
+      "max_count": 6,
+      "seasonal": {
+        "spring": 0.0211,
+        "summer": 0.002,
+        "fall": 0.0009,
+        "winter": 0.0276
+      }
+    },
+    {
+      "rank": 179,
+      "common_name": "American Pipit",
+      "code": "amepip",
+      "scientific_name": "Anthus rubescens",
+      "occurrence_rate": 0.0143,
+      "lift": 0.97,
+      "detection_count": 69,
+      "average_count": 1.9,
+      "max_count": 10,
+      "seasonal": {
+        "spring": 0.0137,
+        "summer": 0.0,
+        "fall": 0.0028,
+        "winter": 0.0678
+      }
+    },
+    {
+      "rank": 180,
+      "common_name": "Short-eared Owl",
+      "code": "shoowl",
+      "scientific_name": "Asio flammeus",
+      "occurrence_rate": 0.0133,
+      "lift": 0.82,
+      "detection_count": 64,
+      "average_count": 1.3,
+      "max_count": 4,
+      "seasonal": {
+        "spring": 0.0155,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0503
+      }
+    },
+    {
+      "rank": 181,
+      "common_name": "Scarlet Tanager",
+      "code": "scatan",
+      "scientific_name": "Piranga olivacea",
+      "occurrence_rate": 0.0131,
+      "lift": 1.22,
+      "detection_count": 63,
+      "average_count": 1.2,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0208,
+        "summer": 0.002,
+        "fall": 0.0028,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 182,
+      "common_name": "Pine Warbler",
+      "code": "pinwar",
+      "scientific_name": "Setophaga pinus",
+      "occurrence_rate": 0.0131,
+      "lift": 2.35,
+      "detection_count": 63,
+      "average_count": 1.3,
+      "max_count": 5,
+      "seasonal": {
+        "spring": 0.0211,
+        "summer": 0.0,
+        "fall": 0.0028,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 183,
+      "common_name": "Red Knot",
+      "code": "redkno",
+      "scientific_name": "Calidris canutus",
+      "occurrence_rate": 0.0127,
+      "lift": 0.73,
+      "detection_count": 61,
+      "average_count": 1.9,
+      "max_count": 6,
+      "seasonal": {
+        "spring": 0.0007,
+        "summer": 0.002,
+        "fall": 0.0545,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 184,
+      "common_name": "Sedge Wren",
+      "code": "sedwre",
+      "scientific_name": "Cistothorus stellaris",
+      "occurrence_rate": 0.0123,
+      "lift": 1.11,
+      "detection_count": 59,
+      "average_count": 1.2,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0127,
+        "summer": 0.0216,
+        "fall": 0.0113,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 185,
+      "common_name": "Orange-crowned Warbler",
+      "code": "orawar",
+      "scientific_name": "Leiothlypis celata",
+      "occurrence_rate": 0.0114,
+      "lift": 2.01,
+      "detection_count": 55,
+      "average_count": 1.6,
+      "max_count": 20,
+      "seasonal": {
+        "spring": 0.019,
+        "summer": 0.0,
+        "fall": 0.0009,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 186,
+      "common_name": "Ovenbird",
+      "code": "ovenbi",
+      "scientific_name": "Seiurus aurocapilla",
+      "occurrence_rate": 0.0108,
+      "lift": 0.99,
+      "detection_count": 52,
+      "average_count": 1.2,
+      "max_count": 5,
+      "seasonal": {
+        "spring": 0.018,
+        "summer": 0.0,
+        "fall": 0.0009,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 187,
+      "common_name": "Blue-winged Warbler",
+      "code": "bluwar",
+      "scientific_name": "Vermivora cyanoptera",
+      "occurrence_rate": 0.0104,
+      "lift": 0.87,
+      "detection_count": 50,
+      "average_count": 1.1,
+      "max_count": 2,
+      "seasonal": {
+        "spring": 0.0169,
+        "summer": 0.0,
+        "fall": 0.0019,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 188,
+      "common_name": "Long-billed Curlew",
+      "code": "loncur",
+      "scientific_name": "Numenius americanus",
+      "occurrence_rate": 0.0096,
+      "lift": 6.91,
+      "detection_count": 46,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0162,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 189,
+      "common_name": "Rough-legged Hawk",
+      "code": "rouhaw",
+      "scientific_name": "Buteo lagopus",
+      "occurrence_rate": 0.0094,
+      "lift": 1.32,
+      "detection_count": 45,
+      "average_count": 1.2,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0035,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0879
+      }
+    },
+    {
+      "rank": 190,
+      "common_name": "Red-headed Woodpecker",
+      "code": "rewood",
+      "scientific_name": "Melanerpes erythrocephalus",
+      "occurrence_rate": 0.0091,
+      "lift": 0.8,
+      "detection_count": 44,
+      "average_count": 1.2,
+      "max_count": 2,
+      "seasonal": {
+        "spring": 0.0113,
+        "summer": 0.0118,
+        "fall": 0.0056,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 191,
+      "common_name": "Wood Thrush",
+      "code": "woothr",
+      "scientific_name": "Hylocichla mustelina",
+      "occurrence_rate": 0.0089,
+      "lift": 0.67,
+      "detection_count": 43,
+      "average_count": 1.1,
+      "max_count": 2,
+      "seasonal": {
+        "spring": 0.0148,
+        "summer": 0.002,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 192,
+      "common_name": "Sanderling",
+      "code": "sander",
+      "scientific_name": "Calidris alba",
+      "occurrence_rate": 0.0087,
+      "lift": 0.31,
+      "detection_count": 42,
+      "average_count": 3.3,
+      "max_count": 10,
+      "seasonal": {
+        "spring": 0.0021,
+        "summer": 0.0078,
+        "fall": 0.0301,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 193,
+      "common_name": "American Bittern",
+      "code": "amebit",
+      "scientific_name": "Botaurus lentiginosus",
+      "occurrence_rate": 0.0081,
+      "lift": 0.24,
+      "detection_count": 39,
+      "average_count": 1.1,
+      "max_count": 2,
+      "seasonal": {
+        "spring": 0.0088,
+        "summer": 0.0059,
+        "fall": 0.0103,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 194,
+      "common_name": "Eastern Bluebird",
+      "code": "easblu",
+      "scientific_name": "Sialia sialis",
+      "occurrence_rate": 0.0081,
+      "lift": 0.15,
+      "detection_count": 39,
+      "average_count": 1.2,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.007,
+        "summer": 0.002,
+        "fall": 0.0113,
+        "winter": 0.0151
+      }
+    },
+    {
+      "rank": 195,
+      "common_name": "Canada Warbler",
+      "code": "canwar",
+      "scientific_name": "Cardellina canadensis",
+      "occurrence_rate": 0.0079,
+      "lift": 1.33,
+      "detection_count": 38,
+      "average_count": 1.2,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0127,
+        "summer": 0.0,
+        "fall": 0.0019,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 196,
+      "common_name": "American Woodcock",
+      "code": "amewoo",
+      "scientific_name": "Scolopax minor",
+      "occurrence_rate": 0.0079,
+      "lift": 0.8,
+      "detection_count": 38,
+      "average_count": 1.4,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0095,
+        "summer": 0.0039,
+        "fall": 0.0047,
+        "winter": 0.0101
+      }
+    },
+    {
+      "rank": 197,
+      "common_name": "Gray-cheeked Thrush",
+      "code": "grathr",
+      "scientific_name": "Catharus minimus",
+      "occurrence_rate": 0.0077,
+      "lift": 1.52,
+      "detection_count": 37,
+      "average_count": 1.1,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0123,
+        "summer": 0.0,
+        "fall": 0.0019,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 198,
+      "common_name": "Philadelphia Vireo",
+      "code": "phivir",
+      "scientific_name": "Vireo philadelphicus",
+      "occurrence_rate": 0.0077,
+      "lift": 0.74,
+      "detection_count": 37,
+      "average_count": 1.1,
+      "max_count": 2,
+      "seasonal": {
+        "spring": 0.0106,
+        "summer": 0.0,
+        "fall": 0.0066,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 199,
+      "common_name": "Merlin",
+      "code": "merlin",
+      "scientific_name": "Falco columbarius",
+      "occurrence_rate": 0.0073,
+      "lift": 0.68,
+      "detection_count": 35,
+      "average_count": 1.0,
+      "max_count": 2,
+      "seasonal": {
+        "spring": 0.0081,
+        "summer": 0.0,
+        "fall": 0.0066,
+        "winter": 0.0126
+      }
+    },
+    {
+      "rank": 200,
+      "common_name": "Common Nighthawk",
+      "code": "comnig",
+      "scientific_name": "Chordeiles minor",
+      "occurrence_rate": 0.0071,
+      "lift": 1.26,
+      "detection_count": 34,
+      "average_count": 2.2,
+      "max_count": 28,
+      "seasonal": {
+        "spring": 0.0021,
+        "summer": 0.0078,
+        "fall": 0.0226,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 201,
+      "common_name": "Hudsonian Whimbrel",
+      "code": "hudwhi",
+      "scientific_name": "Numenius hudsonicus",
+      "occurrence_rate": 0.0069,
+      "lift": 0.3,
+      "detection_count": 33,
+      "average_count": 1.5,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0063,
+        "summer": 0.0137,
+        "fall": 0.0075,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 202,
+      "common_name": "Yellow-billed Cuckoo",
+      "code": "yelcuc",
+      "scientific_name": "Coccyzus americanus",
+      "occurrence_rate": 0.0067,
+      "lift": 1.06,
+      "detection_count": 32,
+      "average_count": 1.2,
+      "max_count": 4,
+      "seasonal": {
+        "spring": 0.006,
+        "summer": 0.0157,
+        "fall": 0.0066,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 203,
+      "common_name": "Worm-eating Warbler",
+      "code": "worwar",
+      "scientific_name": "Helmitheros vermivorum",
+      "occurrence_rate": 0.0064,
+      "lift": 6.69,
+      "detection_count": 31,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0109,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 204,
+      "common_name": "Red-breasted Nuthatch",
+      "code": "rednut",
+      "scientific_name": "Sitta canadensis",
+      "occurrence_rate": 0.0062,
+      "lift": 0.61,
+      "detection_count": 30,
+      "average_count": 1.5,
+      "max_count": 5,
+      "seasonal": {
+        "spring": 0.0085,
+        "summer": 0.0,
+        "fall": 0.0056,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 205,
+      "common_name": "Prothonotary Warbler",
+      "code": "prowar",
+      "scientific_name": "Protonotaria citrea",
+      "occurrence_rate": 0.0062,
+      "lift": 1.49,
+      "detection_count": 30,
+      "average_count": 1.1,
+      "max_count": 2,
+      "seasonal": {
+        "spring": 0.0099,
+        "summer": 0.002,
+        "fall": 0.0009,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 206,
+      "common_name": "Red-shouldered Hawk",
+      "code": "redhaw",
+      "scientific_name": "Buteo lineatus",
+      "occurrence_rate": 0.0056,
+      "lift": 0.78,
+      "detection_count": 27,
+      "average_count": 1.3,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0039,
+        "summer": 0.002,
+        "fall": 0.0019,
+        "winter": 0.0327
+      }
+    },
+    {
+      "rank": 207,
+      "common_name": "Common Loon",
+      "code": "comloo",
+      "scientific_name": "Gavia immer",
+      "occurrence_rate": 0.0054,
+      "lift": 0.24,
+      "detection_count": 26,
+      "average_count": 1.0,
+      "max_count": 2,
+      "seasonal": {
+        "spring": 0.0081,
+        "summer": 0.0,
+        "fall": 0.0028,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 208,
+      "common_name": "Yellow-bellied Flycatcher",
+      "code": "yelfly",
+      "scientific_name": "Empidonax flaviventris",
+      "occurrence_rate": 0.0052,
+      "lift": 0.99,
+      "detection_count": 25,
+      "average_count": 1.1,
+      "max_count": 2,
+      "seasonal": {
+        "spring": 0.0011,
+        "summer": 0.0,
+        "fall": 0.0207,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 209,
+      "common_name": "White-faced Ibis",
+      "code": "whibis",
+      "scientific_name": "Plegadis chihi",
+      "occurrence_rate": 0.0052,
+      "lift": 0.68,
+      "detection_count": 25,
+      "average_count": 1.5,
+      "max_count": 2,
+      "seasonal": {
+        "spring": 0.0088,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 210,
+      "common_name": "Buff-breasted Sandpiper",
+      "code": "bufsan",
+      "scientific_name": "Calidris subruficollis",
+      "occurrence_rate": 0.005,
+      "lift": 0.52,
+      "detection_count": 24,
+      "average_count": 1.0,
+      "max_count": 2,
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0226,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 211,
+      "common_name": "Glossy Ibis",
+      "code": "gloibi",
+      "scientific_name": "Plegadis falcinellus",
+      "occurrence_rate": 0.005,
+      "lift": 0.57,
+      "detection_count": 24,
+      "average_count": 1.2,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0081,
+        "summer": 0.002,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 212,
+      "common_name": "Greater White-fronted Goose",
+      "code": "gregoo",
+      "scientific_name": "Anser albifrons",
+      "occurrence_rate": 0.0048,
+      "lift": 0.93,
+      "detection_count": 23,
+      "average_count": 10.1,
+      "max_count": 52,
+      "seasonal": {
+        "spring": 0.006,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0151
+      }
+    },
+    {
+      "rank": 213,
+      "common_name": "Yellow-throated Vireo",
+      "code": "yelvir",
+      "scientific_name": "Vireo flavifrons",
+      "occurrence_rate": 0.0046,
+      "lift": 0.88,
+      "detection_count": 22,
+      "average_count": 1.0,
+      "max_count": 2,
+      "seasonal": {
+        "spring": 0.0077,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 214,
+      "common_name": "Western Cattle-Egret",
+      "code": "wesegr",
+      "scientific_name": "Ardea ibis",
+      "occurrence_rate": 0.0046,
+      "lift": 0.49,
+      "detection_count": 22,
+      "average_count": 1.2,
+      "max_count": 5,
+      "seasonal": {
+        "spring": 0.0056,
+        "summer": 0.0039,
+        "fall": 0.0038,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 215,
+      "common_name": "Grasshopper Sparrow",
+      "code": "graspa",
+      "scientific_name": "Ammodramus savannarum",
+      "occurrence_rate": 0.0044,
+      "lift": 0.36,
+      "detection_count": 21,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0063,
+        "summer": 0.0059,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 216,
+      "common_name": "Yellow-bellied Sapsucker",
+      "code": "yelsap",
+      "scientific_name": "Sphyrapicus varius",
+      "occurrence_rate": 0.0044,
+      "lift": 0.38,
+      "detection_count": 21,
+      "average_count": 1.3,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0063,
+        "summer": 0.0,
+        "fall": 0.0019,
+        "winter": 0.0025
+      }
+    },
+    {
+      "rank": 217,
+      "common_name": "Yellow-headed Blackbird",
+      "code": "yelbla",
+      "scientific_name": "Xanthocephalus xanthocephalus",
+      "occurrence_rate": 0.0044,
+      "lift": 0.12,
+      "detection_count": 21,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0067,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.005
+      }
+    },
+    {
+      "rank": 218,
+      "common_name": "Broad-winged Hawk",
+      "code": "brohaw",
+      "scientific_name": "Buteo platypterus",
+      "occurrence_rate": 0.0044,
+      "lift": 0.72,
+      "detection_count": 21,
+      "average_count": 6.0,
+      "max_count": 30,
+      "seasonal": {
+        "spring": 0.0053,
+        "summer": 0.0,
+        "fall": 0.0056,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 219,
+      "common_name": "Snow Bunting",
+      "code": "snobun",
+      "scientific_name": "Plectrophenax nivalis",
+      "occurrence_rate": 0.0042,
+      "lift": 0.37,
+      "detection_count": 20,
+      "average_count": 6.9,
+      "max_count": 27,
+      "seasonal": {
+        "spring": 0.0004,
+        "summer": 0.0,
+        "fall": 0.0019,
+        "winter": 0.0427
+      }
+    },
+    {
+      "rank": 220,
+      "common_name": "Lapland Longspur",
+      "code": "laplon",
+      "scientific_name": "Calcarius lapponicus",
+      "occurrence_rate": 0.0042,
+      "lift": 0.68,
+      "detection_count": 20,
+      "average_count": 4.0,
+      "max_count": 15,
+      "seasonal": {
+        "spring": 0.0028,
+        "summer": 0.0,
+        "fall": 0.0019,
+        "winter": 0.0251
+      }
+    },
+    {
+      "rank": 221,
+      "common_name": "Eurasian Wigeon",
+      "code": "eurwig",
+      "scientific_name": "Mareca penelope",
+      "occurrence_rate": 0.0042,
+      "lift": 0.99,
+      "detection_count": 20,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.007,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 222,
+      "common_name": "Golden-winged Warbler",
+      "code": "golwar",
+      "scientific_name": "Vermivora chrysoptera",
+      "occurrence_rate": 0.0037,
+      "lift": 1.97,
+      "detection_count": 18,
+      "average_count": 1.1,
+      "max_count": 2,
+      "seasonal": {
+        "spring": 0.0063,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 223,
+      "common_name": "Franklin's Gull",
+      "code": "fragul",
+      "scientific_name": "Leucophaeus pipixcan",
+      "occurrence_rate": 0.0037,
+      "lift": 1.5,
+      "detection_count": 18,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.006,
+        "summer": 0.0,
+        "fall": 0.0009,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 224,
+      "common_name": "Northern Mockingbird",
+      "code": "normoc",
+      "scientific_name": "Mimus polyglottos",
+      "occurrence_rate": 0.0035,
+      "lift": 0.44,
+      "detection_count": 17,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0025,
+        "summer": 0.0137,
+        "fall": 0.0019,
+        "winter": 0.0025
+      }
+    },
+    {
+      "rank": 225,
+      "common_name": "Wild Turkey",
+      "code": "wiltur",
+      "scientific_name": "Meleagris gallopavo",
+      "occurrence_rate": 0.0035,
+      "lift": 0.42,
+      "detection_count": 17,
+      "average_count": 1.1,
+      "max_count": 2,
+      "seasonal": {
+        "spring": 0.0053,
+        "summer": 0.0,
+        "fall": 0.0009,
+        "winter": 0.0025
+      }
+    },
+    {
+      "rank": 226,
+      "common_name": "Ross's Goose",
+      "code": "rosgoo",
+      "scientific_name": "Anser rossii",
+      "occurrence_rate": 0.0035,
+      "lift": 2.5,
+      "detection_count": 17,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.006,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 227,
+      "common_name": "Black-billed Cuckoo",
+      "code": "blacuc",
+      "scientific_name": "Coccyzus erythropthalmus",
+      "occurrence_rate": 0.0033,
+      "lift": 0.85,
+      "detection_count": 16,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0042,
+        "summer": 0.002,
+        "fall": 0.0028,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 228,
+      "common_name": "Alder Flycatcher",
+      "code": "aldfly",
+      "scientific_name": "Empidonax alnorum",
+      "occurrence_rate": 0.0033,
+      "lift": 0.65,
+      "detection_count": 16,
+      "average_count": 1.1,
+      "max_count": 2,
+      "seasonal": {
+        "spring": 0.0046,
+        "summer": 0.0,
+        "fall": 0.0028,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 229,
+      "common_name": "Lark Sparrow",
+      "code": "larspa",
+      "scientific_name": "Chondestes grammacus",
+      "occurrence_rate": 0.0033,
+      "lift": 1.63,
+      "detection_count": 16,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0056,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 230,
+      "common_name": "Vesper Sparrow",
+      "code": "vesspa",
+      "scientific_name": "Pooecetes gramineus",
+      "occurrence_rate": 0.0031,
+      "lift": 0.8,
+      "detection_count": 15,
+      "average_count": 1.1,
+      "max_count": 2,
+      "seasonal": {
+        "spring": 0.0035,
+        "summer": 0.0059,
+        "fall": 0.0019,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 231,
+      "common_name": "Mourning Warbler",
+      "code": "mouwar",
+      "scientific_name": "Geothlypis philadelphia",
+      "occurrence_rate": 0.0031,
+      "lift": 1.2,
+      "detection_count": 15,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0053,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 232,
+      "common_name": "Yellow-crowned Night Heron",
+      "code": "yelher",
+      "scientific_name": "Nyctanassa violacea",
+      "occurrence_rate": 0.0029,
+      "lift": 1.21,
+      "detection_count": 14,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0004,
+        "summer": 0.0,
+        "fall": 0.0122,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 233,
+      "common_name": "Summer Tanager",
+      "code": "sumtan",
+      "scientific_name": "Piranga rubra",
+      "occurrence_rate": 0.0025,
+      "lift": 6.38,
+      "detection_count": 12,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0042,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 234,
+      "common_name": "White-eyed Vireo",
+      "code": "whivir",
+      "scientific_name": "Vireo griseus",
+      "occurrence_rate": 0.0023,
+      "lift": 1.06,
+      "detection_count": 11,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0039,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 235,
+      "common_name": "Clay-colored Sparrow",
+      "code": "claspa",
+      "scientific_name": "Spizella pallida",
+      "occurrence_rate": 0.0021,
+      "lift": 1.03,
+      "detection_count": 10,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0035,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 236,
+      "common_name": "Dickcissel",
+      "code": "dickci",
+      "scientific_name": "Spiza americana",
+      "occurrence_rate": 0.0017,
+      "lift": 0.06,
+      "detection_count": 8,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0137,
+        "fall": 0.0009,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 237,
+      "common_name": "Olive-sided Flycatcher",
+      "code": "olifly",
+      "scientific_name": "Contopus cooperi",
+      "occurrence_rate": 0.0017,
+      "lift": 0.58,
+      "detection_count": 8,
+      "average_count": 0.9,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0018,
+        "summer": 0.0,
+        "fall": 0.0028,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 238,
+      "common_name": "Hooded Warbler",
+      "code": "hoowar",
+      "scientific_name": "Setophaga citrina",
+      "occurrence_rate": 0.0017,
+      "lift": 1.08,
+      "detection_count": 8,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0028,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 239,
+      "common_name": "Red-throated Loon",
+      "code": "redloo",
+      "scientific_name": "Gavia stellata",
+      "occurrence_rate": 0.0015,
+      "lift": 0.72,
+      "detection_count": 7,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0025,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 240,
+      "common_name": "Pine Siskin",
+      "code": "pinsis",
+      "scientific_name": "Spinus pinus",
+      "occurrence_rate": 0.0015,
+      "lift": 0.44,
+      "detection_count": 7,
+      "average_count": 1.7,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0007,
+        "summer": 0.0,
+        "fall": 0.0009,
+        "winter": 0.0101
+      }
+    },
+    {
+      "rank": 241,
+      "common_name": "Yellow-breasted Chat",
+      "code": "yelcha",
+      "scientific_name": "Icteria virens",
+      "occurrence_rate": 0.0012,
+      "lift": 0.22,
+      "detection_count": 6,
+      "average_count": 1.2,
+      "max_count": 2,
+      "seasonal": {
+        "spring": 0.0021,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 242,
+      "common_name": "Purple Finch",
+      "code": "purfin",
+      "scientific_name": "Haemorhous purpureus",
+      "occurrence_rate": 0.0012,
+      "lift": 0.3,
+      "detection_count": 6,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0021,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 243,
+      "common_name": "Iceland Gull",
+      "code": "icegul",
+      "scientific_name": "Larus glaucoides",
+      "occurrence_rate": 0.0012,
+      "lift": 0.54,
+      "detection_count": 6,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0011,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0075
+      }
+    },
+    {
+      "rank": 244,
+      "common_name": "Eastern Screech-Owl",
+      "code": "easowl",
+      "scientific_name": "Megascops asio",
+      "occurrence_rate": 0.001,
+      "lift": 0.1,
+      "detection_count": 5,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0004,
+        "summer": 0.0,
+        "fall": 0.0009,
+        "winter": 0.0075
+      }
+    },
+    {
+      "rank": 245,
+      "common_name": "Snow Goose",
+      "code": "snogoo",
+      "scientific_name": "Anser caerulescens",
+      "occurrence_rate": 0.001,
+      "lift": 0.16,
+      "detection_count": 5,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0007,
+        "summer": 0.0,
+        "fall": 0.0009,
+        "winter": 0.005
+      }
+    },
+    {
+      "rank": 246,
+      "common_name": "Ruddy Shelduck",
+      "code": "rudshe",
+      "scientific_name": "Tadorna ferruginea",
+      "occurrence_rate": 0.001,
+      "lift": 0.69,
+      "detection_count": 5,
+      "average_count": 5.0,
+      "max_count": 5,
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0047,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 247,
+      "common_name": "Little Gull",
+      "code": "litgul",
+      "scientific_name": "Hydrocoloeus minutus",
+      "occurrence_rate": 0.0008,
+      "lift": 0.12,
+      "detection_count": 4,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0014,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 248,
+      "common_name": "Connecticut Warbler",
+      "code": "conwar",
+      "scientific_name": "Oporornis agilis",
+      "occurrence_rate": 0.0008,
+      "lift": 1.53,
+      "detection_count": 4,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0011,
+        "summer": 0.0,
+        "fall": 0.0009,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 249,
+      "common_name": "Eastern Whip-poor-will",
+      "code": "easwil",
+      "scientific_name": "Antrostomus vociferus",
+      "occurrence_rate": 0.0006,
+      "lift": 3.45,
+      "detection_count": 3,
+      "average_count": 2.0,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0011,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 250,
+      "common_name": "Northern Shrike",
+      "code": "norshr",
+      "scientific_name": "Lanius borealis",
+      "occurrence_rate": 0.0006,
+      "lift": 0.48,
+      "detection_count": 3,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0075
+      }
+    },
+    {
+      "rank": 251,
+      "common_name": "Cackling Goose",
+      "code": "cacgoo",
+      "scientific_name": "Branta hutchinsii",
+      "occurrence_rate": 0.0006,
+      "lift": 0.18,
+      "detection_count": 3,
+      "average_count": 2.0,
+      "max_count": 3,
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0075
+      }
+    },
+    {
+      "rank": 252,
+      "common_name": "Pileated Woodpecker",
+      "code": "pilwoo",
+      "scientific_name": "Dryocopus pileatus",
+      "occurrence_rate": 0.0006,
+      "lift": 0.1,
+      "detection_count": 3,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0011,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 253,
+      "common_name": "Prairie Warbler",
+      "code": "prawar",
+      "scientific_name": "Setophaga discolor",
+      "occurrence_rate": 0.0004,
+      "lift": 1.97,
+      "detection_count": 2,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0007,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 254,
+      "common_name": "Upland Sandpiper",
+      "code": "uplsan",
+      "scientific_name": "Bartramia longicauda",
+      "occurrence_rate": 0.0004,
+      "lift": 1.15,
+      "detection_count": 2,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0004,
+        "summer": 0.0,
+        "fall": 0.0009,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 255,
+      "common_name": "Glaucous Gull",
+      "code": "glagul",
+      "scientific_name": "Larus hyperboreus",
+      "occurrence_rate": 0.0004,
+      "lift": 0.08,
+      "detection_count": 2,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.005
+      }
+    },
+    {
+      "rank": 256,
+      "common_name": "Brant",
+      "code": "brantb",
+      "scientific_name": "Branta bernicla",
+      "occurrence_rate": 0.0004,
+      "lift": 0.13,
+      "detection_count": 2,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0019,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 257,
+      "common_name": "Long-tailed Duck",
+      "code": "londuc",
+      "scientific_name": "Clangula hyemalis",
+      "occurrence_rate": 0.0004,
+      "lift": 0.07,
+      "detection_count": 2,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.005
+      }
+    },
+    {
+      "rank": 258,
+      "common_name": "Golden Eagle",
+      "code": "goleag",
+      "scientific_name": "Aquila chrysaetos",
+      "occurrence_rate": 0.0004,
+      "lift": 0.43,
+      "detection_count": 2,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0007,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 259,
+      "common_name": "Piping Plover",
+      "code": "pipplo",
+      "scientific_name": "Charadrius melodus",
+      "occurrence_rate": 0.0004,
+      "lift": 0.27,
+      "detection_count": 2,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0039,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 260,
+      "common_name": "Cerulean Warbler",
+      "code": "cerwar",
+      "scientific_name": "Setophaga cerulea",
+      "occurrence_rate": 0.0002,
+      "lift": 2.3,
+      "detection_count": 1,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0004,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 261,
+      "common_name": "Northern Bobwhite",
+      "code": "norbob",
+      "scientific_name": "Colinus virginianus",
+      "occurrence_rate": 0.0002,
+      "lift": 0.69,
+      "detection_count": 1,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0004,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 262,
+      "common_name": "King Rail",
+      "code": "kinrai",
+      "scientific_name": "Rallus elegans",
+      "occurrence_rate": 0.0002,
+      "lift": 0.03,
+      "detection_count": 1,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0004,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 263,
+      "common_name": "Little Blue Heron",
+      "code": "lither",
+      "scientific_name": "Egretta caerulea",
+      "occurrence_rate": 0.0002,
+      "lift": 0.02,
+      "detection_count": 1,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.002,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 264,
+      "common_name": "Ruff",
+      "code": "ruffru",
+      "scientific_name": "Calidris pugnax",
+      "occurrence_rate": 0.0002,
+      "lift": 0.04,
+      "detection_count": 1,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0009,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 265,
+      "common_name": "Barred Owl",
+      "code": "barowl",
+      "scientific_name": "Strix varia",
+      "occurrence_rate": 0.0002,
+      "lift": 0.46,
+      "detection_count": 1,
+      "average_count": null,
+      "max_count": null,
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0009,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 266,
+      "common_name": "Black-headed Gull",
+      "code": "blagul",
+      "scientific_name": "Chroicocephalus ridibundus",
+      "occurrence_rate": 0.0002,
+      "lift": 0.12,
+      "detection_count": 1,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.002,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 267,
+      "common_name": "Snowy Owl",
+      "code": "snoowl",
+      "scientific_name": "Bubo scandiacus",
+      "occurrence_rate": 0.0002,
+      "lift": 0.04,
+      "detection_count": 1,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0025
+      }
+    },
+    {
+      "rank": 268,
+      "common_name": "Yellow Rail",
+      "code": "yelrai",
+      "scientific_name": "Coturnicops noveboracensis",
+      "occurrence_rate": 0.0002,
+      "lift": 6.91,
+      "detection_count": 1,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0004,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 269,
+      "common_name": "Henslow's Sparrow",
+      "code": "henspa",
+      "scientific_name": "Centronyx henslowii",
+      "occurrence_rate": 0.0002,
+      "lift": 0.08,
+      "detection_count": 1,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0004,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      }
+    },
+    {
+      "rank": 270,
+      "common_name": "Redpoll",
+      "code": "redpol",
+      "scientific_name": "Acanthis flammea",
+      "occurrence_rate": 0.0002,
+      "lift": 1.38,
+      "detection_count": 1,
+      "average_count": 1.0,
+      "max_count": 1,
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0025
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:29:55.929489Z",
+    "data_version": "Dec-2025"
+  }
+}

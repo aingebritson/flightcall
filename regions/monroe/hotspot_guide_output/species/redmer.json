@@ -1,0 +1,959 @@
+{
+  "species": {
+    "common_name": "Red-breasted Merganser",
+    "code": "redmer",
+    "scientific_name": "Mergus serrator"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.113,
+    "total_detections": 3753,
+    "total_checklists_with_species": 3757,
+    "total_checklists_countywide": 33238,
+    "hotspots_detected": 27
+  },
+  "summary": {
+    "total_hotspots_detected": 25,
+    "total_detections": 3753,
+    "highest_occurrence_rate": 0.3542
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L474351",
+      "name": "Woodtick Peninsula",
+      "coordinates": {
+        "latitude": 41.7736922,
+        "longitude": -83.4398117
+      },
+      "occurrence": {
+        "rate": 0.3542,
+        "lift": 3.13,
+        "detection_count": 34,
+        "total_checklists": 96,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 39.5,
+        "max_count": 600
+      },
+      "seasonal": {
+        "spring": 0.3182,
+        "summer": 0.0,
+        "fall": 0.3846
+      },
+      "monthly": {
+        "3": 0.625,
+        "4": 0.3333,
+        "5": 0.0909,
+        "6": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.6098
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L1007055",
+      "name": "Luna Pier (town)",
+      "coordinates": {
+        "latitude": 41.8081728,
+        "longitude": -83.4427071
+      },
+      "occurrence": {
+        "rate": 0.2903,
+        "lift": 2.57,
+        "detection_count": 207,
+        "total_checklists": 713,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 35.9,
+        "max_count": 700
+      },
+      "seasonal": {
+        "spring": 0.3084,
+        "summer": 0.0,
+        "fall": 0.2979,
+        "winter": 0.3229
+      },
+      "monthly": {
+        "1": 0.1333,
+        "2": 0.1837,
+        "3": 0.5,
+        "4": 0.4722,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.2182,
+        "11": 0.4237,
+        "12": 0.6324
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L391390",
+      "name": "Sterling SP",
+      "coordinates": {
+        "latitude": 41.9184523,
+        "longitude": -83.3351512
+      },
+      "occurrence": {
+        "rate": 0.27,
+        "lift": 2.39,
+        "detection_count": 1199,
+        "total_checklists": 4440,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 96.6,
+        "max_count": 1390
+      },
+      "seasonal": {
+        "spring": 0.5565,
+        "summer": 0.0073,
+        "fall": 0.0805,
+        "winter": 0.2897
+      },
+      "monthly": {
+        "1": 0.2006,
+        "2": 0.2299,
+        "3": 0.7267,
+        "4": 0.7495,
+        "5": 0.1401,
+        "6": 0.0078,
+        "7": 0.0069,
+        "8": 0.0,
+        "9": 0.0076,
+        "10": 0.0073,
+        "11": 0.2667,
+        "12": 0.4414
+      }
+    },
+    {
+      "rank": 4,
+      "locality_id": "L1051705",
+      "name": "Whiting Power Plant",
+      "coordinates": {
+        "latitude": 41.7923366,
+        "longitude": -83.448801
+      },
+      "occurrence": {
+        "rate": 0.2094,
+        "lift": 1.85,
+        "detection_count": 67,
+        "total_checklists": 320,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 30.6,
+        "max_count": 300
+      },
+      "seasonal": {
+        "spring": 0.2235,
+        "summer": 0.2,
+        "fall": 0.1731,
+        "winter": 0.2135
+      },
+      "monthly": {
+        "1": 0.1818,
+        "2": 0.2424,
+        "3": 0.2927,
+        "4": 0.3182,
+        "5": 0.0,
+        "6": 0.2,
+        "8": 0.0,
+        "9": 0.1111,
+        "10": 0.0,
+        "11": 0.2581,
+        "12": 0.2278
+      }
+    },
+    {
+      "rank": 5,
+      "locality_id": "L6990920",
+      "name": "Unity Park",
+      "coordinates": {
+        "latitude": 42.0508621,
+        "longitude": -83.350307
+      },
+      "occurrence": {
+        "rate": 0.2083,
+        "lift": 1.84,
+        "detection_count": 5,
+        "total_checklists": 24,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 15.2,
+        "max_count": 26
+      },
+      "seasonal": {
+        "spring": 0.3125,
+        "winter": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 1.0,
+        "5": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 6,
+      "locality_id": "L10272063",
+      "name": "Erie SGA--Allens Cove",
+      "coordinates": {
+        "latitude": 41.8222592,
+        "longitude": -83.4299921
+      },
+      "occurrence": {
+        "rate": 0.1562,
+        "lift": 1.38,
+        "detection_count": 5,
+        "total_checklists": 32,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 4.2,
+        "max_count": 7
+      },
+      "seasonal": {
+        "spring": 0.2778,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "3": 0.7143,
+        "4": 0.0,
+        "5": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 7,
+      "locality_id": "L15773090",
+      "name": "Erie Rd. and Public Beach Access",
+      "coordinates": {
+        "latitude": 41.7944141,
+        "longitude": -83.4436941
+      },
+      "occurrence": {
+        "rate": 0.1402,
+        "lift": 1.24,
+        "detection_count": 82,
+        "total_checklists": 585,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 25.5,
+        "max_count": 500
+      },
+      "seasonal": {
+        "spring": 0.1151,
+        "summer": 0.0,
+        "fall": 0.1287,
+        "winter": 0.2903
+      },
+      "monthly": {
+        "1": 0.1667,
+        "2": 0.0,
+        "3": 0.3438,
+        "4": 0.1136,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0357,
+        "10": 0.0213,
+        "11": 0.4118,
+        "12": 0.4412
+      }
+    },
+    {
+      "rank": 8,
+      "locality_id": "L1066364",
+      "name": "Bolles Harbor of Refuge",
+      "coordinates": {
+        "latitude": 41.8721174,
+        "longitude": -83.3800077
+      },
+      "occurrence": {
+        "rate": 0.1357,
+        "lift": 1.2,
+        "detection_count": 19,
+        "total_checklists": 140,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 26.5,
+        "max_count": 200
+      },
+      "seasonal": {
+        "spring": 0.193,
+        "summer": 0.0,
+        "fall": 0.0833,
+        "winter": 0.1154
+      },
+      "monthly": {
+        "1": 0.1154,
+        "2": 0.1765,
+        "3": 0.2,
+        "4": 0.3333,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.0,
+        "9": 0.25,
+        "10": 0.0,
+        "11": 0.1,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 9,
+      "locality_id": "L248057",
+      "name": "Pte. Mouillee SGA (permit required Sep 1-Dec 31)",
+      "coordinates": {
+        "latitude": 42.0364452,
+        "longitude": -83.2114657
+      },
+      "occurrence": {
+        "rate": 0.1328,
+        "lift": 1.17,
+        "detection_count": 1645,
+        "total_checklists": 12387,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 14.6,
+        "max_count": 700
+      },
+      "seasonal": {
+        "spring": 0.2519,
+        "summer": 0.0322,
+        "fall": 0.0323,
+        "winter": 0.21
+      },
+      "monthly": {
+        "1": 0.1728,
+        "2": 0.1227,
+        "3": 0.3651,
+        "4": 0.3532,
+        "5": 0.1685,
+        "6": 0.0436,
+        "7": 0.0246,
+        "8": 0.026,
+        "9": 0.0075,
+        "10": 0.0455,
+        "11": 0.2047,
+        "12": 0.3015
+      }
+    },
+    {
+      "rank": 10,
+      "locality_id": "L3515567",
+      "name": "Veteran's Park",
+      "coordinates": {
+        "latitude": 41.9242169,
+        "longitude": -83.4167071
+      },
+      "occurrence": {
+        "rate": 0.1042,
+        "lift": 0.92,
+        "detection_count": 15,
+        "total_checklists": 144,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.4,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.1613
+      },
+      "monthly": {
+        "1": 0.2727,
+        "2": 0.0833,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.1667
+      }
+    },
+    {
+      "rank": 11,
+      "locality_id": "L612903",
+      "name": "Erie Marsh Preserve/Gun Club (no access Sep 1-Jan 1)",
+      "coordinates": {
+        "latitude": 41.7642459,
+        "longitude": -83.4719821
+      },
+      "occurrence": {
+        "rate": 0.0767,
+        "lift": 0.68,
+        "detection_count": 369,
+        "total_checklists": 4812,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 14.3,
+        "max_count": 350
+      },
+      "seasonal": {
+        "spring": 0.1204,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0678
+      },
+      "monthly": {
+        "1": 0.0662,
+        "2": 0.0282,
+        "3": 0.3216,
+        "4": 0.1781,
+        "5": 0.015,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.1529
+      }
+    },
+    {
+      "rank": 12,
+      "locality_id": "L3295937",
+      "name": "St. Mary's Park",
+      "coordinates": {
+        "latitude": 41.9184492,
+        "longitude": -83.3986866
+      },
+      "occurrence": {
+        "rate": 0.0606,
+        "lift": 0.54,
+        "detection_count": 2,
+        "total_checklists": 33,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.3333,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "4": 0.5,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 13,
+      "locality_id": "L1018416",
+      "name": "Monroe Harbor and Power Plant (restricted access)",
+      "coordinates": {
+        "latitude": 41.8963996,
+        "longitude": -83.3505249
+      },
+      "occurrence": {
+        "rate": 0.0554,
+        "lift": 0.49,
+        "detection_count": 15,
+        "total_checklists": 271,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 17.2,
+        "max_count": 46
+      },
+      "seasonal": {
+        "spring": 0.069,
+        "fall": 0.0,
+        "winter": 0.0573
+      },
+      "monthly": {
+        "1": 0.0153,
+        "2": 0.0488,
+        "3": 0.0833,
+        "4": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "11": 0.0,
+        "12": 0.1636
+      }
+    },
+    {
+      "rank": 14,
+      "locality_id": "L2318019",
+      "name": "Erie SGA--Bay Creek Rd.",
+      "coordinates": {
+        "latitude": 41.7579806,
+        "longitude": -83.4797822
+      },
+      "occurrence": {
+        "rate": 0.053,
+        "lift": 0.47,
+        "detection_count": 56,
+        "total_checklists": 1057,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 6.4,
+        "max_count": 50
+      },
+      "seasonal": {
+        "spring": 0.0679,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0805
+      },
+      "monthly": {
+        "1": 0.0857,
+        "2": 0.0938,
+        "3": 0.1117,
+        "4": 0.0683,
+        "5": 0.0426,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.05
+      }
+    },
+    {
+      "rank": 15,
+      "locality_id": "L1623721",
+      "name": "Pointe Aux Peaux SWA",
+      "coordinates": {
+        "latitude": 41.9453354,
+        "longitude": -83.271085
+      },
+      "occurrence": {
+        "rate": 0.0417,
+        "lift": 0.37,
+        "detection_count": 1,
+        "total_checklists": 24,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 8.0,
+        "max_count": 8
+      },
+      "seasonal": {
+        "spring": 0.0909,
+        "summer": 0.0,
+        "fall": 0.0
+      },
+      "monthly": {
+        "3": 0.25,
+        "4": 0.0,
+        "5": 0.0,
+        "7": 0.0,
+        "8": 0.0
+      }
+    },
+    {
+      "rank": 16,
+      "locality_id": "L2806470",
+      "name": "Sterling SP--Union Camp Marsh",
+      "coordinates": {
+        "latitude": 41.906761,
+        "longitude": -83.3628953
+      },
+      "occurrence": {
+        "rate": 0.0389,
+        "lift": 0.34,
+        "detection_count": 14,
+        "total_checklists": 360,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 30.4,
+        "max_count": 300
+      },
+      "seasonal": {
+        "spring": 0.1011,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0769
+      },
+      "monthly": {
+        "1": 0.1739,
+        "2": 0.0526,
+        "3": 0.1591,
+        "4": 0.0741,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 17,
+      "locality_id": "L6188102",
+      "name": "Bolles Harbor of Refuge--north",
+      "coordinates": {
+        "latitude": 41.8754088,
+        "longitude": -83.384192
+      },
+      "occurrence": {
+        "rate": 0.036,
+        "lift": 0.32,
+        "detection_count": 4,
+        "total_checklists": 111,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 14.5,
+        "max_count": 45
+      },
+      "seasonal": {
+        "spring": 0.087,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.087,
+        "4": 0.1667,
+        "5": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 18,
+      "locality_id": "L4422010",
+      "name": "River Raisin Territorial Park and Ellis Library",
+      "coordinates": {
+        "latitude": 41.9344098,
+        "longitude": -83.4615308
+      },
+      "occurrence": {
+        "rate": 0.0351,
+        "lift": 0.31,
+        "detection_count": 2,
+        "total_checklists": 57,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 3.5,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.0385,
+        "summer": 0.0,
+        "winter": 0.0455
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.1667,
+        "3": 0.0,
+        "4": 0.0769,
+        "5": 0.0,
+        "6": 0.0,
+        "9": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 19,
+      "locality_id": "L9799967",
+      "name": "IHM Sisters/St Joseph Cemetery",
+      "coordinates": {
+        "latitude": 41.9231632,
+        "longitude": -83.4033537
+      },
+      "occurrence": {
+        "rate": 0.0339,
+        "lift": 0.3,
+        "detection_count": 2,
+        "total_checklists": 59,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.1,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.1667,
+        "6": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 20,
+      "locality_id": "L360476",
+      "name": "Dunbar Rd. marsh",
+      "coordinates": {
+        "latitude": 41.8874374,
+        "longitude": -83.3660254
+      },
+      "occurrence": {
+        "rate": 0.027,
+        "lift": 0.24,
+        "detection_count": 1,
+        "total_checklists": 37,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.0,
+        "winter": 0.0588
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "12": 0.25
+      }
+    },
+    {
+      "rank": 21,
+      "locality_id": "L17576692",
+      "name": "Crystal Waters SGA",
+      "coordinates": {
+        "latitude": 42.0718761,
+        "longitude": -83.5634372
+      },
+      "occurrence": {
+        "rate": 0.0114,
+        "lift": 0.1,
+        "detection_count": 3,
+        "total_checklists": 264,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 3.3,
+        "max_count": 7
+      },
+      "seasonal": {
+        "spring": 0.0385,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.1034,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 22,
+      "locality_id": "L1884183",
+      "name": "Halfway Creek Boat Launch",
+      "coordinates": {
+        "latitude": 41.7435639,
+        "longitude": -83.4755641
+      },
+      "occurrence": {
+        "rate": 0.011,
+        "lift": 0.1,
+        "detection_count": 2,
+        "total_checklists": 181,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 17.5,
+        "max_count": 32
+      },
+      "seasonal": {
+        "spring": 0.0238,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0263
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.1111,
+        "3": 0.0,
+        "4": 0.0588,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 23,
+      "locality_id": "L9657202",
+      "name": "Detroit River IWR--Port Sunlight Rd. marshes",
+      "coordinates": {
+        "latitude": 41.9960818,
+        "longitude": -83.2430788
+      },
+      "occurrence": {
+        "rate": 0.0087,
+        "lift": 0.08,
+        "detection_count": 2,
+        "total_checklists": 231,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 6.5,
+        "max_count": 7
+      },
+      "seasonal": {
+        "spring": 0.0333,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0645,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 24,
+      "locality_id": "L3504600",
+      "name": "Munson Park",
+      "coordinates": {
+        "latitude": 41.9309538,
+        "longitude": -83.4344459
+      },
+      "occurrence": {
+        "rate": 0.0041,
+        "lift": 0.04,
+        "detection_count": 1,
+        "total_checklists": 242,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0112,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0244,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 25,
+      "locality_id": "L8653324",
+      "name": "Wilson Park/Saline River",
+      "coordinates": {
+        "latitude": 42.0831044,
+        "longitude": -83.6834683
+      },
+      "occurrence": {
+        "rate": 0.004,
+        "lift": 0.04,
+        "detection_count": 1,
+        "total_checklists": 247,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0179,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0833,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:29:55.844451Z",
+    "data_version": "Dec-2025"
+  }
+}

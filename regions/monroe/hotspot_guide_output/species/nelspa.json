@@ -1,0 +1,105 @@
+{
+  "species": {
+    "common_name": "Nelson's Sparrow",
+    "code": "nelspa",
+    "scientific_name": "Ammospiza nelsoni"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0019,
+    "total_detections": 63,
+    "total_checklists_with_species": 63,
+    "total_checklists_countywide": 33238,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 63,
+    "highest_occurrence_rate": 0.0038
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L391390",
+      "name": "Sterling SP",
+      "coordinates": {
+        "latitude": 41.9184523,
+        "longitude": -83.3351512
+      },
+      "occurrence": {
+        "rate": 0.0038,
+        "lift": 2.02,
+        "detection_count": 17,
+        "total_checklists": 4440,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.4,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0095,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.031,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L248057",
+      "name": "Pte. Mouillee SGA (permit required Sep 1-Dec 31)",
+      "coordinates": {
+        "latitude": 42.0364452,
+        "longitude": -83.2114657
+      },
+      "occurrence": {
+        "rate": 0.0037,
+        "lift": 1.96,
+        "detection_count": 46,
+        "total_checklists": 12387,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.2,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0004,
+        "summer": 0.0,
+        "fall": 0.0072,
+        "winter": 0.0185
+      },
+      "monthly": {
+        "1": 0.0324,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0007,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0112,
+        "10": 0.1193,
+        "11": 0.0,
+        "12": 0.0126
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:29:55.919416Z",
+    "data_version": "Dec-2025"
+  }
+}

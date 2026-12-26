@@ -1,0 +1,105 @@
+{
+  "species": {
+    "common_name": "Eared Grebe",
+    "code": "eargre",
+    "scientific_name": "Podiceps nigricollis"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.002,
+    "total_detections": 65,
+    "total_checklists_with_species": 65,
+    "total_checklists_countywide": 33238,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 65,
+    "highest_occurrence_rate": 0.0072
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L391390",
+      "name": "Sterling SP",
+      "coordinates": {
+        "latitude": 41.9184523,
+        "longitude": -83.3351512
+      },
+      "occurrence": {
+        "rate": 0.0072,
+        "lift": 3.69,
+        "detection_count": 32,
+        "total_checklists": 4440,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0235,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0685,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L248057",
+      "name": "Pte. Mouillee SGA (permit required Sep 1-Dec 31)",
+      "coordinates": {
+        "latitude": 42.0364452,
+        "longitude": -83.2114657
+      },
+      "occurrence": {
+        "rate": 0.0027,
+        "lift": 1.36,
+        "detection_count": 33,
+        "total_checklists": 12387,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0052,
+        "summer": 0.0,
+        "fall": 0.0009,
+        "winter": 0.0046
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0168,
+        "5": 0.0007,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0011,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0126
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:29:55.916410Z",
+    "data_version": "Dec-2025"
+  }
+}

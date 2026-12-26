@@ -1,0 +1,65 @@
+{
+  "species": {
+    "common_name": "Long-billed Curlew",
+    "code": "loncur",
+    "scientific_name": "Numenius americanus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0014,
+    "total_detections": 46,
+    "total_checklists_with_species": 46,
+    "total_checklists_countywide": 33238,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 46,
+    "highest_occurrence_rate": 0.0096
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L612903",
+      "name": "Erie Marsh Preserve/Gun Club (no access Sep 1-Jan 1)",
+      "coordinates": {
+        "latitude": 41.7642459,
+        "longitude": -83.4719821
+      },
+      "occurrence": {
+        "rate": 0.0096,
+        "lift": 6.91,
+        "detection_count": 46,
+        "total_checklists": 4812,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0162,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0404,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:29:55.926939Z",
+    "data_version": "Dec-2025"
+  }
+}

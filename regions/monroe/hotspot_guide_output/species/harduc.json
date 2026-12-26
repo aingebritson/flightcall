@@ -1,0 +1,105 @@
+{
+  "species": {
+    "common_name": "Harlequin Duck",
+    "code": "harduc",
+    "scientific_name": "Histrionicus histrionicus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0012,
+    "total_detections": 41,
+    "total_checklists_with_species": 41,
+    "total_checklists_countywide": 33238,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 41,
+    "highest_occurrence_rate": 0.0079
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L391390",
+      "name": "Sterling SP",
+      "coordinates": {
+        "latitude": 41.9184523,
+        "longitude": -83.3351512
+      },
+      "occurrence": {
+        "rate": 0.0079,
+        "lift": 6.39,
+        "detection_count": 35,
+        "total_checklists": 4440,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.9,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0345
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.1051
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L248057",
+      "name": "Pte. Mouillee SGA (permit required Sep 1-Dec 31)",
+      "coordinates": {
+        "latitude": 42.0364452,
+        "longitude": -83.2114657
+      },
+      "occurrence": {
+        "rate": 0.0005,
+        "lift": 0.39,
+        "detection_count": 6,
+        "total_checklists": 12387,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 0.7,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.001,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0009
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0045,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0019,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:29:55.913919Z",
+    "data_version": "Dec-2025"
+  }
+}
