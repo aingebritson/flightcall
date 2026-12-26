@@ -376,15 +376,41 @@ def test_regular_birds_with_unusual_gaps():
     assert _classify('Purple Finch', finch, 10)[:2] == ('resident', 'year-round')
     print("  ✓ One short dip outside winter and summer is year-round")
 
-    # Still scarce: too few years, too few checklists, too few weeks
+    # Still scarce: too few years, too few checklists
     assert _classify('American Robin', robin, 5)[0] == 'vagrant'
     assert _classify('American Robin', [f * 0.03 for f in robin], 10)[0] == 'vagrant'
-    assert _classify('Buff-breasted Sandpiper', _curve((28, 34, 0.09)), 10)[0] == 'vagrant'
     # The year count is unknown when a county has no EBD download
     assert _classify('American Robin', robin, None)[0] == 'single-season'
     print("  ✓ Thinly recorded birds stay vagrant")
 
     print("✓ All unusual gap tests passed\n")
+
+
+def test_quick_passages():
+    """A regular bird that is only here for a few weeks is not a vagrant."""
+    print("Testing quick passages...")
+
+    # Three weeks each way, every year (Wilson's Warbler, Lenawee)
+    warbler = _curve((17, 19, 0.05), (32, 34, 0.03))
+    assert _classify("Wilson's Warbler", warbler, 10) == (
+        'two-passage-migrant', 'two-passage', [(20, 31), (35, 16)])
+    assert _classify('Buff-breasted Sandpiper', _curve((28, 34, 0.09)), 10)[1] == 'fall'
+    assert _classify("Wilson's Warbler", warbler, 6)[1] == 'two-passage'
+    print("  ✓ Few weeks, but recorded in most years: passage migrant")
+
+    # A short visit that fits no pattern still gets its best season
+    split = _curve((16, 17, 0.05), (22, 23, 0.03), (30, 31, 0.04), (36, 37, 0.03))
+    assert _classify('Dunlin', split, 10)[0] != 'vagrant'
+
+    # One bird that drew a crowd: many checklists, few years
+    assert _classify("Wilson's Warbler", warbler, 5, [5000] * WEEKS_PER_YEAR)[0] == 'vagrant'
+    # Year count unknown, so it cannot be ruled out
+    assert _classify("Wilson's Warbler", warbler, None)[0] == 'vagrant'
+    # Under 2% at its peak
+    assert _classify("Wilson's Warbler", [f * 0.3 for f in warbler], 10)[0] == 'vagrant'
+    print("  ✓ Few years, unknown years or a low peak: still vagrant")
+
+    print("✓ All quick passage tests passed\n")
 
 
 def test_non_migratory_birds():
@@ -482,6 +508,7 @@ if __name__ == "__main__":
     test_edge_cases()
     test_real_world_patterns()
     test_regular_birds_with_unusual_gaps()
+    test_quick_passages()
     test_non_migratory_birds()
     test_short_gaps()
     test_label_does_not_change_visits()

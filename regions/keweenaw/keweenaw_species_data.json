@@ -390,18 +390,13 @@
   {
     "name": "American Golden-Plover",
     "code": "ameplo",
-    "category": "vagrant",
-    "pattern": "irregular",
+    "category": "single-season",
+    "pattern": "fall",
     "flags": [],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 15-21",
-      "peak": "October 1-7",
-      "last_appears": "October 15-21",
-      "years_present": 9,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "fall_arrival": "September 15-21",
+      "fall_peak": "October 1-7",
+      "fall_departure": "October 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -16295,18 +16290,18 @@
   {
     "name": "Sanderling",
     "code": "sander",
-    "category": "vagrant",
-    "pattern": "irregular",
-    "flags": [],
+    "category": "two-passage-migrant",
+    "pattern": "two-passage",
+    "flags": [
+      "classic_bimodal"
+    ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 22-31",
-      "peak": "September 1-7",
-      "last_appears": "October 1-7",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 22-31",
+      "spring_peak": "June 1-7",
+      "spring_departure": "June 1-7",
+      "fall_arrival": "August 22-31",
+      "fall_peak": "September 1-7",
+      "fall_departure": "October 1-7"
     },
     "weekly_frequency": [
       0.0,

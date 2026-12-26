@@ -150,7 +150,7 @@ Eastern Kingbird,single-season,summer,0.352705,0.0,0.0,20,1,32-15,winter,No,
 White-eyed Vireo,single-season,summer,0.018237,0.0,0.0,16,1,23-14,winter,No,classic_bimodal|stray_records
 Yellow-throated Vireo,single-season,summer,0.193548,0.0,0.0,22,1,34-15,winter,No,
 Blue-headed Vireo,two-passage-migrant,two-passage,0.06891,0.0,0.0,13,2,19-34;39-14,summer|winter,No,classic_bimodal|low_presence
-Philadelphia Vireo,vagrant,irregular,0.029412,0.0,0.0,9,2,19-31;35-16,summer|winter,No,
+Philadelphia Vireo,two-passage-migrant,two-passage,0.029412,0.0,0.0,9,2,19-31;35-16,summer|winter,No,classic_bimodal
 Eastern Warbling Vireo,single-season,summer,0.451613,0.0,0.0,22,1,34-14,winter,No,
 Red-eyed Vireo,single-season,summer,0.301075,0.0,0.0,21,1,34-16,winter,No,
 Northern Shrike,single-season,winter,0.019157,0.0,0.0,20,1,10-41,summer,Yes,overwintering
@@ -183,7 +183,7 @@ Northern Mockingbird,resident,year-round,0.096573,0.009259,0.0959,48,0,,,No,seas
 Eastern Bluebird,resident,year-round,0.314706,0.082251,0.2614,48,0,,,No,seasonal_variation
 Townsend's Solitaire,vagrant,irregular,0.003571,0.0,0.0,1,1,0-47,winter,No,low_peak_frequency|low_annual_presence
 Veery,single-season,summer,0.060215,0.0,0.0,18,1,32-15,winter,No,
-Gray-cheeked Thrush,vagrant,irregular,0.02451,0.0,0.0,7,2,19-32;36-15,summer|winter,No,
+Gray-cheeked Thrush,two-passage-migrant,two-passage,0.02451,0.0,0.0,7,2,19-32;36-15,summer|winter,No,classic_bimodal
 Swainson's Thrush,two-passage-migrant,two-passage,0.124731,0.0,0.0,13,2,20-31;36-15,summer|winter,No,classic_bimodal|low_presence
 Hermit Thrush,two-passage-migrant,two-passage,0.088889,0.0,0.0,32,2,8-11;18-35,winter|summer,Yes,classic_bimodal
 Wood Thrush,single-season,summer,0.313978,0.0,0.0,22,1,30-15,winter,No,
@@ -233,16 +233,16 @@ Common Grackle,single-season,summer,0.478958,0.0,0.0,46,1,32-6,winter,No,
 Ovenbird,two-passage-migrant,two-passage,0.090014,0.0,0.0,17,2,20-31;36-15,summer|winter,No,classic_bimodal|best_fit_season
 Worm-eating Warbler,vagrant,irregular,0.001603,0.0,0.0,1,1,0-47,winter,No,low_peak_frequency|low_annual_presence
 Louisiana Waterthrush,single-season,spring,0.019757,0.0,0.0,10,1,18-12,winter,No,classic_bimodal|low_presence|stray_records
-Northern Waterthrush,vagrant,irregular,0.070513,0.0,0.0,8,1,19-14,winter,No,
+Northern Waterthrush,single-season,spring,0.070513,0.0,0.0,8,1,19-14,winter,No,
 Golden-winged Warbler,vagrant,irregular,0.007032,0.0,0.0,4,1,18-16,winter,No,
 Blue-winged Warbler,single-season,spring,0.075949,0.0,0.0,18,1,20-15,winter,No,
 Black-and-white Warbler,two-passage-migrant,two-passage,0.132208,0.0,0.0,15,2,19-30;36-15,summer|winter,No,classic_bimodal
 Prothonotary Warbler,single-season,summer,0.023656,0.0,0.0,14,1,24-14,winter,No,classic_bimodal|low_presence|stray_records
 Tennessee Warbler,two-passage-migrant,two-passage,0.144086,0.0,0.0,11,2,19-30;37-15,summer|winter,No,classic_bimodal|low_presence
-Orange-crowned Warbler,vagrant,irregular,0.02391,0.0,0.0,9,2,19-34;38-15,summer|winter,No,
+Orange-crowned Warbler,two-passage-migrant,two-passage,0.02391,0.0,0.0,9,2,19-34;38-15,summer|winter,No,classic_bimodal
 Nashville Warbler,two-passage-migrant,two-passage,0.208157,0.0,0.0,13,2,19-31;37-14,summer|winter,No,classic_bimodal|low_presence
 Connecticut Warbler,vagrant,irregular,0.006452,0.0,0.0,3,1,19-17,winter,No,
-Mourning Warbler,vagrant,irregular,0.027957,0.0,0.0,6,2,21-33;35-17,summer|winter,No,
+Mourning Warbler,single-season,spring,0.027957,0.0,0.0,6,1,21-17,winter,No,classic_bimodal|stray_records
 Common Yellowthroat,single-season,summer,0.445161,0.0,0.0,25,1,36-14,winter,No,
 Hooded Warbler,two-passage-migrant,two-passage,0.032258,0.0,0.0,18,2,26-32;35-16,summer|winter,No,classic_bimodal
 American Redstart,two-passage-migrant,two-passage,0.277419,0.0,0.0,23,2,24-31;36-15,summer|winter,No,classic_bimodal
@@ -263,8 +263,8 @@ Yellow-rumped Warbler,two-passage-migrant,two-passage,0.411859,0.0,0.0,37,2,19-3
 Yellow-throated Warbler,single-season,summer,0.051625,0.0,0.0,14,1,26-14,winter,No,low_presence
 Prairie Warbler,vagrant,irregular,0.00152,0.0,0.0,2,1,0-47,winter,No,low_peak_frequency|low_annual_presence
 Black-throated Green Warbler,two-passage-migrant,two-passage,0.151899,0.0,0.0,14,2,19-31;37-14,summer|winter,No,classic_bimodal|low_presence
-Canada Warbler,vagrant,irregular,0.047312,0.0,0.0,8,2,20-30;34-16,summer|winter,No,
-Wilson's Warbler,vagrant,irregular,0.049462,0.0,0.0,8,2,20-31;35-16,summer|winter,No,
+Canada Warbler,two-passage-migrant,two-passage,0.047312,0.0,0.0,8,2,20-30;34-16,summer|winter,No,classic_bimodal
+Wilson's Warbler,two-passage-migrant,two-passage,0.049462,0.0,0.0,8,2,20-31;35-16,summer|winter,No,classic_bimodal
 Summer Tanager,vagrant,irregular,0.059273,0.0,0.0,9,1,26-22,winter,No,
 Scarlet Tanager,single-season,summer,0.174194,0.0,0.0,21,2,28-32;34-15,summer|winter,No,classic_bimodal
 Northern Cardinal,resident,year-round,0.703526,0.306513,0.4357,48,0,,,No,seasonal_variation

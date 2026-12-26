@@ -123,7 +123,8 @@ MIN_PEAK_FREQUENCY = 0.005  # 0.5%
 # SPECIES CLASSIFICATION THRESHOLDS
 # ==============================================================================
 
-# Minimum weeks of presence to avoid "vagrant" classification
+# Minimum weeks of presence to avoid "vagrant" classification. Does not apply to
+# a regular, well reported bird (see MIN_REGULAR_ANNUAL_YEARS below).
 MIN_WEEKS_PRESENCE = 10
 
 # Minimum frequency ratio (min/max) for resident classification
@@ -145,13 +146,13 @@ OVERWINTERING_FREQUENCY_THRESHOLD = 0.05  # 5% of peak
 MAX_VAGRANT_ANNUAL_YEARS = 3
 
 # A species recorded in at least this many of the last 10 complete years is a
-# regular bird. If its absence gaps fit no pattern, it gets the best-fitting
-# season instead of 'vagrant'.
+# regular bird. It can be here for fewer than MIN_WEEKS_PRESENCE weeks, and if its
+# absence gaps fit no pattern, it gets the best-fitting season.
 MIN_REGULAR_ANNUAL_YEARS = 6
 
 # ...as long as it peaks on at least this share of checklists. Below that the
 # weekly numbers are too thin to date an arrival or departure.
-MIN_BEST_FIT_PEAK_FREQUENCY = 0.02  # 2%
+MIN_REGULAR_PEAK_FREQUENCY = 0.02  # 2%
 
 # Common names the EBD step cannot count, so a missing entry means "unknown",
 # not "zero years". The EBD files Rock Pigeon under category "domestic", and
