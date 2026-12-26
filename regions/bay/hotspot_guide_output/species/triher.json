@@ -1,0 +1,65 @@
+{
+  "species": {
+    "common_name": "Tricolored Heron",
+    "code": "triher",
+    "scientific_name": "Egretta tricolor"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0018,
+    "total_detections": 32,
+    "total_checklists_with_species": 32,
+    "total_checklists_countywide": 18081,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 32,
+    "highest_occurrence_rate": 0.0053
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L577756",
+      "name": "Nayanquing Point SWA",
+      "coordinates": {
+        "latitude": 43.7742237,
+        "longitude": -83.9376283
+      },
+      "occurrence": {
+        "rate": 0.0053,
+        "lift": 3.01,
+        "detection_count": 32,
+        "total_checklists": 6007,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 0.9,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0078,
+        "summer": 0.0021,
+        "fall": 0.0012,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0321,
+        "5": 0.0004,
+        "6": 0.0021,
+        "7": 0.002,
+        "8": 0.0025,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T17:47:26.899773Z",
+    "data_version": "Dec-2025"
+  }
+}

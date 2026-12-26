@@ -1,0 +1,65 @@
+{
+  "species": {
+    "common_name": "Parasitic Jaeger",
+    "code": "parjae",
+    "scientific_name": "Stercorarius parasiticus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0001,
+    "total_detections": 1,
+    "total_checklists_with_species": 1,
+    "total_checklists_countywide": 18081,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 1,
+    "highest_occurrence_rate": 0.0015
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1009850",
+      "name": "Quanicassee SWA--Finn Rd. terminus",
+      "coordinates": {
+        "latitude": 43.6308569,
+        "longitude": -83.7799358
+      },
+      "occurrence": {
+        "rate": 0.0015,
+        "lift": 27.69,
+        "detection_count": 1,
+        "total_checklists": 653,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0035,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0077,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T17:47:26.915228Z",
+    "data_version": "Dec-2025"
+  }
+}

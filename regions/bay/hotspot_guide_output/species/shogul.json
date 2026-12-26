@@ -1,0 +1,65 @@
+{
+  "species": {
+    "common_name": "Short-billed Gull",
+    "code": "shogul",
+    "scientific_name": "Larus brachyrhynchus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0008,
+    "total_detections": 15,
+    "total_checklists_with_species": 15,
+    "total_checklists_countywide": 18081,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 15,
+    "highest_occurrence_rate": 0.003
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L248556",
+      "name": "Bay City SP",
+      "coordinates": {
+        "latitude": 43.6700032,
+        "longitude": -83.9116268
+      },
+      "occurrence": {
+        "rate": 0.003,
+        "lift": 3.58,
+        "detection_count": 15,
+        "total_checklists": 5053,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 0.9,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0075,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0129,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T17:47:26.910782Z",
+    "data_version": "Dec-2025"
+  }
+}

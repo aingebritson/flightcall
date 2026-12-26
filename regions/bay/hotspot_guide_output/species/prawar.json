@@ -1,0 +1,65 @@
+{
+  "species": {
+    "common_name": "Prairie Warbler",
+    "code": "prawar",
+    "scientific_name": "Setophaga discolor"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0002,
+    "total_detections": 3,
+    "total_checklists_with_species": 3,
+    "total_checklists_countywide": 18081,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 3,
+    "highest_occurrence_rate": 0.0006
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L248556",
+      "name": "Bay City SP",
+      "coordinates": {
+        "latitude": 43.6700032,
+        "longitude": -83.9116268
+      },
+      "occurrence": {
+        "rate": 0.0006,
+        "lift": 3.58,
+        "detection_count": 3,
+        "total_checklists": 5053,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0015,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0026,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T17:47:26.912541Z",
+    "data_version": "Dec-2025"
+  }
+}

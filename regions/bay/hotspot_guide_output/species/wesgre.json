@@ -1,0 +1,53 @@
+{
+  "species": {
+    "common_name": "Western Grebe",
+    "code": "wesgre",
+    "scientific_name": "Aechmophorus occidentalis"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0001,
+    "total_detections": 2,
+    "total_checklists_with_species": 2,
+    "total_checklists_countywide": 18081,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 2,
+    "highest_occurrence_rate": 0.08
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1909615",
+      "name": "Consumer's Energy Hot Ponds",
+      "coordinates": {
+        "latitude": 43.6436066,
+        "longitude": -83.8204157
+      },
+      "occurrence": {
+        "rate": 0.08,
+        "lift": 723.24,
+        "detection_count": 2,
+        "total_checklists": 25,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 0.5,
+        "max_count": 1
+      },
+      "seasonal": {
+        "winter": 0.0952
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.2,
+        "3": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T17:47:26.907508Z",
+    "data_version": "Dec-2025"
+  }
+}

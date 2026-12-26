@@ -1,0 +1,766 @@
+{
+  "species": {
+    "common_name": "Rose-breasted Grosbeak",
+    "code": "rosgro",
+    "scientific_name": "Pheucticus ludovicianus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0775,
+    "total_detections": 1393,
+    "total_checklists_with_species": 1402,
+    "total_checklists_countywide": 18081,
+    "hotspots_detected": 22
+  },
+  "summary": {
+    "total_hotspots_detected": 20,
+    "total_detections": 1393,
+    "highest_occurrence_rate": 0.5077
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L44382293",
+      "name": "Frank Andersen Nature Trail",
+      "coordinates": {
+        "latitude": 43.662682,
+        "longitude": -83.904891
+      },
+      "occurrence": {
+        "rate": 0.5077,
+        "lift": 6.55,
+        "detection_count": 33,
+        "total_checklists": 65,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 2.1,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.5778,
+        "fall": 0.3333
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.7027,
+        "8": 0.5,
+        "9": 0.4,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L1873265",
+      "name": "Pinconning Nature Preserve",
+      "coordinates": {
+        "latitude": 43.8530291,
+        "longitude": -83.9317243
+      },
+      "occurrence": {
+        "rate": 0.2917,
+        "lift": 3.76,
+        "detection_count": 14,
+        "total_checklists": 48,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.6,
+        "max_count": 6
+      },
+      "seasonal": {
+        "spring": 0.3793,
+        "summer": 0.0,
+        "fall": 0.2308
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.6875,
+        "6": 0.0,
+        "9": 0.3,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L1660920",
+      "name": "Joseph M. Soehnel Nature Trail/Hampton Twp. Nature Trail",
+      "coordinates": {
+        "latitude": 43.6320048,
+        "longitude": -83.7997482
+      },
+      "occurrence": {
+        "rate": 0.2359,
+        "lift": 3.04,
+        "detection_count": 222,
+        "total_checklists": 941,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.1,
+        "max_count": 8
+      },
+      "seasonal": {
+        "spring": 0.2886,
+        "summer": 0.1972,
+        "fall": 0.1782,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0053,
+        "5": 0.475,
+        "6": 0.1915,
+        "7": 0.2083,
+        "8": 0.2857,
+        "9": 0.2889,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 4,
+      "locality_id": "L4996394",
+      "name": "Bay Co. to Saginaw Co. River Rail Trail",
+      "coordinates": {
+        "latitude": 43.5628593,
+        "longitude": -83.9123145
+      },
+      "occurrence": {
+        "rate": 0.2347,
+        "lift": 3.03,
+        "detection_count": 46,
+        "total_checklists": 196,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.8,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.3731,
+        "summer": 0.3415,
+        "fall": 0.1373,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0417,
+        "5": 0.7742,
+        "6": 0.25,
+        "7": 0.3793,
+        "8": 0.3571,
+        "9": 0.1818,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 5,
+      "locality_id": "L52329391",
+      "name": "Mariner's Preserve Nature Trail",
+      "coordinates": {
+        "latitude": 43.6399264,
+        "longitude": -83.8725471
+      },
+      "occurrence": {
+        "rate": 0.1304,
+        "lift": 1.68,
+        "detection_count": 3,
+        "total_checklists": 23,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 2.3,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.4,
+        "summer": 0.2,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "5": 0.6667,
+        "6": 0.25,
+        "9": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 6,
+      "locality_id": "L248556",
+      "name": "Bay City SP",
+      "coordinates": {
+        "latitude": 43.6700032,
+        "longitude": -83.9116268
+      },
+      "occurrence": {
+        "rate": 0.1237,
+        "lift": 1.6,
+        "detection_count": 625,
+        "total_checklists": 5053,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.8,
+        "max_count": 15
+      },
+      "seasonal": {
+        "spring": 0.2118,
+        "summer": 0.1303,
+        "fall": 0.0416,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.3647,
+        "6": 0.1728,
+        "7": 0.087,
+        "8": 0.0596,
+        "9": 0.0735,
+        "10": 0.0025,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 7,
+      "locality_id": "L1009850",
+      "name": "Quanicassee SWA--Finn Rd. terminus",
+      "coordinates": {
+        "latitude": 43.6308569,
+        "longitude": -83.7799358
+      },
+      "occurrence": {
+        "rate": 0.0888,
+        "lift": 1.15,
+        "detection_count": 58,
+        "total_checklists": 653,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.6,
+        "max_count": 10
+      },
+      "seasonal": {
+        "spring": 0.186,
+        "summer": 0.1026,
+        "fall": 0.0208,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.3902,
+        "6": 0.0,
+        "7": 0.25,
+        "8": 0.0,
+        "9": 0.0909,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 8,
+      "locality_id": "L334435",
+      "name": "Pinconning Park",
+      "coordinates": {
+        "latitude": 43.8535417,
+        "longitude": -83.9240576
+      },
+      "occurrence": {
+        "rate": 0.0879,
+        "lift": 1.13,
+        "detection_count": 76,
+        "total_checklists": 865,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.7,
+        "max_count": 6
+      },
+      "seasonal": {
+        "spring": 0.1077,
+        "summer": 0.0941,
+        "fall": 0.076,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.3427,
+        "6": 0.1064,
+        "7": 0.0789,
+        "8": 0.1556,
+        "9": 0.1364,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 9,
+      "locality_id": "L367067",
+      "name": "Tobico Marsh",
+      "coordinates": {
+        "latitude": 43.6789219,
+        "longitude": -83.9201832
+      },
+      "occurrence": {
+        "rate": 0.0875,
+        "lift": 1.13,
+        "detection_count": 78,
+        "total_checklists": 891,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.6,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.1314,
+        "summer": 0.1308,
+        "fall": 0.0319,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.244,
+        "6": 0.1786,
+        "7": 0.0784,
+        "8": 0.0462,
+        "9": 0.0714,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 10,
+      "locality_id": "L7013867",
+      "name": "Anderson Rd. terminus",
+      "coordinates": {
+        "latitude": 43.753061,
+        "longitude": -83.9551069
+      },
+      "occurrence": {
+        "rate": 0.087,
+        "lift": 1.12,
+        "detection_count": 2,
+        "total_checklists": 23,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.1
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.6667
+      }
+    },
+    {
+      "rank": 11,
+      "locality_id": "L2780160",
+      "name": "Discovery Preserve at Euclid Park",
+      "coordinates": {
+        "latitude": 43.583878,
+        "longitude": -83.915289
+      },
+      "occurrence": {
+        "rate": 0.0805,
+        "lift": 1.04,
+        "detection_count": 7,
+        "total_checklists": 87,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.3,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.1429,
+        "summer": 0.0714,
+        "fall": 0.0385,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.25,
+        "7": 0.0833,
+        "8": 0.0,
+        "9": 0.2,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 12,
+      "locality_id": "L3846350",
+      "name": "Riverbend West Nature Area",
+      "coordinates": {
+        "latitude": 43.6082071,
+        "longitude": -83.8905862
+      },
+      "occurrence": {
+        "rate": 0.0625,
+        "lift": 0.81,
+        "detection_count": 1,
+        "total_checklists": 16,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "5": 0.0
+      }
+    },
+    {
+      "rank": 13,
+      "locality_id": "L1873268",
+      "name": "Wah Sash Kah Moqua Nature Preserve",
+      "coordinates": {
+        "latitude": 43.9103929,
+        "longitude": -83.9190053
+      },
+      "occurrence": {
+        "rate": 0.0595,
+        "lift": 0.77,
+        "detection_count": 5,
+        "total_checklists": 84,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.8,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.1087,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.2083,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 14,
+      "locality_id": "L611599",
+      "name": "Quanicassee SWA (general)",
+      "coordinates": {
+        "latitude": 43.6141153,
+        "longitude": -83.7188
+      },
+      "occurrence": {
+        "rate": 0.0506,
+        "lift": 0.65,
+        "detection_count": 4,
+        "total_checklists": 79,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 0.8,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.093,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.4444,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 15,
+      "locality_id": "L2169971",
+      "name": "Delta College--nature trails",
+      "coordinates": {
+        "latitude": 43.5592238,
+        "longitude": -83.9807582
+      },
+      "occurrence": {
+        "rate": 0.0492,
+        "lift": 0.63,
+        "detection_count": 3,
+        "total_checklists": 61,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.3,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.0968,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "8": 0.4,
+        "9": 0.0833,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 16,
+      "locality_id": "L577756",
+      "name": "Nayanquing Point SWA",
+      "coordinates": {
+        "latitude": 43.7742237,
+        "longitude": -83.9376283
+      },
+      "occurrence": {
+        "rate": 0.0316,
+        "lift": 0.41,
+        "detection_count": 190,
+        "total_checklists": 6007,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.2,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.0327,
+        "summer": 0.0393,
+        "fall": 0.0197,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0497,
+        "6": 0.0252,
+        "7": 0.066,
+        "8": 0.0224,
+        "9": 0.0321,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 17,
+      "locality_id": "L1549186",
+      "name": "Lebourdais Rd. terminus",
+      "coordinates": {
+        "latitude": 43.7314944,
+        "longitude": -83.9457057
+      },
+      "occurrence": {
+        "rate": 0.0309,
+        "lift": 0.4,
+        "detection_count": 10,
+        "total_checklists": 324,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0312,
+        "summer": 0.0714,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0556,
+        "6": 0.0545,
+        "7": 0.093,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 18,
+      "locality_id": "L2748398",
+      "name": "Jones Rd. boat launch",
+      "coordinates": {
+        "latitude": 43.6347966,
+        "longitude": -83.8162248
+      },
+      "occurrence": {
+        "rate": 0.0283,
+        "lift": 0.36,
+        "detection_count": 13,
+        "total_checklists": 460,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.2,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0404,
+        "summer": 0.019,
+        "fall": 0.0282,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.1125,
+        "6": 0.0233,
+        "7": 0.0,
+        "8": 0.0526,
+        "9": 0.0625,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 19,
+      "locality_id": "L3966912",
+      "name": "Edward M. Golson Boat Launch and Nature Area",
+      "coordinates": {
+        "latitude": 43.6102246,
+        "longitude": -83.8757122
+      },
+      "occurrence": {
+        "rate": 0.0156,
+        "lift": 0.2,
+        "detection_count": 2,
+        "total_checklists": 128,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.5,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0244,
+        "summer": 0.0588,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0625,
+        "6": 0.0,
+        "7": 0.1667,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 20,
+      "locality_id": "L390852",
+      "name": "Bay City--Middlegrounds",
+      "coordinates": {
+        "latitude": 43.5746704,
+        "longitude": -83.9032745
+      },
+      "occurrence": {
+        "rate": 0.0017,
+        "lift": 0.02,
+        "detection_count": 1,
+        "total_checklists": 586,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0104,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0588,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T17:47:26.890926Z",
+    "data_version": "Dec-2025"
+  }
+}
