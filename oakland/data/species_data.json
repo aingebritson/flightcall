@@ -3,6 +3,7 @@
     "name": "Acadian Flycatcher",
     "code": "acafly",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 8-14",
@@ -64,6 +65,7 @@
     "name": "Alder Flycatcher",
     "code": "aldfly",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 15-21",
@@ -125,6 +127,7 @@
     "name": "American Avocet",
     "code": "ameavo",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -194,6 +197,7 @@
     "name": "American Barn Owl",
     "code": "ameowl",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -259,6 +263,7 @@
     "name": "American Bittern",
     "code": "amebit",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_presence"
@@ -328,6 +333,7 @@
     "name": "American Black Duck",
     "code": "ameduc",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -391,6 +397,7 @@
     "name": "American Coot",
     "code": "amecoo",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -457,6 +464,7 @@
     "name": "American Crow",
     "code": "amecro",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [],
     "timing": {
       "status": "year-round"
@@ -516,6 +524,7 @@
     "name": "American Golden-Plover",
     "code": "ameplo",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -585,6 +594,7 @@
     "name": "American Goldfinch",
     "code": "amegol",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation"
     ],
@@ -646,6 +656,7 @@
     "name": "American Goshawk",
     "code": "amegos",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -715,6 +726,7 @@
     "name": "American Herring Gull",
     "code": "amegul",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -780,7 +792,8 @@
   {
     "name": "American Kestrel",
     "code": "amekes",
-    "category": "two-passage-migrant",
+    "category": "single-season",
+    "pattern": "summer",
     "flags": [
       "classic_bimodal"
     ],
@@ -847,6 +860,7 @@
     "name": "American Pipit",
     "code": "amepip",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -913,6 +927,7 @@
     "name": "American Redstart",
     "code": "amered",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -979,6 +994,7 @@
     "name": "American Robin",
     "code": "amerob",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation"
     ],
@@ -1040,6 +1056,7 @@
     "name": "American Tree Sparrow",
     "code": "amespa",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -1103,6 +1120,7 @@
     "name": "American White Pelican",
     "code": "amepel",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [
       "low_presence"
     ],
@@ -1166,6 +1184,7 @@
     "name": "American Wigeon",
     "code": "amewig",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -1232,6 +1251,7 @@
     "name": "American Woodcock",
     "code": "amewoo",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "March 1-7",
@@ -1293,6 +1313,7 @@
     "name": "Baird's Sandpiper",
     "code": "baisan",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [],
     "timing": {
       "status": "irregular",
@@ -1358,14 +1379,14 @@
   {
     "name": "Bald Eagle",
     "code": "baleag",
-    "category": "single-season",
+    "category": "resident",
+    "pattern": "year-round",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "short_gap"
     ],
     "timing": {
-      "winter_arrival": "July 8-14",
-      "winter_peak": "January 1-7",
-      "winter_departure": "June 1-7"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0570316,
@@ -1422,6 +1443,7 @@
     "name": "Baltimore Oriole",
     "code": "balori",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 1-7",
@@ -1483,6 +1505,7 @@
     "name": "Bank Swallow",
     "code": "banswa",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 22-30",
@@ -1544,6 +1567,7 @@
     "name": "Barn Swallow",
     "code": "barswa",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 15-21",
@@ -1605,6 +1629,7 @@
     "name": "Barred Owl",
     "code": "barowl",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "classic_bimodal",
       "non_migratory"
@@ -1667,6 +1692,7 @@
     "name": "Bay-breasted Warbler",
     "code": "baywar",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal",
       "low_presence"
@@ -1734,6 +1760,7 @@
     "name": "Bell's Vireo",
     "code": "belvir",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -1801,6 +1828,7 @@
     "name": "Belted Kingfisher",
     "code": "belkin",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation",
       "min_max_near_boundary"
@@ -1863,6 +1891,7 @@
     "name": "Black Scoter",
     "code": "blasco",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [],
     "timing": {
       "status": "irregular",
@@ -1929,6 +1958,7 @@
     "name": "Black Tern",
     "code": "blater",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_presence",
@@ -1999,11 +2029,12 @@
     "name": "Black Vulture",
     "code": "blavul",
     "category": "single-season",
+    "pattern": "fall",
     "flags": [],
     "timing": {
-      "arrival": "October 15-21",
-      "peak": "October 22-31",
-      "departure": "October 22-31"
+      "fall_arrival": "October 15-21",
+      "fall_peak": "October 22-31",
+      "fall_departure": "October 22-31"
     },
     "weekly_frequency": [
       0.0,
@@ -2060,6 +2091,7 @@
     "name": "Black-and-white Warbler",
     "code": "blawar",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -2126,6 +2158,7 @@
     "name": "Black-backed Woodpecker",
     "code": "blawoo",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -2191,6 +2224,7 @@
     "name": "Black-bellied Plover",
     "code": "blaplo",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency"
     ],
@@ -2259,6 +2293,7 @@
     "name": "Black-bellied Whistling-Duck",
     "code": "bladuc",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "three_valleys_irregular",
       "low_annual_presence"
@@ -2328,6 +2363,7 @@
     "name": "Black-billed Cuckoo",
     "code": "blacuc",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 15-21",
@@ -2389,6 +2425,7 @@
     "name": "Black-capped Chickadee",
     "code": "blachi",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [],
     "timing": {
       "status": "year-round"
@@ -2448,6 +2485,7 @@
     "name": "Black-crowned Night Heron",
     "code": "blaher",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 8-14",
@@ -2509,6 +2547,7 @@
     "name": "Black-throated Blue Warbler",
     "code": "blwarb",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -2575,6 +2614,7 @@
     "name": "Black-throated Green Warbler",
     "code": "blathr",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -2641,6 +2681,7 @@
     "name": "Blackburnian Warbler",
     "code": "blacwa",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -2707,6 +2748,7 @@
     "name": "Blackpoll Warbler",
     "code": "blawa2",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -2773,6 +2815,7 @@
     "name": "Blue Grosbeak",
     "code": "blugro",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "classic_bimodal",
       "low_presence",
@@ -2843,6 +2886,7 @@
     "name": "Blue Jay",
     "code": "blujay",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [],
     "timing": {
       "status": "year-round"
@@ -2902,6 +2946,7 @@
     "name": "Blue-gray Gnatcatcher",
     "code": "blugna",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 15-21",
@@ -2963,6 +3008,7 @@
     "name": "Blue-headed Vireo",
     "code": "bluvir",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -3029,6 +3075,7 @@
     "name": "Blue-winged Teal",
     "code": "blutea",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -3094,7 +3141,8 @@
   {
     "name": "Blue-winged Warbler",
     "code": "bluwar",
-    "category": "two-passage-migrant",
+    "category": "single-season",
+    "pattern": "summer",
     "flags": [
       "classic_bimodal"
     ],
@@ -3161,6 +3209,7 @@
     "name": "Bobolink",
     "code": "boboli",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 8-14",
@@ -3222,6 +3271,7 @@
     "name": "Bohemian Waxwing",
     "code": "bohwax",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -3291,6 +3341,7 @@
     "name": "Bonaparte's Gull",
     "code": "bongul",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal",
       "best_fit_season"
@@ -3358,6 +3409,7 @@
     "name": "Brewer's Blackbird",
     "code": "brebla",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -3427,6 +3479,7 @@
     "name": "Broad-winged Hawk",
     "code": "brohaw",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -3493,6 +3546,7 @@
     "name": "Brown Creeper",
     "code": "brocre",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -3555,7 +3609,8 @@
   {
     "name": "Brown Thrasher",
     "code": "brothr",
-    "category": "two-passage-migrant",
+    "category": "single-season",
+    "pattern": "summer",
     "flags": [
       "classic_bimodal"
     ],
@@ -3622,6 +3677,7 @@
     "name": "Brown-headed Cowbird",
     "code": "brocow",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "March 15-21",
@@ -3683,6 +3739,7 @@
     "name": "Budgerigar",
     "code": "budger",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -3748,6 +3805,7 @@
     "name": "Buff-breasted Sandpiper",
     "code": "bufsan",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -3817,6 +3875,7 @@
     "name": "Bufflehead",
     "code": "buffle",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -3883,6 +3942,7 @@
     "name": "Cackling Goose",
     "code": "cacgoo",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency"
     ],
@@ -3951,6 +4011,7 @@
     "name": "Canada Goose",
     "code": "cangoo",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation",
       "min_max_near_boundary"
@@ -4013,6 +4074,7 @@
     "name": "Canada Warbler",
     "code": "canwar",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal",
       "low_presence"
@@ -4080,6 +4142,7 @@
     "name": "Canvasback",
     "code": "canvas",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -4143,6 +4206,7 @@
     "name": "Cape May Warbler",
     "code": "capwar",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -4209,6 +4273,7 @@
     "name": "Carolina Wren",
     "code": "carwre",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation"
     ],
@@ -4270,6 +4335,7 @@
     "name": "Caspian Tern",
     "code": "caster",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -4336,6 +4402,7 @@
     "name": "Cedar Waxwing",
     "code": "cedwax",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [
       "best_fit_season"
     ],
@@ -4399,6 +4466,7 @@
     "name": "Cerulean Warbler",
     "code": "cerwar",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [
       "low_presence"
     ],
@@ -4462,6 +4530,7 @@
     "name": "Chestnut-sided Warbler",
     "code": "chewar",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -4528,6 +4597,7 @@
     "name": "Chimney Swift",
     "code": "chiswi",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 1-7",
@@ -4589,6 +4659,7 @@
     "name": "Chipping Sparrow",
     "code": "chispa",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 8-14",
@@ -4650,6 +4721,7 @@
     "name": "Chuck-will's-widow",
     "code": "chuwid",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -4715,6 +4787,7 @@
     "name": "Chukar",
     "code": "chukar",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -4784,6 +4857,7 @@
     "name": "Clay-colored Sparrow",
     "code": "claspa",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "June 8-14",
@@ -4845,6 +4919,7 @@
     "name": "Cliff Swallow",
     "code": "cliswa",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 1-7",
@@ -4906,6 +4981,7 @@
     "name": "Common Gallinule",
     "code": "comgal",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency"
     ],
@@ -4974,6 +5050,7 @@
     "name": "Common Goldeneye",
     "code": "comgol",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -5037,6 +5114,7 @@
     "name": "Common Grackle",
     "code": "comgra",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "February 22-28",
@@ -5098,6 +5176,7 @@
     "name": "Common Loon",
     "code": "comloo",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -5164,6 +5243,7 @@
     "name": "Common Merganser",
     "code": "commer",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -5227,6 +5307,7 @@
     "name": "Common Nighthawk",
     "code": "comnig",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -5293,6 +5374,7 @@
     "name": "Common Tern",
     "code": "comter",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_presence"
@@ -5362,6 +5444,7 @@
     "name": "Common Yellowthroat",
     "code": "comyel",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 1-7",
@@ -5423,13 +5506,14 @@
     "name": "Connecticut Warbler",
     "code": "conwar",
     "category": "single-season",
+    "pattern": "spring",
     "flags": [
       "low_presence"
     ],
     "timing": {
-      "arrival": "May 15-21",
-      "peak": "May 15-21",
-      "departure": "May 15-21"
+      "spring_arrival": "May 15-21",
+      "spring_peak": "May 15-21",
+      "spring_departure": "May 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -5486,6 +5570,7 @@
     "name": "Cooper's Hawk",
     "code": "coohaw",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation"
     ],
@@ -5547,6 +5632,7 @@
     "name": "Dark-eyed Junco",
     "code": "darjun",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -5610,6 +5696,7 @@
     "name": "Dickcissel",
     "code": "dickci",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "June 15-21",
@@ -5671,6 +5758,7 @@
     "name": "Double-crested Cormorant",
     "code": "doucor",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 1-7",
@@ -5732,6 +5820,7 @@
     "name": "Downy Woodpecker",
     "code": "dowwoo",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation"
     ],
@@ -5793,13 +5882,14 @@
     "name": "Dunlin",
     "code": "dunlin",
     "category": "single-season",
+    "pattern": "fall",
     "flags": [
       "low_presence"
     ],
     "timing": {
-      "arrival": "October 22-31",
-      "peak": "November 8-14",
-      "departure": "November 8-14"
+      "fall_arrival": "October 22-31",
+      "fall_peak": "November 8-14",
+      "fall_departure": "November 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -5856,6 +5946,7 @@
     "name": "Eared Grebe",
     "code": "eargre",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -5925,6 +6016,7 @@
     "name": "Eastern Bluebird",
     "code": "easblu",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation"
     ],
@@ -5986,6 +6078,7 @@
     "name": "Eastern Kingbird",
     "code": "easkin",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 1-7",
@@ -6047,6 +6140,7 @@
     "name": "Eastern Meadowlark",
     "code": "easmea",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "March 8-14",
@@ -6108,6 +6202,7 @@
     "name": "Eastern Phoebe",
     "code": "easpho",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "March 22-31",
@@ -6169,6 +6264,7 @@
     "name": "Eastern Screech-Owl",
     "code": "easowl",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "classic_bimodal",
       "non_migratory"
@@ -6231,6 +6327,7 @@
     "name": "Eastern Towhee",
     "code": "eastow",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 1-7",
@@ -6292,6 +6389,7 @@
     "name": "Eastern Warbling Vireo",
     "code": "easvir",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 1-7",
@@ -6353,6 +6451,7 @@
     "name": "Eastern Whip-poor-will",
     "code": "easwil",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_presence"
@@ -6422,6 +6521,7 @@
     "name": "Eastern Wood-Pewee",
     "code": "easpew",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 8-14",
@@ -6483,6 +6583,7 @@
     "name": "Eurasian Wigeon",
     "code": "eurwig",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_annual_presence"
     ],
@@ -6551,6 +6652,7 @@
     "name": "European Goldfinch",
     "code": "eurgol",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -6618,6 +6720,7 @@
     "name": "European Starling",
     "code": "eursta",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation"
     ],
@@ -6679,6 +6782,7 @@
     "name": "Evening Grosbeak",
     "code": "evegro",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency"
     ],
@@ -6747,6 +6851,7 @@
     "name": "Field Sparrow",
     "code": "fiespa",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 1-7",
@@ -6808,6 +6913,7 @@
     "name": "Forster's Tern",
     "code": "forter",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency"
     ],
@@ -6876,6 +6982,7 @@
     "name": "Fox Sparrow",
     "code": "foxspa",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -6939,6 +7046,7 @@
     "name": "Franklin's Gull",
     "code": "fragul",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -7008,6 +7116,7 @@
     "name": "Gadwall",
     "code": "gadwal",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -7071,6 +7180,7 @@
     "name": "Glaucous Gull",
     "code": "glagul",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -7134,6 +7244,7 @@
     "name": "Golden Eagle",
     "code": "goleag",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_presence"
@@ -7203,6 +7314,7 @@
     "name": "Golden-crowned Kinglet",
     "code": "golkin",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -7269,11 +7381,12 @@
     "name": "Golden-winged Warbler",
     "code": "golwar",
     "category": "single-season",
+    "pattern": "spring",
     "flags": [],
     "timing": {
-      "arrival": "April 22-30",
-      "peak": "May 8-14",
-      "departure": "May 15-21"
+      "spring_arrival": "April 22-30",
+      "spring_peak": "May 8-14",
+      "spring_departure": "May 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -7330,6 +7443,7 @@
     "name": "Grasshopper Sparrow",
     "code": "graspa",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 8-14",
@@ -7391,6 +7505,7 @@
     "name": "Gray Catbird",
     "code": "gracat",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 1-7",
@@ -7452,6 +7567,7 @@
     "name": "Gray-cheeked Thrush",
     "code": "grathr",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal",
       "low_presence"
@@ -7519,6 +7635,7 @@
     "name": "Graylag Goose",
     "code": "gragoo",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -7584,6 +7701,7 @@
     "name": "Great Black-backed Gull",
     "code": "gregul",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -7647,6 +7765,7 @@
     "name": "Great Blue Heron",
     "code": "greher",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "March 1-7",
@@ -7708,6 +7827,7 @@
     "name": "Great Crested Flycatcher",
     "code": "grefly",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 1-7",
@@ -7769,6 +7889,7 @@
     "name": "Great Egret",
     "code": "greegr",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 1-7",
@@ -7830,6 +7951,7 @@
     "name": "Great Horned Owl",
     "code": "greowl",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "overwintering",
       "non_migratory"
@@ -7892,6 +8014,7 @@
     "name": "Greater Scaup",
     "code": "gresca",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -7958,11 +8081,12 @@
     "name": "Greater White-fronted Goose",
     "code": "gregoo",
     "category": "single-season",
+    "pattern": "fall",
     "flags": [],
     "timing": {
-      "arrival": "November 1-7",
-      "peak": "November 1-7",
-      "departure": "November 1-7"
+      "fall_arrival": "November 1-7",
+      "fall_peak": "November 1-7",
+      "fall_departure": "November 1-7"
     },
     "weekly_frequency": [
       0.0004581,
@@ -8019,6 +8143,7 @@
     "name": "Greater Yellowlegs",
     "code": "greyel",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -8085,6 +8210,7 @@
     "name": "Green Heron",
     "code": "grhero",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 22-30",
@@ -8146,6 +8272,7 @@
     "name": "Green-tailed Towhee",
     "code": "gretow",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_annual_presence"
     ],
@@ -8214,6 +8341,7 @@
     "name": "Green-winged Teal",
     "code": "gretea",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -8280,6 +8408,7 @@
     "name": "Hairy Woodpecker",
     "code": "haiwoo",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation"
     ],
@@ -8341,6 +8470,7 @@
     "name": "Harris's Sparrow",
     "code": "harspa",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_annual_presence"
     ],
@@ -8409,6 +8539,7 @@
     "name": "Henslow's Sparrow",
     "code": "henspa",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 8-14",
@@ -8470,6 +8601,7 @@
     "name": "Hermit Thrush",
     "code": "herthr",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -8536,6 +8668,7 @@
     "name": "Hooded Merganser",
     "code": "hoomer",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -8599,6 +8732,7 @@
     "name": "Hooded Warbler",
     "code": "hoowar",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 1-7",
@@ -8660,6 +8794,7 @@
     "name": "Horned Grebe",
     "code": "horgre",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -8725,7 +8860,8 @@
   {
     "name": "Horned Lark",
     "code": "horlar",
-    "category": "two-passage-migrant",
+    "category": "single-season",
+    "pattern": "summer",
     "flags": [
       "classic_bimodal"
     ],
@@ -8792,6 +8928,7 @@
     "name": "House Finch",
     "code": "houfin",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [],
     "timing": {
       "status": "year-round"
@@ -8851,6 +8988,7 @@
     "name": "House Sparrow",
     "code": "houspa",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [],
     "timing": {
       "status": "year-round"
@@ -8910,6 +9048,7 @@
     "name": "Hudsonian Whimbrel",
     "code": "hudwhi",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -8975,6 +9114,7 @@
     "name": "Iceland Gull",
     "code": "icegul",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_presence"
@@ -9044,6 +9184,7 @@
     "name": "Indian Peafowl",
     "code": "indpea",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -9113,6 +9254,7 @@
     "name": "Indigo Bunting",
     "code": "indbun",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 1-7",
@@ -9174,6 +9316,7 @@
     "name": "Kentucky Warbler",
     "code": "kenwar",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -9243,6 +9386,7 @@
     "name": "Killdeer",
     "code": "killde",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "March 1-7",
@@ -9304,6 +9448,7 @@
     "name": "Kirtland's Warbler",
     "code": "kirwar",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -9373,6 +9518,7 @@
     "name": "Lapland Longspur",
     "code": "laplon",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency"
     ],
@@ -9441,6 +9587,7 @@
     "name": "Lark Sparrow",
     "code": "larspa",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -9508,6 +9655,7 @@
     "name": "LeConte's Sparrow",
     "code": "lecspa",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -9574,7 +9722,8 @@
   {
     "name": "Least Bittern",
     "code": "leabit",
-    "category": "two-passage-migrant",
+    "category": "single-season",
+    "pattern": "summer",
     "flags": [
       "classic_bimodal"
     ],
@@ -9641,6 +9790,7 @@
     "name": "Least Flycatcher",
     "code": "leafly",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -9707,6 +9857,7 @@
     "name": "Least Sandpiper",
     "code": "leasan",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -9773,6 +9924,7 @@
     "name": "Lesser Black-backed Gull",
     "code": "lesgul",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -9839,6 +9991,7 @@
     "name": "Lesser Scaup",
     "code": "lessca",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -9905,6 +10058,7 @@
     "name": "Lesser Yellowlegs",
     "code": "lesyel",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -9971,6 +10125,7 @@
     "name": "Limpkin",
     "code": "limpki",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_annual_presence"
     ],
@@ -10039,6 +10194,7 @@
     "name": "Lincoln's Sparrow",
     "code": "linspa",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -10105,6 +10261,7 @@
     "name": "Little Blue Heron",
     "code": "lither",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_annual_presence"
     ],
@@ -10173,6 +10330,7 @@
     "name": "Long-billed Dowitcher",
     "code": "londow",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_annual_presence"
     ],
@@ -10241,6 +10399,7 @@
     "name": "Long-eared Owl",
     "code": "lonowl",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "overwintering",
       "low_annual_presence"
@@ -10306,6 +10465,7 @@
     "name": "Long-tailed Duck",
     "code": "londuc",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -10369,13 +10529,14 @@
     "name": "Louisiana Waterthrush",
     "code": "louwat",
     "category": "single-season",
+    "pattern": "spring",
     "flags": [
       "low_presence"
     ],
     "timing": {
-      "arrival": "April 15-21",
-      "peak": "April 15-21",
-      "departure": "April 22-30"
+      "spring_arrival": "April 15-21",
+      "spring_peak": "April 15-21",
+      "spring_departure": "April 22-30"
     },
     "weekly_frequency": [
       0.0,
@@ -10432,6 +10593,7 @@
     "name": "Magnolia Warbler",
     "code": "magwar",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -10498,6 +10660,7 @@
     "name": "Mallard",
     "code": "mallar",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation"
     ],
@@ -10559,6 +10722,7 @@
     "name": "Marsh Wren",
     "code": "marwre",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 8-14",
@@ -10620,6 +10784,7 @@
     "name": "Merlin",
     "code": "merlin",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -10683,6 +10848,7 @@
     "name": "Mourning Dove",
     "code": "moudov",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [],
     "timing": {
       "status": "year-round"
@@ -10742,6 +10908,7 @@
     "name": "Mourning Warbler",
     "code": "mouwar",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal",
       "best_fit_season"
@@ -10809,6 +10976,7 @@
     "name": "Muscovy Duck",
     "code": "musduc",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -10872,6 +11040,7 @@
     "name": "Mute Swan",
     "code": "mutswa",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation"
     ],
@@ -10933,6 +11102,7 @@
     "name": "Nashville Warbler",
     "code": "naswar",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -10999,6 +11169,7 @@
     "name": "Northern Bobwhite",
     "code": "norbob",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency"
     ],
@@ -11067,6 +11238,7 @@
     "name": "Northern Cardinal",
     "code": "norcar",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [],
     "timing": {
       "status": "year-round"
@@ -11126,6 +11298,7 @@
     "name": "Northern Flicker",
     "code": "norfli",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "March 15-21",
@@ -11187,11 +11360,12 @@
     "name": "Northern Harrier",
     "code": "norhar",
     "category": "single-season",
+    "pattern": "spring",
     "flags": [],
     "timing": {
-      "arrival": "April 1-7",
-      "peak": "April 1-7",
-      "departure": "April 1-7"
+      "spring_arrival": "April 1-7",
+      "spring_peak": "April 1-7",
+      "spring_departure": "April 1-7"
     },
     "weekly_frequency": [
       0.0004581,
@@ -11248,6 +11422,7 @@
     "name": "Northern House Wren",
     "code": "norwre",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 22-30",
@@ -11309,6 +11484,7 @@
     "name": "Northern Mockingbird",
     "code": "normoc",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency"
     ],
@@ -11377,6 +11553,7 @@
     "name": "Northern Parula",
     "code": "norpar",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -11442,7 +11619,8 @@
   {
     "name": "Northern Pintail",
     "code": "norpin",
-    "category": "two-passage-migrant",
+    "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "classic_bimodal"
     ],
@@ -11509,6 +11687,7 @@
     "name": "Northern Rough-winged Swallow",
     "code": "norswa",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 8-14",
@@ -11570,6 +11749,7 @@
     "name": "Northern Saw-whet Owl",
     "code": "norowl",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -11633,6 +11813,7 @@
     "name": "Northern Shoveler",
     "code": "norsho",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -11699,6 +11880,7 @@
     "name": "Northern Shrike",
     "code": "norshr",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -11762,6 +11944,7 @@
     "name": "Northern Waterthrush",
     "code": "norwat",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -11828,6 +12011,7 @@
     "name": "Northern Yellow Warbler",
     "code": "norwar",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 22-30",
@@ -11889,6 +12073,7 @@
     "name": "Olive-sided Flycatcher",
     "code": "olifly",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal",
       "low_presence"
@@ -11956,6 +12141,7 @@
     "name": "Orange-crowned Warbler",
     "code": "orawar",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal",
       "low_presence"
@@ -12023,6 +12209,7 @@
     "name": "Orchard Oriole",
     "code": "orcori",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 1-7",
@@ -12084,6 +12271,7 @@
     "name": "Osprey",
     "code": "osprey",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "March 22-31",
@@ -12145,6 +12333,7 @@
     "name": "Ovenbird",
     "code": "ovenbi",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -12211,6 +12400,7 @@
     "name": "Painted Bunting",
     "code": "paibun",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -12278,6 +12468,7 @@
     "name": "Palm Warbler",
     "code": "palwar",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -12344,6 +12535,7 @@
     "name": "Pectoral Sandpiper",
     "code": "pecsan",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -12410,6 +12602,7 @@
     "name": "Peregrine Falcon",
     "code": "perfal",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "three_valleys_irregular"
     ],
@@ -12478,6 +12671,7 @@
     "name": "Philadelphia Vireo",
     "code": "phivir",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal",
       "low_presence"
@@ -12545,6 +12739,7 @@
     "name": "Pied-billed Grebe",
     "code": "piegre",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -12611,6 +12806,7 @@
     "name": "Pileated Woodpecker",
     "code": "pilwoo",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation"
     ],
@@ -12672,6 +12868,7 @@
     "name": "Pine Grosbeak",
     "code": "pingro",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -12741,6 +12938,7 @@
     "name": "Pine Siskin",
     "code": "pinsis",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -12803,7 +13001,8 @@
   {
     "name": "Pine Warbler",
     "code": "pinwar",
-    "category": "two-passage-migrant",
+    "category": "single-season",
+    "pattern": "summer",
     "flags": [
       "classic_bimodal"
     ],
@@ -12870,6 +13069,7 @@
     "name": "Prairie Warbler",
     "code": "prawar",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -12939,6 +13139,7 @@
     "name": "Prothonotary Warbler",
     "code": "prowar",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [
       "low_presence"
     ],
@@ -13002,6 +13203,7 @@
     "name": "Purple Finch",
     "code": "purfin",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -13065,6 +13267,7 @@
     "name": "Purple Martin",
     "code": "purmar",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 15-21",
@@ -13126,6 +13329,7 @@
     "name": "Red Crossbill",
     "code": "redcro",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -13195,6 +13399,7 @@
     "name": "Red Junglefowl",
     "code": "redjun",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -13262,6 +13467,7 @@
     "name": "Red-bellied Woodpecker",
     "code": "redwoo",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation"
     ],
@@ -13323,6 +13529,7 @@
     "name": "Red-breasted Merganser",
     "code": "redmer",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -13389,6 +13596,7 @@
     "name": "Red-breasted Nuthatch",
     "code": "rednut",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering",
       "two_summer_valleys_merged"
@@ -13453,6 +13661,7 @@
     "name": "Red-eyed Vireo",
     "code": "redvir",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 8-14",
@@ -13514,6 +13723,7 @@
     "name": "Red-headed Woodpecker",
     "code": "rewood",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation"
     ],
@@ -13575,13 +13785,14 @@
     "name": "Red-necked Grebe",
     "code": "redgre",
     "category": "single-season",
+    "pattern": "fall",
     "flags": [
       "low_presence"
     ],
     "timing": {
-      "arrival": "October 22-31",
-      "peak": "October 22-31",
-      "departure": "November 1-7"
+      "fall_arrival": "October 22-31",
+      "fall_peak": "October 22-31",
+      "fall_departure": "November 1-7"
     },
     "weekly_frequency": [
       0.0,
@@ -13638,6 +13849,7 @@
     "name": "Red-necked Phalarope",
     "code": "redpha",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_annual_presence"
     ],
@@ -13706,11 +13918,12 @@
     "name": "Red-shouldered Hawk",
     "code": "redhaw",
     "category": "single-season",
+    "pattern": "spring",
     "flags": [],
     "timing": {
-      "arrival": "March 15-21",
-      "peak": "April 22-30",
-      "departure": "April 22-30"
+      "spring_arrival": "March 15-21",
+      "spring_peak": "April 22-30",
+      "spring_departure": "April 22-30"
     },
     "weekly_frequency": [
       0.0011452,
@@ -13767,6 +13980,7 @@
     "name": "Red-tailed Hawk",
     "code": "rehawk",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [],
     "timing": {
       "status": "year-round"
@@ -13826,6 +14040,7 @@
     "name": "Red-throated Loon",
     "code": "redloo",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -13895,6 +14110,7 @@
     "name": "Red-winged Blackbird",
     "code": "redbla",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "February 22-28",
@@ -13956,6 +14172,7 @@
     "name": "Redhead",
     "code": "redhea",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -14019,6 +14236,7 @@
     "name": "Redpoll",
     "code": "redpol",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -14081,12 +14299,13 @@
   {
     "name": "Ring-billed Gull",
     "code": "ringul",
-    "category": "single-season",
-    "flags": [],
+    "category": "resident",
+    "pattern": "year-round",
+    "flags": [
+      "short_gap"
+    ],
     "timing": {
-      "arrival": "February 22-28",
-      "peak": "November 8-14",
-      "departure": "January 15-21"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.1662849,
@@ -14143,6 +14362,7 @@
     "name": "Ring-necked Duck",
     "code": "rinduc",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -14206,6 +14426,7 @@
     "name": "Ring-necked Pheasant",
     "code": "rinphe",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "non_migratory"
     ],
@@ -14267,6 +14488,7 @@
     "name": "Rock Pigeon",
     "code": "rocpig",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation"
     ],
@@ -14328,6 +14550,7 @@
     "name": "Rose-breasted Grosbeak",
     "code": "rosgro",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 1-7",
@@ -14389,6 +14612,7 @@
     "name": "Ross's Goose",
     "code": "rosgoo",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_annual_presence"
     ],
@@ -14457,6 +14681,7 @@
     "name": "Rough-legged Hawk",
     "code": "rouhaw",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency"
     ],
@@ -14525,6 +14750,7 @@
     "name": "Ruby-crowned Kinglet",
     "code": "rubkin",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -14591,6 +14817,7 @@
     "name": "Ruby-throated Hummingbird",
     "code": "rubhum",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 1-7",
@@ -14652,6 +14879,7 @@
     "name": "Ruddy Duck",
     "code": "rudduc",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -14718,6 +14946,7 @@
     "name": "Ruddy Shelduck",
     "code": "rudshe",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -14785,6 +15014,7 @@
     "name": "Ruddy Turnstone",
     "code": "rudtur",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -14854,6 +15084,7 @@
     "name": "Ruffed Grouse",
     "code": "rufgro",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency"
     ],
@@ -14922,6 +15153,7 @@
     "name": "Rufous Hummingbird",
     "code": "rufhum",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_annual_presence"
     ],
@@ -14990,6 +15222,7 @@
     "name": "Rusty Blackbird",
     "code": "rusbla",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -15056,6 +15289,7 @@
     "name": "Sanderling",
     "code": "sander",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -15125,6 +15359,7 @@
     "name": "Sandhill Crane",
     "code": "sancra",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation",
       "min_max_near_boundary"
@@ -15186,7 +15421,8 @@
   {
     "name": "Savannah Sparrow",
     "code": "savspa",
-    "category": "two-passage-migrant",
+    "category": "single-season",
+    "pattern": "summer",
     "flags": [
       "classic_bimodal"
     ],
@@ -15253,6 +15489,7 @@
     "name": "Say's Phoebe",
     "code": "saypho",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -15319,7 +15556,8 @@
   {
     "name": "Scarlet Tanager",
     "code": "scatan",
-    "category": "two-passage-migrant",
+    "category": "single-season",
+    "pattern": "summer",
     "flags": [
       "classic_bimodal"
     ],
@@ -15386,6 +15624,7 @@
     "name": "Sedge Wren",
     "code": "sedwre",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 15-21",
@@ -15447,6 +15686,7 @@
     "name": "Semipalmated Plover",
     "code": "semplo",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -15513,6 +15753,7 @@
     "name": "Semipalmated Sandpiper",
     "code": "semsan",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -15579,6 +15820,7 @@
     "name": "Sharp-shinned Hawk",
     "code": "shahaw",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -15642,6 +15884,7 @@
     "name": "Short-billed Dowitcher",
     "code": "shodow",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal",
       "low_presence"
@@ -15709,6 +15952,7 @@
     "name": "Short-eared Owl",
     "code": "shoowl",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -15776,6 +16020,7 @@
     "name": "Snow Bunting",
     "code": "snobun",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -15839,11 +16084,12 @@
     "name": "Snow Goose",
     "code": "snogoo",
     "category": "single-season",
+    "pattern": "fall",
     "flags": [],
     "timing": {
-      "arrival": "September 15-21",
-      "peak": "September 15-21",
-      "departure": "September 15-21"
+      "fall_arrival": "September 15-21",
+      "fall_peak": "September 15-21",
+      "fall_departure": "September 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -15900,6 +16146,7 @@
     "name": "Snowy Egret",
     "code": "snoegr",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -15969,6 +16216,7 @@
     "name": "Snowy Owl",
     "code": "snoowl",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "overwintering",
       "low_presence",
@@ -16039,6 +16287,7 @@
     "name": "Solitary Sandpiper",
     "code": "solsan",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -16104,12 +16353,13 @@
   {
     "name": "Song Sparrow",
     "code": "sonspa",
-    "category": "single-season",
-    "flags": [],
+    "category": "resident",
+    "pattern": "year-round",
+    "flags": [
+      "short_gap"
+    ],
     "timing": {
-      "arrival": "January 1-7",
-      "peak": "April 8-14",
-      "departure": "November 22-30"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0648191,
@@ -16166,11 +16416,12 @@
     "name": "Sora",
     "code": "soraso",
     "category": "single-season",
+    "pattern": "spring",
     "flags": [],
     "timing": {
-      "arrival": "April 15-21",
-      "peak": "May 1-7",
-      "departure": "October 8-14"
+      "spring_arrival": "April 15-21",
+      "spring_peak": "May 1-7",
+      "spring_departure": "October 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -16227,6 +16478,7 @@
     "name": "Spotted Sandpiper",
     "code": "sposan",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 22-30",
@@ -16288,6 +16540,7 @@
     "name": "Stilt Sandpiper",
     "code": "stisan",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_annual_presence"
     ],
@@ -16356,6 +16609,7 @@
     "name": "Summer Tanager",
     "code": "sumtan",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [],
     "timing": {
       "status": "irregular",
@@ -16422,13 +16676,14 @@
     "name": "Surf Scoter",
     "code": "sursco",
     "category": "single-season",
+    "pattern": "fall",
     "flags": [
       "low_presence"
     ],
     "timing": {
-      "arrival": "October 22-31",
-      "peak": "October 22-31",
-      "departure": "October 22-31"
+      "fall_arrival": "October 22-31",
+      "fall_peak": "October 22-31",
+      "fall_departure": "October 22-31"
     },
     "weekly_frequency": [
       0.0011452,
@@ -16485,6 +16740,7 @@
     "name": "Swainson's Thrush",
     "code": "swathr",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -16551,6 +16807,7 @@
     "name": "Swamp Sparrow",
     "code": "swaspa",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 8-14",
@@ -16612,6 +16869,7 @@
     "name": "Swan Goose",
     "code": "swagoo",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -16675,6 +16933,7 @@
     "name": "Tennessee Warbler",
     "code": "tenwar",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -16741,6 +17000,7 @@
     "name": "Tree Swallow",
     "code": "treswa",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "March 22-31",
@@ -16802,6 +17062,7 @@
     "name": "Trumpeter Swan",
     "code": "truswa",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -16865,6 +17126,7 @@
     "name": "Tufted Titmouse",
     "code": "tuftit",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [],
     "timing": {
       "status": "year-round"
@@ -16924,6 +17186,7 @@
     "name": "Tundra Swan",
     "code": "tunswa",
     "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "overwintering"
     ],
@@ -16987,6 +17250,7 @@
     "name": "Turkey Vulture",
     "code": "turvul",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "February 22-28",
@@ -17048,6 +17312,7 @@
     "name": "Upland Sandpiper",
     "code": "uplsan",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -17117,6 +17382,7 @@
     "name": "Varied Thrush",
     "code": "varthr",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -17186,6 +17452,7 @@
     "name": "Veery",
     "code": "veeryv",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 1-7",
@@ -17247,6 +17514,7 @@
     "name": "Vesper Sparrow",
     "code": "vesspa",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 15-21",
@@ -17308,6 +17576,7 @@
     "name": "Virginia Rail",
     "code": "virrai",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "April 8-14",
@@ -17369,6 +17638,7 @@
     "name": "Western Cattle-Egret",
     "code": "wesegr",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -17434,6 +17704,7 @@
     "name": "White-breasted Nuthatch",
     "code": "whinut",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [],
     "timing": {
       "status": "year-round"
@@ -17493,6 +17764,7 @@
     "name": "White-crowned Sparrow",
     "code": "whispa",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -17559,13 +17831,14 @@
     "name": "White-eyed Vireo",
     "code": "whivir",
     "category": "single-season",
+    "pattern": "spring",
     "flags": [
       "low_presence"
     ],
     "timing": {
-      "arrival": "May 22-31",
-      "peak": "May 22-31",
-      "departure": "May 22-31"
+      "spring_arrival": "May 22-31",
+      "spring_peak": "May 22-31",
+      "spring_departure": "May 22-31"
     },
     "weekly_frequency": [
       0.0,
@@ -17622,6 +17895,7 @@
     "name": "White-rumped Sandpiper",
     "code": "whisan",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal",
       "low_presence"
@@ -17688,7 +17962,8 @@
   {
     "name": "White-throated Sparrow",
     "code": "whspar",
-    "category": "two-passage-migrant",
+    "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "classic_bimodal"
     ],
@@ -17755,6 +18030,7 @@
     "name": "White-winged Crossbill",
     "code": "whicro",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -17824,6 +18100,7 @@
     "name": "White-winged Scoter",
     "code": "whisco",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_presence"
@@ -17893,6 +18170,7 @@
     "name": "Wild Turkey",
     "code": "wiltur",
     "category": "resident",
+    "pattern": "year-round",
     "flags": [
       "seasonal_variation"
     ],
@@ -17954,6 +18232,7 @@
     "name": "Willet",
     "code": "willet",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency"
     ],
@@ -18022,6 +18301,7 @@
     "name": "Willow Flycatcher",
     "code": "wilfly",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 15-21",
@@ -18083,6 +18363,7 @@
     "name": "Wilson's Phalarope",
     "code": "wilpha",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -18152,6 +18433,7 @@
     "name": "Wilson's Snipe",
     "code": "wilsni",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -18218,6 +18500,7 @@
     "name": "Wilson's Warbler",
     "code": "wilwar",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal",
       "low_presence"
@@ -18284,7 +18567,8 @@
   {
     "name": "Winter Wren",
     "code": "winwre",
-    "category": "two-passage-migrant",
+    "category": "single-season",
+    "pattern": "winter",
     "flags": [
       "classic_bimodal"
     ],
@@ -18351,6 +18635,7 @@
     "name": "Wood Duck",
     "code": "wooduc",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "March 1-7",
@@ -18412,6 +18697,7 @@
     "name": "Wood Thrush",
     "code": "woothr",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 1-7",
@@ -18473,6 +18759,7 @@
     "name": "Worm-eating Warbler",
     "code": "worwar",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -18542,6 +18829,7 @@
     "name": "Yellow-bellied Flycatcher",
     "code": "yelfly",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal",
       "low_presence"
@@ -18609,6 +18897,7 @@
     "name": "Yellow-bellied Sapsucker",
     "code": "yelsap",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -18675,6 +18964,7 @@
     "name": "Yellow-billed Cuckoo",
     "code": "yelcuc",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 15-21",
@@ -18736,6 +19026,7 @@
     "name": "Yellow-breasted Chat",
     "code": "yelcha",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_presence",
       "low_annual_presence"
@@ -18805,6 +19096,7 @@
     "name": "Yellow-crowned Night Heron",
     "code": "yelher",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -18874,6 +19166,7 @@
     "name": "Yellow-headed Blackbird",
     "code": "yelbla",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
@@ -18943,6 +19236,7 @@
     "name": "Yellow-rumped Warbler",
     "code": "yelwar",
     "category": "two-passage-migrant",
+    "pattern": "two-passage",
     "flags": [
       "classic_bimodal"
     ],
@@ -19009,6 +19303,7 @@
     "name": "Yellow-throated Vireo",
     "code": "yelvir",
     "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
       "arrival": "May 1-7",
@@ -19070,6 +19365,7 @@
     "name": "Yellow-throated Warbler",
     "code": "yewarb",
     "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "low_peak_frequency",
       "low_annual_presence"
