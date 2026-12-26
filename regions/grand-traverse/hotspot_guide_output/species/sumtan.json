@@ -1,0 +1,105 @@
+{
+  "species": {
+    "common_name": "Summer Tanager",
+    "code": "sumtan",
+    "scientific_name": "Piranga rubra"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0003,
+    "total_detections": 7,
+    "total_checklists_with_species": 7,
+    "total_checklists_countywide": 24366,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 7,
+    "highest_occurrence_rate": 0.0073
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L7001064",
+      "name": "Boardman Lake Trail",
+      "coordinates": {
+        "latitude": 44.7403217,
+        "longitude": -85.6118584
+      },
+      "occurrence": {
+        "rate": 0.0073,
+        "lift": 25.27,
+        "detection_count": 4,
+        "total_checklists": 551,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0296,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.1379,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L859757",
+      "name": "Boardman Lake--Logans Landing",
+      "coordinates": {
+        "latitude": 44.7351727,
+        "longitude": -85.6166455
+      },
+      "occurrence": {
+        "rate": 0.0005,
+        "lift": 1.73,
+        "detection_count": 3,
+        "total_checklists": 6038,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0008,
+        "winter": 0.0007
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0054,
+        "12": 0.0034
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:38:18.782979Z",
+    "data_version": "Dec-2025"
+  }
+}

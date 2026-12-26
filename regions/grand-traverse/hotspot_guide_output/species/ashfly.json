@@ -1,0 +1,65 @@
+{
+  "species": {
+    "common_name": "Ash-throated Flycatcher",
+    "code": "ashfly",
+    "scientific_name": "Myiarchus cinerascens"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0002,
+    "total_detections": 6,
+    "total_checklists_with_species": 6,
+    "total_checklists_countywide": 24366,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 6,
+    "highest_occurrence_rate": 0.0189
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L12635072",
+      "name": "Buffalo Ridge Trail",
+      "coordinates": {
+        "latitude": 44.7436364,
+        "longitude": -85.6485653
+      },
+      "occurrence": {
+        "rate": 0.0189,
+        "lift": 76.86,
+        "detection_count": 6,
+        "total_checklists": 317,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0476,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.1364,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:38:18.788312Z",
+    "data_version": "Dec-2025"
+  }
+}

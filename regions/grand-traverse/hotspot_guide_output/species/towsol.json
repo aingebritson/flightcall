@@ -1,0 +1,64 @@
+{
+  "species": {
+    "common_name": "Townsend's Solitaire",
+    "code": "towsol",
+    "scientific_name": "Myadestes townsendi"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0016,
+    "total_detections": 39,
+    "total_checklists_with_species": 39,
+    "total_checklists_countywide": 24366,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 39,
+    "highest_occurrence_rate": 0.196
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1365210",
+      "name": "Lone Pine Trail--Keystone Pond",
+      "coordinates": {
+        "latitude": 44.686802,
+        "longitude": -85.6271198
+      },
+      "occurrence": {
+        "rate": 0.196,
+        "lift": 122.44,
+        "detection_count": 39,
+        "total_checklists": 199,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.3391,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.7073,
+        "4": 0.3333,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:38:18.787210Z",
+    "data_version": "Dec-2025"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "species": {
+    "common_name": "Yellow-throated Warbler",
+    "code": "yewarb",
+    "scientific_name": "Setophaga dominica"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0003,
+    "total_detections": 7,
+    "total_checklists_with_species": 7,
+    "total_checklists_countywide": 24366,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 7,
+    "highest_occurrence_rate": 0.0054
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L7001064",
+      "name": "Boardman Lake Trail",
+      "coordinates": {
+        "latitude": 44.7403217,
+        "longitude": -85.6118584
+      },
+      "occurrence": {
+        "rate": 0.0054,
+        "lift": 18.95,
+        "detection_count": 3,
+        "total_checklists": 551,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0118,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0194,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L859757",
+      "name": "Boardman Lake--Logans Landing",
+      "coordinates": {
+        "latitude": 44.7351727,
+        "longitude": -85.6166455
+      },
+      "occurrence": {
+        "rate": 0.0007,
+        "lift": 2.31,
+        "detection_count": 4,
+        "total_checklists": 6038,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0025,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0072,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:38:18.789256Z",
+    "data_version": "Dec-2025"
+  }
+}

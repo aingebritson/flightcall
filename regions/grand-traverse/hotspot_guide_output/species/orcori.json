@@ -1,0 +1,105 @@
+{
+  "species": {
+    "common_name": "Orchard Oriole",
+    "code": "orcori",
+    "scientific_name": "Icterus spurius"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0001,
+    "total_detections": 2,
+    "total_checklists_with_species": 2,
+    "total_checklists_countywide": 24366,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 2,
+    "highest_occurrence_rate": 0.0014
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1197287",
+      "name": "Old Mission Point Park/Lighthouse Park",
+      "coordinates": {
+        "latitude": 44.9918576,
+        "longitude": -85.477404
+      },
+      "occurrence": {
+        "rate": 0.0014,
+        "lift": 16.71,
+        "detection_count": 1,
+        "total_checklists": 729,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0033,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.004,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L5100100",
+      "name": "Williamsburg Meijer fields",
+      "coordinates": {
+        "latitude": 44.76904,
+        "longitude": -85.480113
+      },
+      "occurrence": {
+        "rate": 0.0013,
+        "lift": 16.27,
+        "detection_count": 1,
+        "total_checklists": 749,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0075,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0156,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:38:18.788640Z",
+    "data_version": "Dec-2025"
+  }
+}

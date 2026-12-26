@@ -1,0 +1,105 @@
+{
+  "species": {
+    "common_name": "Connecticut Warbler",
+    "code": "conwar",
+    "scientific_name": "Oporornis agilis"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0001,
+    "total_detections": 2,
+    "total_checklists_with_species": 2,
+    "total_checklists_countywide": 24366,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 2,
+    "highest_occurrence_rate": 0.0055
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1248372",
+      "name": "Brown Bridge Quiet Area",
+      "coordinates": {
+        "latitude": 44.6444103,
+        "longitude": -85.5038452
+      },
+      "occurrence": {
+        "rate": 0.0055,
+        "lift": 67.31,
+        "detection_count": 1,
+        "total_checklists": 181,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0169,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0312,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L1483146",
+      "name": "Maple Bay Natural Area",
+      "coordinates": {
+        "latitude": 44.8458997,
+        "longitude": -85.4469468
+      },
+      "occurrence": {
+        "rate": 0.002,
+        "lift": 24.27,
+        "detection_count": 1,
+        "total_checklists": 502,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0046,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0065,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:38:18.786898Z",
+    "data_version": "Dec-2025"
+  }
+}

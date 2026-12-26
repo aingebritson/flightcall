@@ -1,0 +1,65 @@
+{
+  "species": {
+    "common_name": "Helmeted Guineafowl",
+    "code": "helgui",
+    "scientific_name": "Numida meleagris"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0001,
+    "total_detections": 2,
+    "total_checklists_with_species": 2,
+    "total_checklists_countywide": 24366,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 2,
+    "highest_occurrence_rate": 0.0018
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L7048843",
+      "name": "Clous and Schneider Rds. wetlands",
+      "coordinates": {
+        "latitude": 44.5995352,
+        "longitude": -85.6155968
+      },
+      "occurrence": {
+        "rate": 0.0018,
+        "lift": 22.46,
+        "detection_count": 2,
+        "total_checklists": 1085,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 5.5,
+        "max_count": 6
+      },
+      "seasonal": {
+        "spring": 0.0014,
+        "summer": 0.0154,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0025,
+        "5": 0.0,
+        "6": 0.025,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:38:18.789649Z",
+    "data_version": "Dec-2025"
+  }
+}
