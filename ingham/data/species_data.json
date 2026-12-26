@@ -5966,14 +5966,13 @@
   {
     "name": "Eastern Screech-Owl",
     "code": "easowl",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "August 1-7",
-      "winter_peak": "September 22-30",
-      "winter_departure": "March 1-7"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.004437,
@@ -6281,19 +6280,13 @@
   {
     "name": "Eurasian Collared-Dove",
     "code": "eurdov",
-    "category": "vagrant",
+    "category": "resident",
     "flags": [
-      "many_valleys"
+      "many_valleys",
+      "non_migratory"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "June 22-30",
-      "last_appears": "December 22-31",
-      "years_present": 7,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0016639,
@@ -12300,19 +12293,12 @@
   {
     "name": "Peregrine Falcon",
     "code": "perfal",
-    "category": "vagrant",
+    "category": "resident",
     "flags": [
-      "one_valley_mixed_season"
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "February 1-7",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0155297,

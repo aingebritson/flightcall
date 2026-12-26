@@ -1153,19 +1153,18 @@
   {
     "name": "American Woodcock",
     "code": "amewoo",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "February 22-28",
-      "peak": "March 8-14",
-      "last_appears": "November 1-7",
-      "years_present": 10,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "February 22-28",
+      "spring_peak": "March 8-14",
+      "spring_departure": "April 22-30",
+      "fall_arrival": "October 15-21",
+      "fall_peak": "October 15-21",
+      "fall_departure": "October 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -1528,14 +1527,13 @@
   {
     "name": "Barred Owl",
     "code": "barowl",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "November 1-7",
-      "winter_peak": "March 22-31",
-      "winter_departure": "April 15-21"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0055141,
@@ -6352,14 +6350,13 @@
   {
     "name": "Eastern Screech-Owl",
     "code": "easowl",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "August 8-14",
-      "winter_peak": "December 15-21",
-      "winter_departure": "June 1-7"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0246513,
@@ -8136,17 +8133,13 @@
   {
     "name": "Great Horned Owl",
     "code": "greowl",
-    "category": "two-passage-migrant",
+    "category": "resident",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "non_migratory"
     ],
     "timing": {
-      "spring_arrival": "December 15-21",
-      "spring_peak": "April 8-14",
-      "spring_departure": "May 15-21",
-      "fall_arrival": "September 15-21",
-      "fall_peak": "September 15-21",
-      "fall_departure": "October 8-14"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0265975,
@@ -15911,14 +15904,13 @@
   {
     "name": "Ring-necked Pheasant",
     "code": "rinphe",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "December 15-21",
-      "winter_peak": "June 15-21",
-      "winter_departure": "July 15-21"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0061628,
@@ -16420,19 +16412,18 @@
   {
     "name": "Ruddy Turnstone",
     "code": "rudtur",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 8-14",
-      "peak": "May 22-31",
-      "last_appears": "October 15-21",
-      "years_present": 9,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 15-21",
+      "spring_peak": "May 22-31",
+      "spring_departure": "June 1-7",
+      "fall_arrival": "October 8-14",
+      "fall_peak": "October 8-14",
+      "fall_departure": "October 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -19805,19 +19796,18 @@
   {
     "name": "White-rumped Sandpiper",
     "code": "whisan",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 1-7",
-      "peak": "November 15-21",
-      "last_appears": "November 15-21",
-      "years_present": 9,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "June 1-7",
+      "spring_peak": "June 1-7",
+      "spring_departure": "June 1-7",
+      "fall_arrival": "September 8-14",
+      "fall_peak": "October 1-7",
+      "fall_departure": "October 1-7"
     },
     "weekly_frequency": [
       0.0,

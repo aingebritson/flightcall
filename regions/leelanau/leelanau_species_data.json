@@ -890,19 +890,14 @@
   {
     "name": "American Robin",
     "code": "amerob",
-    "category": "vagrant",
+    "category": "single-season",
     "flags": [
-      "two_valleys_same_season"
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
+      "arrival": "February 22-28",
       "peak": "May 8-14",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "departure": "November 8-14"
     },
     "weekly_frequency": [
       0.0522479,
@@ -4097,17 +4092,13 @@
   {
     "name": "Carolina Wren",
     "code": "carwre",
-    "category": "two-passage-migrant",
+    "category": "resident",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "non_migratory"
     ],
     "timing": {
-      "spring_arrival": "May 1-7",
-      "spring_peak": "May 15-21",
-      "spring_departure": "June 1-7",
-      "fall_arrival": "September 22-30",
-      "fall_peak": "September 22-30",
-      "fall_departure": "October 15-21"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0012151,
@@ -5810,19 +5801,14 @@
   {
     "name": "Eastern Bluebird",
     "code": "easblu",
-    "category": "vagrant",
+    "category": "single-season",
     "flags": [
-      "two_valleys_same_season"
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
+      "arrival": "March 8-14",
       "peak": "May 22-31",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "departure": "October 22-31"
     },
     "weekly_frequency": [
       0.0194411,
@@ -6066,17 +6052,13 @@
   {
     "name": "Eastern Screech-Owl",
     "code": "easowl",
-    "category": "two-passage-migrant",
+    "category": "resident",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "non_migratory"
     ],
     "timing": {
-      "spring_arrival": "December 15-21",
-      "spring_peak": "December 15-21",
-      "spring_departure": "December 22-31",
-      "fall_arrival": "October 8-14",
-      "fall_peak": "November 1-7",
-      "fall_departure": "November 1-7"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0,
@@ -7743,19 +7725,13 @@
   {
     "name": "Great Horned Owl",
     "code": "grehor",
-    "category": "vagrant",
+    "category": "resident",
     "flags": [
-      "many_valleys"
+      "many_valleys",
+      "non_migratory"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "May 15-21",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0048603,
@@ -10748,19 +10724,14 @@
   {
     "name": "Merlin",
     "code": "merlin",
-    "category": "vagrant",
+    "category": "single-season",
     "flags": [
-      "two_valleys_same_season"
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
+      "arrival": "March 8-14",
       "peak": "August 22-31",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "departure": "November 1-7"
     },
     "weekly_frequency": [
       0.0015,
@@ -11323,19 +11294,14 @@
   {
     "name": "Northern Harrier",
     "code": "norhar",
-    "category": "vagrant",
+    "category": "single-season",
     "flags": [
-      "two_valleys_close"
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "February 8-14",
+      "arrival": "March 15-21",
       "peak": "April 15-21",
-      "last_appears": "December 8-14",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "departure": "October 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -12809,19 +12775,18 @@
   {
     "name": "Pied-billed Grebe",
     "code": "piegre",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "April 15-21",
-      "last_appears": "December 15-21",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "April 1-7",
+      "spring_peak": "April 15-21",
+      "spring_departure": "May 8-14",
+      "fall_arrival": "September 8-14",
+      "fall_peak": "October 15-21",
+      "fall_departure": "November 8-14"
     },
     "weekly_frequency": [
       0.0012151,
@@ -13745,19 +13710,14 @@
   {
     "name": "Red-headed Woodpecker",
     "code": "rewood",
-    "category": "vagrant",
+    "category": "single-season",
     "flags": [
-      "two_valleys_same_season"
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
+      "arrival": "May 1-7",
       "peak": "May 15-21",
-      "last_appears": "December 15-21",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "departure": "October 8-14"
     },
     "weekly_frequency": [
       0.0036452,
@@ -15033,14 +14993,13 @@
   {
     "name": "Ruffed Grouse",
     "code": "rufgro",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "September 22-30",
-      "winter_peak": "May 8-14",
-      "winter_departure": "June 1-7"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0230863,

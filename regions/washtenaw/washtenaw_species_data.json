@@ -1725,12 +1725,12 @@
   {
     "name": "Barred Owl",
     "code": "barowl",
-    "category": "single-season",
-    "flags": [],
+    "category": "resident",
+    "flags": [
+      "non_migratory"
+    ],
     "timing": {
-      "arrival": "April 8-14",
-      "peak": "June 1-7",
-      "departure": "June 8-14"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0009651,
@@ -6394,17 +6394,13 @@
   {
     "name": "Eastern Screech-Owl",
     "code": "easowl",
-    "category": "two-passage-migrant",
+    "category": "resident",
     "flags": [
-      "three_valley_migrant"
+      "three_valley_migrant",
+      "non_migratory"
     ],
     "timing": {
-      "spring_arrival": "April 22-30",
-      "spring_peak": "May 8-14",
-      "spring_departure": "May 15-21",
-      "fall_arrival": "July 22-31",
-      "fall_peak": "September 15-21",
-      "fall_departure": "October 22-31"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0082996,
@@ -15295,14 +15291,13 @@
   {
     "name": "Ring-necked Pheasant",
     "code": "rinphe",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "December 8-14",
-      "winter_peak": "May 8-14",
-      "winter_departure": "July 8-14"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0059834,

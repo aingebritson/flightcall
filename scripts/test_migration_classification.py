@@ -13,6 +13,7 @@ from pathlib import Path
 # Add parent directory to path
 sys.path.insert(0, str(Path(__file__).parent))
 
+import classify_migration_patterns as classifier
 from utils.constants import (
     WEEKS_PER_YEAR,
     MIN_WEEKS_PRESENCE,
@@ -332,6 +333,74 @@ def test_real_world_patterns():
     print("✓ All realistic pattern tests passed\n")
 
 
+def _curve(*spans):
+    """48 weeks of zeros, with (first_week, last_week, value) spans filled in."""
+    weeks = [0.0] * WEEKS_PER_YEAR
+    for first, last, value in spans:
+        for week in range(first, last + 1):
+            weeks[week] = value
+    return weeks
+
+
+def _classify(name, frequencies, years):
+    """Run the real classifier, not the copy above. Returns (category, pattern, valleys)."""
+    metrics = classifier.calculate_metrics({'species': name, 'frequencies': frequencies})
+    category, pattern, _ = classifier.classify_with_history(metrics, years)
+    return category, pattern, metrics['valleys']
+
+
+def test_regular_birds_with_unusual_gaps():
+    """A bird recorded in most years gets a season even when its gaps fit no pattern."""
+    print("Testing regular birds with unusual gaps...")
+
+    # Two separate winter dips (American Robin, Cheboygan)
+    robin = _curve((0, 2, 0.12), (3, 8, 0.03), (9, 38, 0.5), (39, 43, 0.02), (44, 47, 0.2))
+    assert _classify('American Robin', robin, 10) == ('single-season', 'summer', [(39, 8)])
+    print("  ✓ Two winter dips are one winter gap")
+
+    # A small midsummer bump splits the summer gap (Bonaparte's Gull)
+    gull = _curve((13, 20, 0.2), (28, 28, 0.07), (34, 47, 0.4))
+    assert _classify("Bonaparte's Gull", gull, 10) == (
+        'two-passage-migrant', 'two-passage', [(0, 12), (21, 33)])
+    print("  ✓ A midsummer bump does not hide two passages")
+
+    # A bigger bump inside summer than between summer and winter: the summer
+    # gaps must still be joined, or the spring passage is dated to July.
+    gull = _curve((14, 16, 0.08), (21, 21, 0.03), (26, 31, 0.02), (37, 47, 0.07))
+    assert _classify("Bonaparte's Gull", gull, 10)[2] == [(0, 13), (17, 36)]
+    print("  ✓ Gaps in the same season are joined first")
+
+    # One short autumn dip in a bird that is otherwise always present
+    finch = _curve((0, 34, 0.2), (39, 47, 0.2))
+    assert _classify('Purple Finch', finch, 10)[:2] == ('resident', 'year-round')
+    print("  ✓ One short dip outside winter and summer is year-round")
+
+    # Still scarce: too few years, too few checklists, too few weeks
+    assert _classify('American Robin', robin, 5)[0] == 'vagrant'
+    assert _classify('American Robin', [f * 0.03 for f in robin], 10)[0] == 'vagrant'
+    assert _classify('Buff-breasted Sandpiper', _curve((28, 34, 0.09)), 10)[0] == 'vagrant'
+    # The year count is unknown when a county has no EBD download
+    assert _classify('American Robin', robin, None)[0] == 'single-season'
+    print("  ✓ Thinly recorded birds stay vagrant")
+
+    print("✓ All unusual gap tests passed\n")
+
+
+def test_non_migratory_birds():
+    """A bird that does not migrate is year-round however patchy its records."""
+    print("Testing non-migratory birds...")
+
+    summer_only = _curve((12, 40, 0.1))
+    assert _classify('House Sparrow', summer_only, 10)[:2] == ('resident', 'year-round')
+    assert _classify('Chipping Sparrow', summer_only, 10)[:2] == ('single-season', 'summer')
+    assert _classify('Rock Pigeon', summer_only, None)[:2] == ('resident', 'year-round')
+    assert _classify('Northern Bobwhite', summer_only, 2)[0] == 'vagrant'
+    assert _classify('Spruce Grouse', _curve((12, 40, 0.004)), 9)[0] == 'vagrant'
+    print("  ✓ Regular ones are residents, scarce ones stay vagrant")
+
+    print("✓ All non-migratory tests passed\n")
+
+
 if __name__ == "__main__":
     print("=" * 60)
     print("Migration Classification Algorithm Test Suite")
@@ -345,6 +414,8 @@ if __name__ == "__main__":
     test_irregular_classification()
     test_edge_cases()
     test_real_world_patterns()
+    test_regular_birds_with_unusual_gaps()
+    test_non_migratory_birds()
 
     print("=" * 60)
     print("✓ ALL TESTS PASSED!")

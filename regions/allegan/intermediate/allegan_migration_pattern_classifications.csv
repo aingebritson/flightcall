@@ -44,12 +44,12 @@ Ruddy Duck,two-passage-migrant,two-passage,0.107867,0.0,0.0,39,2,18-37;44-12,sum
 Helmeted Guineafowl,vagrant,irregular,0.001704,0.0,0.0,1,1,0-47,winter,No,low_peak_frequency|low_annual_presence
 Northern Bobwhite,vagrant,irregular,0.001862,0.0,0.0,8,1,0-47,winter,No,low_peak_frequency|low_annual_presence
 Wild Turkey,resident,year-round,0.132645,0.015326,0.1155,48,0,,,No,seasonal_variation|min_max_near_boundary
-Ruffed Grouse,single-season,summer,0.007149,0.0,0.0,32,1,19-13,winter,No,
-Ring-necked Pheasant,single-season,winter,0.050233,0.001054,0.021,48,1,28-33,summer,No,overwintering
+Ruffed Grouse,resident,year-round,0.007149,0.0,0.0,32,1,19-13,winter,No,non_migratory
+Ring-necked Pheasant,resident,year-round,0.050233,0.001054,0.021,48,1,28-33,summer,No,overwintering|non_migratory
 Chukar,vagrant,irregular,0.0015,0.0,0.0,2,1,0-47,winter,No,low_peak_frequency|low_annual_presence
 Rock Pigeon,resident,year-round,0.098808,0.017204,0.1741,48,0,,,No,seasonal_variation|min_max_near_boundary
 Band-tailed Pigeon,vagrant,irregular,0.0015,0.0,0.0,2,1,0-47,winter,No,low_peak_frequency|low_annual_presence
-Eurasian Collared-Dove,single-season,summer,0.012472,0.0,0.0,25,1,8-6,winter,No,
+Eurasian Collared-Dove,resident,year-round,0.012472,0.0,0.0,25,1,8-6,winter,No,non_migratory
 African Collared-Dove,vagrant,irregular,0.00137,0.0,0.0,1,1,0-47,winter,No,low_peak_frequency|low_annual_presence
 Mourning Dove,resident,year-round,0.477477,0.163636,0.3427,48,0,,,No,seasonal_variation
 Yellow-billed Cuckoo,single-season,summer,0.114818,0.0,0.0,20,1,29-17,winter,No,
@@ -78,7 +78,7 @@ Hudsonian Godwit,vagrant,irregular,0.002107,0.0,0.0,4,1,0-47,winter,No,low_peak_
 Marbled Godwit,vagrant,irregular,0.034074,0.0,0.0,5,2,24-31;33-22,summer|winter,No,low_annual_presence
 Short-billed Dowitcher,two-passage-migrant,two-passage,0.037331,0.0,0.0,12,2,19-24;32-16,summer|winter,No,classic_bimodal|low_presence
 Long-billed Dowitcher,vagrant,irregular,0.01039,0.0,0.0,7,2,16-38;40-14,summer|winter,No,
-American Woodcock,vagrant,irregular,0.038502,0.0,0.0,34,3,20-23;25-39;41-8,summer|summer|winter,No,three_valleys_irregular
+American Woodcock,two-passage-migrant,two-passage,0.038502,0.0,0.0,34,2,20-39;41-8,summer|winter,No,classic_bimodal|best_fit_season
 Wilson's Snipe,two-passage-migrant,two-passage,0.108036,0.0,0.0,40,2,17-29;42-9,summer|winter,No,classic_bimodal
 Wilson's Phalarope,vagrant,irregular,0.015091,0.0,0.0,9,1,19-15,winter,No,
 Red-necked Phalarope,vagrant,irregular,0.002963,0.0,0.0,4,1,0-47,winter,No,low_peak_frequency|low_annual_presence
@@ -114,12 +114,12 @@ Ring-billed Gull,resident,year-round,0.302288,0.024043,0.0795,48,0,,,No,seasonal
 American Herring Gull,single-season,winter,0.258621,0.028594,0.1106,48,1,16-19,summer,No,overwintering
 Great Black-backed Gull,single-season,winter,0.081277,0.002383,0.0293,48,1,12-22,summer,No,overwintering
 Glaucous Gull,two-passage-migrant,two-passage,0.019565,0.0,0.0,22,2,1-8;14-40,winter|summer,Yes,classic_bimodal
-Lesser Black-backed Gull,vagrant,irregular,0.02451,0.0,0.0,41,4,1-9;15-20;22-26;29-32,winter|summer|summer|summer,No,many_valleys
+Lesser Black-backed Gull,two-passage-migrant,two-passage,0.02451,0.0,0.0,41,2,1-9;15-32,winter|summer,No,classic_bimodal|best_fit_season
 Iceland Gull,single-season,winter,0.021073,0.0,0.0,21,1,0-39,summer,Yes,overwintering
 Caspian Tern,single-season,summer,0.098808,0.0,0.0,26,1,36-12,winter,No,
 Black Tern,single-season,summer,0.009091,0.0,0.0,15,1,23-18,winter,No,
 Forster's Tern,single-season,summer,0.034602,0.0,0.0,25,1,39-25,winter,No,
-Common Tern,vagrant,irregular,0.046713,0.0,0.0,25,3,19-22;24-27;38-17,summer|summer|winter,No,three_valleys_irregular
+Common Tern,two-passage-migrant,two-passage,0.046713,0.0,0.0,25,2,19-27;38-17,summer|winter,No,classic_bimodal|best_fit_season
 Pied-billed Grebe,single-season,summer,0.071628,0.001134,0.0158,48,1,0-8,winter,No,
 Horned Grebe,two-passage-migrant,two-passage,0.089869,0.0,0.0,32,2,0-6;16-36,winter|summer,Yes,classic_bimodal
 Red-necked Grebe,two-passage-migrant,two-passage,0.006536,0.0,0.0,12,2,10-38;42-8,summer|winter,No,classic_bimodal|low_presence
@@ -158,9 +158,9 @@ Swainson's Hawk,vagrant,irregular,0.001788,0.0,0.0,3,1,0-47,winter,No,low_peak_f
 Red-tailed Hawk,resident,year-round,0.170606,0.076792,0.4501,48,0,,,No,seasonal_variation
 Rough-legged Hawk,single-season,winter,0.08913,0.0,0.0,30,1,16-39,summer,Yes,overwintering
 Ferruginous Hawk,vagrant,irregular,0.0015,0.0,0.0,6,1,0-47,winter,No,low_peak_frequency|low_annual_presence
-Eastern Screech-Owl,vagrant,irregular,0.020179,0.0,0.0,47,2,11-17;20-23,mixed|summer,No,two_valleys_close
+Eastern Screech-Owl,resident,year-round,0.020179,0.0,0.0,47,2,11-17;20-23,mixed|summer,No,two_valleys_close|non_migratory
 Snowy Owl,single-season,winter,0.038835,0.0,0.0,25,1,12-43,summer,Yes,overwintering
-Great Horned Owl,vagrant,irregular,0.019656,0.001495,0.076,48,2,23-28;35-41,summer|mixed,No,two_valleys_close
+Great Horned Owl,resident,year-round,0.019656,0.001495,0.076,48,2,23-28;35-41,summer|mixed,No,two_valleys_close|non_migratory
 Barred Owl,resident,year-round,0.031052,0.0,0.0,47,0,,,No,seasonal_variation|min_max_near_boundary
 Long-eared Owl,vagrant,irregular,0.01087,0.0,0.0,11,1,0-44,summer,Yes,overwintering|low_presence|low_annual_presence
 Short-eared Owl,single-season,winter,0.028261,0.0,0.0,26,1,15-39,summer,Yes,overwintering

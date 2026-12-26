@@ -1522,19 +1522,13 @@
   {
     "name": "Barred Owl",
     "code": "barowl",
-    "category": "vagrant",
+    "category": "resident",
     "flags": [
-      "two_valleys_close"
+      "two_valleys_close",
+      "non_migratory"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "November 15-21",
-      "last_appears": "December 22-31",
-      "years_present": 9,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0089286,
@@ -2746,20 +2740,19 @@
   {
     "name": "Blue-gray Gnatcatcher",
     "code": "blugna",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular",
-      "low_presence"
+      "classic_bimodal",
+      "low_presence",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 1-7",
-      "peak": "May 15-21",
-      "last_appears": "November 1-7",
-      "years_present": 7,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 1-7",
+      "spring_peak": "May 15-21",
+      "spring_departure": "May 22-31",
+      "fall_arrival": "October 15-21",
+      "fall_peak": "October 15-21",
+      "fall_departure": "October 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -4119,14 +4112,13 @@
   {
     "name": "Canada Jay",
     "code": "canjay",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "low_presence"
+      "low_presence",
+      "non_migratory"
     ],
     "timing": {
-      "arrival": "July 15-21",
-      "peak": "August 8-14",
-      "departure": "August 8-14"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0,
@@ -4248,19 +4240,18 @@
   {
     "name": "Canvasback",
     "code": "canvas",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "April 22-30",
-      "last_appears": "December 15-21",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "April 1-7",
+      "spring_peak": "April 22-30",
+      "spring_departure": "May 22-31",
+      "fall_arrival": "October 22-31",
+      "fall_peak": "December 1-7",
+      "fall_departure": "December 1-7"
     },
     "weekly_frequency": [
       0.0089286,
@@ -4512,19 +4503,14 @@
   {
     "name": "Cedar Waxwing",
     "code": "cedwax",
-    "category": "vagrant",
+    "category": "single-season",
     "flags": [
-      "two_valleys_same_season"
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
+      "arrival": "May 15-21",
       "peak": "July 8-14",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "departure": "November 8-14"
     },
     "weekly_frequency": [
       0.0178571,
@@ -4836,19 +4822,18 @@
   {
     "name": "Clay-colored Sparrow",
     "code": "claspa",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 1-7",
-      "peak": "May 8-14",
-      "last_appears": "November 8-14",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 1-7",
+      "spring_peak": "May 8-14",
+      "spring_departure": "July 8-14",
+      "fall_arrival": "August 15-21",
+      "fall_peak": "September 8-14",
+      "fall_departure": "September 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -5665,19 +5650,18 @@
   {
     "name": "Dark-eyed Junco",
     "code": "darjun",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "April 15-21",
-      "last_appears": "December 15-21",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "March 22-31",
+      "spring_peak": "April 15-21",
+      "spring_departure": "May 8-14",
+      "fall_arrival": "October 1-7",
+      "fall_peak": "October 8-14",
+      "fall_departure": "November 15-21"
     },
     "weekly_frequency": [
       0.0178571,
@@ -7010,19 +6994,18 @@
   {
     "name": "Gadwall",
     "code": "gadwal",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "April 15-21",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "April 8-14",
+      "spring_peak": "April 15-21",
+      "spring_departure": "June 15-21",
+      "fall_arrival": "August 22-31",
+      "fall_peak": "October 22-31",
+      "fall_departure": "November 15-21"
     },
     "weekly_frequency": [
       0.0015,
@@ -7603,19 +7586,14 @@
   {
     "name": "Great Blue Heron",
     "code": "greher",
-    "category": "vagrant",
+    "category": "single-season",
     "flags": [
-      "two_valleys_same_season"
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "March 22-31",
+      "arrival": "April 1-7",
       "peak": "August 22-31",
-      "last_appears": "December 8-14",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "departure": "October 22-31"
     },
     "weekly_frequency": [
       0.0,
@@ -7732,19 +7710,14 @@
   {
     "name": "Great Egret",
     "code": "greegr",
-    "category": "vagrant",
+    "category": "single-season",
     "flags": [
-      "two_valleys_close"
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "April 8-14",
+      "arrival": "April 8-14",
       "peak": "August 15-21",
-      "last_appears": "November 22-30",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "departure": "September 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -7864,19 +7837,13 @@
   {
     "name": "Great Horned Owl",
     "code": "grehor",
-    "category": "vagrant",
+    "category": "resident",
     "flags": [
-      "three_valleys_irregular"
+      "three_valleys_irregular",
+      "non_migratory"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "February 1-7",
-      "peak": "November 15-21",
-      "last_appears": "November 15-21",
-      "years_present": 8,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0,
@@ -9771,19 +9738,18 @@
   {
     "name": "Least Sandpiper",
     "code": "leasan",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 1-7",
-      "peak": "August 22-31",
-      "last_appears": "September 22-30",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 8-14",
+      "spring_peak": "May 15-21",
+      "spring_departure": "May 22-31",
+      "fall_arrival": "August 15-21",
+      "fall_peak": "August 22-31",
+      "fall_departure": "September 1-7"
     },
     "weekly_frequency": [
       0.0,
@@ -10039,19 +10005,18 @@
   {
     "name": "Lincoln's Sparrow",
     "code": "linspa",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "September 8-14",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "December 22-31",
+      "spring_peak": "March 8-14",
+      "spring_departure": "March 8-14",
+      "fall_arrival": "July 15-21",
+      "fall_peak": "September 8-14",
+      "fall_departure": "October 15-21"
     },
     "weekly_frequency": [
       0.0267857,
@@ -13534,19 +13499,18 @@
   {
     "name": "Red Crossbill",
     "code": "redcro",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "March 15-21",
-      "last_appears": "December 15-21",
-      "years_present": 9,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "February 1-7",
+      "spring_peak": "March 15-21",
+      "spring_departure": "March 22-31",
+      "fall_arrival": "October 15-21",
+      "fall_peak": "November 15-21",
+      "fall_departure": "November 22-30"
     },
     "weekly_frequency": [
       0.0015,
@@ -13735,14 +13699,13 @@
   {
     "name": "Red-bellied Woodpecker",
     "code": "redwoo",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "September 8-14",
-      "winter_peak": "February 15-21",
-      "winter_departure": "May 22-31"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.1071429,
@@ -13982,19 +13945,18 @@
   {
     "name": "Red-headed Woodpecker",
     "code": "rewood",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 1-7",
-      "peak": "May 15-21",
-      "last_appears": "November 1-7",
-      "years_present": 8,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 1-7",
+      "spring_peak": "May 15-21",
+      "spring_departure": "May 22-31",
+      "fall_arrival": "September 1-7",
+      "fall_peak": "October 1-7",
+      "fall_departure": "October 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -15283,14 +15245,13 @@
   {
     "name": "Ruffed Grouse",
     "code": "rufgro",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "August 8-14",
-      "winter_peak": "November 15-21",
-      "winter_departure": "June 8-14"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0446429,
@@ -16128,14 +16089,13 @@
   {
     "name": "Sharp-tailed Grouse",
     "code": "shagro",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "October 22-31",
-      "winter_peak": "February 22-28",
-      "winter_departure": "April 8-14"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0267857,
@@ -18351,14 +18311,13 @@
   {
     "name": "White-breasted Nuthatch",
     "code": "whinut",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "July 8-14",
-      "winter_peak": "October 8-14",
-      "winter_departure": "May 8-14"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.1428571,
@@ -18869,14 +18828,13 @@
   {
     "name": "Wild Turkey",
     "code": "wiltur",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "November 8-14",
-      "winter_peak": "January 22-31",
-      "winter_departure": "May 8-14"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0357143,

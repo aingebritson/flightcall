@@ -6781,14 +6781,13 @@
   {
     "name": "Eastern Screech-Owl",
     "code": "easowl",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "September 8-14",
-      "winter_peak": "April 15-21",
-      "winter_departure": "May 22-31"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0087749,
@@ -7088,15 +7087,14 @@
   {
     "name": "Eurasian Collared-Dove",
     "code": "eurdov",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
       "overwintering",
-      "two_summer_valleys_merged"
+      "two_summer_valleys_merged",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "January 1-7",
-      "winter_peak": "March 1-7",
-      "winter_departure": "March 1-7"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0037125,
@@ -8636,14 +8634,13 @@
   {
     "name": "Great Horned Owl",
     "code": "greowl",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "August 15-21",
-      "winter_peak": "December 15-21",
-      "winter_departure": "May 8-14"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0074249,
@@ -14788,19 +14785,15 @@
   {
     "name": "Purple Sandpiper",
     "code": "pursan",
-    "category": "vagrant",
+    "category": "single-season",
     "flags": [
-      "two_valleys_close"
+      "overwintering",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "November 22-30",
-      "last_appears": "December 22-31",
-      "years_present": 8,
-      "last_year_observed": 2024,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "winter_arrival": "October 22-31",
+      "winter_peak": "November 22-30",
+      "winter_departure": "January 8-14"
     },
     "weekly_frequency": [
       0.0219372,
