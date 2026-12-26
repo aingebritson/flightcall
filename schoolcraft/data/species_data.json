@@ -3823,17 +3823,23 @@
   {
     "name": "Canada Jay",
     "code": "canjay",
-    "category": "single-season",
-    "pattern": "fall",
+    "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "three_valley_migrant",
       "stray_records",
-      "stray_records"
+      "stray_records",
+      "non_migratory"
     ],
     "timing": {
-      "fall_arrival": "September 1-7",
-      "fall_peak": "November 1-7",
-      "fall_departure": "November 1-7"
+      "status": "irregular",
+      "first_appears": "February 1-7",
+      "peak": "November 1-7",
+      "last_appears": "December 22-31",
+      "years_present": 5,
+      "last_year_observed": 2022,
+      "presence_window_start": 2016,
+      "presence_window_end": 2025
     },
     "weekly_frequency": [
       0.0,

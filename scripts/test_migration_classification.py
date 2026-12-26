@@ -425,6 +425,12 @@ def test_non_migratory_birds():
     assert _classify('Spruce Grouse', _curve((12, 40, 0.004)), 9)[0] == 'vagrant'
     print("  ✓ Regular ones are residents, scarce ones stay vagrant")
 
+    # Recorded in 4 or 5 years: too few to say it is always here, but never migrating
+    for years in (4, 5):
+        assert _classify('Great Horned Owl', summer_only, years)[:2] == ('vagrant', 'irregular')
+        assert _classify('Chipping Sparrow', summer_only, years)[1] == 'summer'
+    print("  ✓ Ones that are not regular get no migration dates")
+
     print("✓ All non-migratory tests passed\n")
 
 

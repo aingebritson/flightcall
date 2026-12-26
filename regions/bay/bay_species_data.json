@@ -16484,13 +16484,20 @@
   {
     "name": "Ruffed Grouse",
     "code": "rufgro",
-    "category": "single-season",
-    "pattern": "spring",
-    "flags": [],
+    "category": "vagrant",
+    "pattern": "irregular",
+    "flags": [
+      "non_migratory"
+    ],
     "timing": {
-      "spring_arrival": "May 8-14",
-      "spring_peak": "May 8-14",
-      "spring_departure": "May 8-14"
+      "status": "irregular",
+      "first_appears": "January 15-21",
+      "peak": "May 8-14",
+      "last_appears": "November 22-30",
+      "years_present": 5,
+      "last_year_observed": 2022,
+      "presence_window_start": 2016,
+      "presence_window_end": 2025
     },
     "weekly_frequency": [
       0.0,
