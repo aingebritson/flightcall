@@ -1,0 +1,56 @@
+{
+  "species": {
+    "common_name": "Prothonotary Warbler",
+    "code": "prowar",
+    "scientific_name": "Protonotaria citrea"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0002,
+    "total_detections": 1,
+    "total_checklists_with_species": 1,
+    "total_checklists_countywide": 5488,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 1,
+    "highest_occurrence_rate": 0.0095
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L5942778",
+      "name": "Pinney Bridge Rd.",
+      "coordinates": {
+        "latitude": 45.0113003,
+        "longitude": -85.0458226
+      },
+      "occurrence": {
+        "rate": 0.0095,
+        "lift": 52.27,
+        "detection_count": 1,
+        "total_checklists": 105,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0385
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0556,
+        "7": 0.0,
+        "8": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:06:47.014898Z",
+    "data_version": "Dec-2025"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "species": {
+    "common_name": "Red-necked Phalarope",
+    "code": "redpha",
+    "scientific_name": "Phalaropus lobatus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0009,
+    "total_detections": 5,
+    "total_checklists_with_species": 5,
+    "total_checklists_countywide": 5488,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 5,
+    "highest_occurrence_rate": 0.0226
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L11751746",
+      "name": "Bellaire WWTP",
+      "coordinates": {
+        "latitude": 44.969589,
+        "longitude": -85.208182
+      },
+      "occurrence": {
+        "rate": 0.0226,
+        "lift": 24.8,
+        "detection_count": 4,
+        "total_checklists": 177,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0606,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.1333,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L882298",
+      "name": "Elk Rapids Treatment Ponds",
+      "coordinates": {
+        "latitude": 44.914918,
+        "longitude": -85.3955698
+      },
+      "occurrence": {
+        "rate": 0.0044,
+        "lift": 4.79,
+        "detection_count": 1,
+        "total_checklists": 229,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0091,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0192,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:06:46.988985Z",
+    "data_version": "Dec-2025"
+  }
+}

@@ -1,0 +1,680 @@
+{
+  "species": {
+    "common_name": "Northern Waterthrush",
+    "code": "norwat",
+    "scientific_name": "Parkesia noveboracensis"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0525,
+    "total_detections": 288,
+    "total_checklists_with_species": 288,
+    "total_checklists_countywide": 5488,
+    "hotspots_detected": 18
+  },
+  "summary": {
+    "total_hotspots_detected": 18,
+    "total_detections": 288,
+    "highest_occurrence_rate": 0.1773
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L859948",
+      "name": "Grass River Natural Area",
+      "coordinates": {
+        "latitude": 44.9093258,
+        "longitude": -85.2212477
+      },
+      "occurrence": {
+        "rate": 0.1773,
+        "lift": 3.38,
+        "detection_count": 200,
+        "total_checklists": 1128,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.8,
+        "max_count": 7
+      },
+      "seasonal": {
+        "spring": 0.285,
+        "summer": 0.2108,
+        "fall": 0.0086,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0667,
+        "5": 0.4883,
+        "6": 0.3333,
+        "7": 0.046,
+        "8": 0.02,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L7458915",
+      "name": "Antrim Creek Natural Area",
+      "coordinates": {
+        "latitude": 45.1764707,
+        "longitude": -85.3767085
+      },
+      "occurrence": {
+        "rate": 0.163,
+        "lift": 3.11,
+        "detection_count": 30,
+        "total_checklists": 184,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.3,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.375,
+        "summer": 0.0769,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "4": 0.0,
+        "5": 0.5,
+        "6": 0.1111,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L5942940",
+      "name": "Landslide Creek Wetlands",
+      "coordinates": {
+        "latitude": 45.0131207,
+        "longitude": -85.026103
+      },
+      "occurrence": {
+        "rate": 0.0994,
+        "lift": 1.89,
+        "detection_count": 16,
+        "total_checklists": 161,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.5,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.1633,
+        "summer": 0.0,
+        "fall": 0.0
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.1882,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 4,
+      "locality_id": "L859939",
+      "name": "Warner Creek Pathway",
+      "coordinates": {
+        "latitude": 45.0854602,
+        "longitude": -84.9392402
+      },
+      "occurrence": {
+        "rate": 0.0862,
+        "lift": 1.64,
+        "detection_count": 5,
+        "total_checklists": 58,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.4,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.2,
+        "summer": 0.0526,
+        "fall": 0.0
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.2857,
+        "6": 0.0909,
+        "7": 0.0,
+        "8": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 5,
+      "locality_id": "L11789790",
+      "name": "Toad Lake Rd.",
+      "coordinates": {
+        "latitude": 45.136179,
+        "longitude": -85.294931
+      },
+      "occurrence": {
+        "rate": 0.0857,
+        "lift": 1.63,
+        "detection_count": 6,
+        "total_checklists": 70,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.2,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0667,
+        "summer": 0.1429,
+        "fall": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.125,
+        "6": 0.1905,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 6,
+      "locality_id": "L2327205",
+      "name": "Jordan River Rd.",
+      "coordinates": {
+        "latitude": 45.0396114,
+        "longitude": -84.9716091
+      },
+      "occurrence": {
+        "rate": 0.0598,
+        "lift": 1.14,
+        "detection_count": 7,
+        "total_checklists": 117,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.6,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0204,
+        "summer": 0.08,
+        "fall": 0.125
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0217,
+        "6": 0.0976,
+        "7": 0.0,
+        "8": 0.2222,
+        "9": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 7,
+      "locality_id": "L5942778",
+      "name": "Pinney Bridge Rd.",
+      "coordinates": {
+        "latitude": 45.0113003,
+        "longitude": -85.0458226
+      },
+      "occurrence": {
+        "rate": 0.0571,
+        "lift": 1.09,
+        "detection_count": 6,
+        "total_checklists": 105,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.2,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0811,
+        "summer": 0.0
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0938,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+      }
+    },
+    {
+      "rank": 8,
+      "locality_id": "L3831532",
+      "name": "Torch Bay Nature Trail",
+      "coordinates": {
+        "latitude": 45.076874,
+        "longitude": -85.3631744
+      },
+      "occurrence": {
+        "rate": 0.0536,
+        "lift": 1.02,
+        "detection_count": 3,
+        "total_checklists": 56,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.1364,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "4": 0.2222,
+        "5": 0.0769,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 9,
+      "locality_id": "L1456609",
+      "name": "Milton Twp. Park",
+      "coordinates": {
+        "latitude": 44.9296284,
+        "longitude": -85.361089
+      },
+      "occurrence": {
+        "rate": 0.0357,
+        "lift": 0.68,
+        "detection_count": 1,
+        "total_checklists": 28,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0714,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.25,
+        "8": 0.0
+      }
+    },
+    {
+      "rank": 10,
+      "locality_id": "L882298",
+      "name": "Elk Rapids Treatment Ponds",
+      "coordinates": {
+        "latitude": 44.914918,
+        "longitude": -85.3955698
+      },
+      "occurrence": {
+        "rate": 0.0175,
+        "lift": 0.33,
+        "detection_count": 4,
+        "total_checklists": 229,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0519,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "3": 0.0,
+        "4": 0.069,
+        "5": 0.0556,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 11,
+      "locality_id": "L14388601",
+      "name": "Lake Bellaire--Eckhardt Rd. public access",
+      "coordinates": {
+        "latitude": 44.979535,
+        "longitude": -85.25136
+      },
+      "occurrence": {
+        "rate": 0.0154,
+        "lift": 0.29,
+        "detection_count": 1,
+        "total_checklists": 65,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0833,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "4": 0.0,
+        "6": 0.1667,
+        "7": 0.0,
+        "8": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 12,
+      "locality_id": "L5829218",
+      "name": "Dewey Fields",
+      "coordinates": {
+        "latitude": 44.903908,
+        "longitude": -85.268641
+      },
+      "occurrence": {
+        "rate": 0.0124,
+        "lift": 0.24,
+        "detection_count": 2,
+        "total_checklists": 161,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0263,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.069,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 13,
+      "locality_id": "L6440460",
+      "name": "Fisherman's Paradise boat launch",
+      "coordinates": {
+        "latitude": 44.9470225,
+        "longitude": -85.2057968
+      },
+      "occurrence": {
+        "rate": 0.012,
+        "lift": 0.23,
+        "detection_count": 1,
+        "total_checklists": 83,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0625,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0833,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 14,
+      "locality_id": "L11351867",
+      "name": "Cedar River Natural Area",
+      "coordinates": {
+        "latitude": 44.9766312,
+        "longitude": -85.1883316
+      },
+      "occurrence": {
+        "rate": 0.0095,
+        "lift": 0.18,
+        "detection_count": 1,
+        "total_checklists": 105,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0238,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0588,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 15,
+      "locality_id": "L6344551",
+      "name": "Johnson Pond",
+      "coordinates": {
+        "latitude": 44.898648,
+        "longitude": -85.055199
+      },
+      "occurrence": {
+        "rate": 0.0093,
+        "lift": 0.18,
+        "detection_count": 2,
+        "total_checklists": 214,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0222,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0667,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 16,
+      "locality_id": "L3648399",
+      "name": "Torch Bay Beach",
+      "coordinates": {
+        "latitude": 45.077646,
+        "longitude": -85.3695953
+      },
+      "occurrence": {
+        "rate": 0.0088,
+        "lift": 0.17,
+        "detection_count": 1,
+        "total_checklists": 113,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0286,
+        "winter": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.125,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 17,
+      "locality_id": "L11751746",
+      "name": "Bellaire WWTP",
+      "coordinates": {
+        "latitude": 44.969589,
+        "longitude": -85.208182
+      },
+      "occurrence": {
+        "rate": 0.0056,
+        "lift": 0.11,
+        "detection_count": 1,
+        "total_checklists": 177,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0137,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0435,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 18,
+      "locality_id": "L7205582",
+      "name": "Campbell Rd. wetland",
+      "coordinates": {
+        "latitude": 44.9609832,
+        "longitude": -85.3661137
+      },
+      "occurrence": {
+        "rate": 0.0018,
+        "lift": 0.03,
+        "detection_count": 1,
+        "total_checklists": 556,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0034,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0085,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:06:46.979012Z",
+    "data_version": "Dec-2025"
+  }
+}

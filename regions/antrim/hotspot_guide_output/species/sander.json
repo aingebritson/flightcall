@@ -1,0 +1,137 @@
+{
+  "species": {
+    "common_name": "Sanderling",
+    "code": "sander",
+    "scientific_name": "Calidris alba"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0018,
+    "total_detections": 10,
+    "total_checklists_with_species": 10,
+    "total_checklists_countywide": 5488,
+    "hotspots_detected": 3
+  },
+  "summary": {
+    "total_hotspots_detected": 3,
+    "total_detections": 10,
+    "highest_occurrence_rate": 0.0179
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L3831532",
+      "name": "Torch Bay Nature Trail",
+      "coordinates": {
+        "latitude": 45.076874,
+        "longitude": -85.3631744
+      },
+      "occurrence": {
+        "rate": 0.0179,
+        "lift": 9.8,
+        "detection_count": 1,
+        "total_checklists": 56,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0714,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.1667,
+        "7": 0.0,
+        "8": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L2392999",
+      "name": "Elk Rapids Harbor",
+      "coordinates": {
+        "latitude": 44.9006021,
+        "longitude": -85.4165018
+      },
+      "occurrence": {
+        "rate": 0.0112,
+        "lift": 6.13,
+        "detection_count": 7,
+        "total_checklists": 627,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 9.4,
+        "max_count": 50
+      },
+      "seasonal": {
+        "spring": 0.0121,
+        "summer": 0.0909,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0536,
+        "6": 0.1538,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L7458915",
+      "name": "Antrim Creek Natural Area",
+      "coordinates": {
+        "latitude": 45.1764707,
+        "longitude": -85.3767085
+      },
+      "occurrence": {
+        "rate": 0.0109,
+        "lift": 5.97,
+        "detection_count": 2,
+        "total_checklists": 184,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 3.0,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0299,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.1176,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:06:46.974910Z",
+    "data_version": "Dec-2025"
+  }
+}

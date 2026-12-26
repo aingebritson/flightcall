@@ -1,0 +1,100 @@
+{
+  "species": {
+    "common_name": "Yellow-bellied Flycatcher",
+    "code": "yelfly",
+    "scientific_name": "Empidonax flaviventris"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0004,
+    "total_detections": 2,
+    "total_checklists_with_species": 2,
+    "total_checklists_countywide": 5488,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 2,
+    "highest_occurrence_rate": 0.0081
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L11959862",
+      "name": "Maplehurst Natural Area",
+      "coordinates": {
+        "latitude": 44.9448451,
+        "longitude": -85.3330851
+      },
+      "occurrence": {
+        "rate": 0.0081,
+        "lift": 22.31,
+        "detection_count": 1,
+        "total_checklists": 123,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0213,
+        "summer": 0.0,
+        "fall": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0303,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L859948",
+      "name": "Grass River Natural Area",
+      "coordinates": {
+        "latitude": 44.9093258,
+        "longitude": -85.2212477
+      },
+      "occurrence": {
+        "rate": 0.0009,
+        "lift": 2.43,
+        "detection_count": 1,
+        "total_checklists": 1128,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0025,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0043,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:06:47.018320Z",
+    "data_version": "Dec-2025"
+  }
+}

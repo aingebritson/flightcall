@@ -1,0 +1,133 @@
+{
+  "species": {
+    "common_name": "Red-necked Grebe",
+    "code": "redgre",
+    "scientific_name": "Podiceps grisegena"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0024,
+    "total_detections": 12,
+    "total_checklists_with_species": 13,
+    "total_checklists_countywide": 5488,
+    "hotspots_detected": 4
+  },
+  "summary": {
+    "total_hotspots_detected": 3,
+    "total_detections": 12,
+    "highest_occurrence_rate": 0.1034
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L10297536",
+      "name": "Clam Lake boat launch",
+      "coordinates": {
+        "latitude": 44.9326032,
+        "longitude": -85.2517298
+      },
+      "occurrence": {
+        "rate": 0.1034,
+        "lift": 43.67,
+        "detection_count": 3,
+        "total_checklists": 29,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 7.0,
+        "max_count": 7
+      },
+      "seasonal": {
+        "fall": 0.5,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "7": 0.0,
+        "8": 0.75,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L2392999",
+      "name": "Elk Rapids Harbor",
+      "coordinates": {
+        "latitude": 44.9006021,
+        "longitude": -85.4165018
+      },
+      "occurrence": {
+        "rate": 0.0112,
+        "lift": 4.71,
+        "detection_count": 7,
+        "total_checklists": 627,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.6,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.049,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0952,
+        "11": 0.06,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L7458915",
+      "name": "Antrim Creek Natural Area",
+      "coordinates": {
+        "latitude": 45.1764707,
+        "longitude": -85.3767085
+      },
+      "occurrence": {
+        "rate": 0.0109,
+        "lift": 4.59,
+        "detection_count": 2,
+        "total_checklists": 184,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 3.5,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0299,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0833,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:06:47.008112Z",
+    "data_version": "Dec-2025"
+  }
+}

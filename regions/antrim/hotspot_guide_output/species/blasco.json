@@ -1,0 +1,94 @@
+{
+  "species": {
+    "common_name": "Black Scoter",
+    "code": "blasco",
+    "scientific_name": "Melanitta americana"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0013,
+    "total_detections": 7,
+    "total_checklists_with_species": 7,
+    "total_checklists_countywide": 5488,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 7,
+    "highest_occurrence_rate": 0.1875
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L14386964",
+      "name": "Milton Twp. Waterfront Park",
+      "coordinates": {
+        "latitude": 44.929016,
+        "longitude": -85.368754
+      },
+      "occurrence": {
+        "rate": 0.1875,
+        "lift": 147.0,
+        "detection_count": 3,
+        "total_checklists": 16,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "fall": 0.4286,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "11": 0.4286,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L2392999",
+      "name": "Elk Rapids Harbor",
+      "coordinates": {
+        "latitude": 44.9006021,
+        "longitude": -85.4165018
+      },
+      "occurrence": {
+        "rate": 0.0064,
+        "lift": 5.0,
+        "detection_count": 4,
+        "total_checklists": 627,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 4.2,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0208
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0909
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:06:47.014414Z",
+    "data_version": "Dec-2025"
+  }
+}
