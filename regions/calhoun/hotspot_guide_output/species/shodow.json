@@ -1,0 +1,100 @@
+{
+  "species": {
+    "common_name": "Short-billed Dowitcher",
+    "code": "shodow",
+    "scientific_name": "Limnodromus griseus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0002,
+    "total_detections": 4,
+    "total_checklists_with_species": 4,
+    "total_checklists_countywide": 22469,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 4,
+    "highest_occurrence_rate": 0.0101
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L3859905",
+      "name": "23 Mile Rd. flooded field",
+      "coordinates": {
+        "latitude": 42.384158,
+        "longitude": -84.8503116
+      },
+      "occurrence": {
+        "rate": 0.0101,
+        "lift": 56.74,
+        "detection_count": 1,
+        "total_checklists": 99,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.0222,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "8": 0.027,
+        "9": 0.0,
+        "10": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L12836004",
+      "name": "R Dr. N fields",
+      "coordinates": {
+        "latitude": 42.377993,
+        "longitude": -84.902748
+      },
+      "occurrence": {
+        "rate": 0.0056,
+        "lift": 31.32,
+        "detection_count": 3,
+        "total_checklists": 538,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0113,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0652,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:17:56.873398Z",
+    "data_version": "Dec-2025"
+  }
+}

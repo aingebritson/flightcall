@@ -1,0 +1,145 @@
+{
+  "species": {
+    "common_name": "American White Pelican",
+    "code": "amepel",
+    "scientific_name": "Pelecanus erythrorhynchos"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0002,
+    "total_detections": 5,
+    "total_checklists_with_species": 5,
+    "total_checklists_countywide": 22469,
+    "hotspots_detected": 3
+  },
+  "summary": {
+    "total_hotspots_detected": 3,
+    "total_detections": 5,
+    "highest_occurrence_rate": 0.0115
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L2131845",
+      "name": "Upper Brace Lake",
+      "coordinates": {
+        "latitude": 42.22768,
+        "longitude": -84.94116
+      },
+      "occurrence": {
+        "rate": 0.0115,
+        "lift": 51.46,
+        "detection_count": 3,
+        "total_checklists": 262,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 12.0,
+        "max_count": 12
+      },
+      "seasonal": {
+        "spring": 0.0192,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0405,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L2919550",
+      "name": "Brooks Nature Area",
+      "coordinates": {
+        "latitude": 42.240525,
+        "longitude": -84.9387352
+      },
+      "occurrence": {
+        "rate": 0.0016,
+        "lift": 7.26,
+        "detection_count": 1,
+        "total_checklists": 619,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 12.0,
+        "max_count": 12
+      },
+      "seasonal": {
+        "spring": 0.0033,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0077,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L2131158",
+      "name": "Duck Lake",
+      "coordinates": {
+        "latitude": 42.3905015,
+        "longitude": -84.7893476
+      },
+      "occurrence": {
+        "rate": 0.0008,
+        "lift": 3.63,
+        "detection_count": 1,
+        "total_checklists": 1238,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 5.0,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0303,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0556,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:17:56.877762Z",
+    "data_version": "Dec-2025"
+  }
+}

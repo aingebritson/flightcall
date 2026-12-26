@@ -1,0 +1,105 @@
+{
+  "species": {
+    "common_name": "Western Meadowlark",
+    "code": "wesmea",
+    "scientific_name": "Sturnella neglecta"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0008,
+    "total_detections": 19,
+    "total_checklists_with_species": 19,
+    "total_checklists_countywide": 22469,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 19,
+    "highest_occurrence_rate": 0.0299
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L28362756",
+      "name": "B Dr N fields",
+      "coordinates": {
+        "latitude": 42.261468,
+        "longitude": -84.821155
+      },
+      "occurrence": {
+        "rate": 0.0299,
+        "lift": 35.3,
+        "detection_count": 16,
+        "total_checklists": 536,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.1616,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.2727,
+        "7": 0.0227,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L3950687",
+      "name": "P Drive N between 19.5 and 21 Mile",
+      "coordinates": {
+        "latitude": 42.3632371,
+        "longitude": -84.906292
+      },
+      "occurrence": {
+        "rate": 0.0089,
+        "lift": 10.53,
+        "detection_count": 3,
+        "total_checklists": 337,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0175,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0169,
+        "4": 0.025,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:17:56.874491Z",
+    "data_version": "Dec-2025"
+  }
+}

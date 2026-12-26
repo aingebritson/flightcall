@@ -1,0 +1,105 @@
+{
+  "species": {
+    "common_name": "Red-necked Grebe",
+    "code": "redgre",
+    "scientific_name": "Podiceps grisegena"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0024,
+    "total_detections": 54,
+    "total_checklists_with_species": 54,
+    "total_checklists_countywide": 22469,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 54,
+    "highest_occurrence_rate": 0.0404
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L2131158",
+      "name": "Duck Lake",
+      "coordinates": {
+        "latitude": 42.3905015,
+        "longitude": -84.7893476
+      },
+      "occurrence": {
+        "rate": 0.0404,
+        "lift": 16.81,
+        "detection_count": 50,
+        "total_checklists": 1238,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.4,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0248,
+        "summer": 0.0,
+        "fall": 0.0696,
+        "winter": 0.0233
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.005,
+        "4": 0.0538,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.1411,
+        "11": 0.0356,
+        "12": 0.0378
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L2919550",
+      "name": "Brooks Nature Area",
+      "coordinates": {
+        "latitude": 42.240525,
+        "longitude": -84.9387352
+      },
+      "occurrence": {
+        "rate": 0.0065,
+        "lift": 2.69,
+        "detection_count": 4,
+        "total_checklists": 619,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0226,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0541,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:17:56.853993Z",
+    "data_version": "Dec-2025"
+  }
+}

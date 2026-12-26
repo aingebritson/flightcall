@@ -1,0 +1,65 @@
+{
+  "species": {
+    "common_name": "Black Scoter",
+    "code": "blasco",
+    "scientific_name": "Melanitta americana"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0006,
+    "total_detections": 14,
+    "total_checklists_with_species": 14,
+    "total_checklists_countywide": 22469,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 14,
+    "highest_occurrence_rate": 0.0113
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L2131158",
+      "name": "Duck Lake",
+      "coordinates": {
+        "latitude": 42.3905015,
+        "longitude": -84.7893476
+      },
+      "occurrence": {
+        "rate": 0.0113,
+        "lift": 18.15,
+        "detection_count": 14,
+        "total_checklists": 1238,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0043,
+        "winter": 0.0399
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0061,
+        "11": 0.004,
+        "12": 0.0649
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:17:56.877181Z",
+    "data_version": "Dec-2025"
+  }
+}

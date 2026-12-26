@@ -1,0 +1,62 @@
+{
+  "species": {
+    "common_name": "American Goshawk",
+    "code": "amegos",
+    "scientific_name": "Astur atricapillus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0,
+    "total_detections": 1,
+    "total_checklists_with_species": 1,
+    "total_checklists_countywide": 22469,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 1,
+    "highest_occurrence_rate": 0.0135
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L2698973",
+      "name": "Pine Creek Wetlands",
+      "coordinates": {
+        "latitude": 42.0727429,
+        "longitude": -85.2866936
+      },
+      "occurrence": {
+        "rate": 0.0135,
+        "lift": 303.64,
+        "detection_count": 1,
+        "total_checklists": 74,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0417
+      },
+      "monthly": {
+        "1": 0.0909,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:17:56.872532Z",
+    "data_version": "Dec-2025"
+  }
+}

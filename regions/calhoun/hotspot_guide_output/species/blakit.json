@@ -1,0 +1,59 @@
+{
+  "species": {
+    "common_name": "Black-legged Kittiwake",
+    "code": "blakit",
+    "scientific_name": "Rissa tridactyla"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0,
+    "total_detections": 1,
+    "total_checklists_with_species": 1,
+    "total_checklists_countywide": 22469,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 1,
+    "highest_occurrence_rate": 0.0075
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L13524332",
+      "name": "Linear Park--Jackson St. access",
+      "coordinates": {
+        "latitude": 42.3373643,
+        "longitude": -85.2301604
+      },
+      "occurrence": {
+        "rate": 0.0075,
+        "lift": 167.68,
+        "detection_count": 1,
+        "total_checklists": 134,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.0,
+        "winter": 0.0089
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0208,
+        "3": 0.0,
+        "5": 0.0,
+        "8": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:17:56.878547Z",
+    "data_version": "Dec-2025"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "species": {
+    "common_name": "Snowy Owl",
+    "code": "snoowl",
+    "scientific_name": "Bubo scandiacus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0002,
+    "total_detections": 5,
+    "total_checklists_with_species": 5,
+    "total_checklists_countywide": 22469,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 5,
+    "highest_occurrence_rate": 0.0056
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L12836004",
+      "name": "R Dr. N fields",
+      "coordinates": {
+        "latitude": 42.377993,
+        "longitude": -84.902748
+      },
+      "occurrence": {
+        "rate": 0.0056,
+        "lift": 25.06,
+        "detection_count": 3,
+        "total_checklists": 538,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0197
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0476
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L2332495",
+      "name": "Kellogg Field--East Airport Rd.",
+      "coordinates": {
+        "latitude": 42.3010518,
+        "longitude": -85.2445807
+      },
+      "occurrence": {
+        "rate": 0.0012,
+        "lift": 5.55,
+        "detection_count": 2,
+        "total_checklists": 1618,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0013,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0058
+      },
+      "monthly": {
+        "1": 0.0179,
+        "2": 0.0,
+        "3": 0.0051,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:17:56.865024Z",
+    "data_version": "Dec-2025"
+  }
+}

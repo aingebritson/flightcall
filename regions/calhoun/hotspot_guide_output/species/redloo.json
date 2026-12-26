@@ -1,0 +1,65 @@
+{
+  "species": {
+    "common_name": "Red-throated Loon",
+    "code": "redloo",
+    "scientific_name": "Gavia stellata"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0003,
+    "total_detections": 7,
+    "total_checklists_with_species": 7,
+    "total_checklists_countywide": 22469,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 7,
+    "highest_occurrence_rate": 0.0057
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L2131158",
+      "name": "Duck Lake",
+      "coordinates": {
+        "latitude": 42.3905015,
+        "longitude": -84.7893476
+      },
+      "occurrence": {
+        "rate": 0.0057,
+        "lift": 18.15,
+        "detection_count": 7,
+        "total_checklists": 1238,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.009,
+        "summer": 0.0,
+        "fall": 0.0065,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0215,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0061,
+        "11": 0.0079,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:17:56.874367Z",
+    "data_version": "Dec-2025"
+  }
+}

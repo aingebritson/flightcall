@@ -1,0 +1,102 @@
+{
+  "species": {
+    "common_name": "Limpkin",
+    "code": "limpki",
+    "scientific_name": "Aramus guarauna"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0018,
+    "total_detections": 41,
+    "total_checklists_with_species": 41,
+    "total_checklists_countywide": 22469,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 41,
+    "highest_occurrence_rate": 0.0565
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L56262816",
+      "name": "Albion College kayak launch",
+      "coordinates": {
+        "latitude": 42.2402005,
+        "longitude": -84.7398776
+      },
+      "occurrence": {
+        "rate": 0.0565,
+        "lift": 30.96,
+        "detection_count": 10,
+        "total_checklists": 177,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.122,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.1364,
+        "11": 0.2917,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L1947678",
+      "name": "Whitehouse Nature Center",
+      "coordinates": {
+        "latitude": 42.2426647,
+        "longitude": -84.735674
+      },
+      "occurrence": {
+        "rate": 0.0087,
+        "lift": 4.79,
+        "detection_count": 31,
+        "total_checklists": 3545,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0308,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0041,
+        "10": 0.0697,
+        "11": 0.0521,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:17:56.879444Z",
+    "data_version": "Dec-2025"
+  }
+}

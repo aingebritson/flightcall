@@ -1,0 +1,52 @@
+{
+  "species": {
+    "common_name": "Ash-throated Flycatcher",
+    "code": "ashfly",
+    "scientific_name": "Myiarchus cinerascens"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0067,
+    "total_detections": 150,
+    "total_checklists_with_species": 150,
+    "total_checklists_countywide": 22469,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 150,
+    "highest_occurrence_rate": 0.8427
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L38856686",
+      "name": "stakeout Ash-throated Flycatcher, Battle Creek (2024-25)",
+      "coordinates": {
+        "latitude": 42.348496,
+        "longitude": -85.257151
+      },
+      "occurrence": {
+        "rate": 0.8427,
+        "lift": 126.23,
+        "detection_count": 150,
+        "total_checklists": 178,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "winter": 0.8523
+      },
+      "monthly": {
+        "1": 0.9643,
+        "12": 0.8311
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:17:56.879744Z",
+    "data_version": "Dec-2025"
+  }
+}

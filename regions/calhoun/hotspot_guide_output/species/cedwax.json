@@ -1,0 +1,2665 @@
+{
+  "species": {
+    "common_name": "Cedar Waxwing",
+    "code": "cedwax",
+    "scientific_name": "Bombycilla cedrorum"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.1412,
+    "total_detections": 3171,
+    "total_checklists_with_species": 3172,
+    "total_checklists_countywide": 22469,
+    "hotspots_detected": 75
+  },
+  "summary": {
+    "total_hotspots_detected": 74,
+    "total_detections": 3171,
+    "highest_occurrence_rate": 0.5714
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L14351647",
+      "name": "Grist Mill Park",
+      "coordinates": {
+        "latitude": 42.1472099,
+        "longitude": -84.801321
+      },
+      "occurrence": {
+        "rate": 0.5714,
+        "lift": 4.05,
+        "detection_count": 8,
+        "total_checklists": 14,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 2.9,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.4444,
+        "summer": 0.8
+      },
+      "monthly": {
+        "5": 0.5,
+        "6": 1.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L28690300",
+      "name": "Curtis Whitaker Dog Park",
+      "coordinates": {
+        "latitude": 42.267845,
+        "longitude": -85.249092
+      },
+      "occurrence": {
+        "rate": 0.4583,
+        "lift": 3.25,
+        "detection_count": 11,
+        "total_checklists": 24,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 5.0,
+        "max_count": 10
+      },
+      "seasonal": {
+        "spring": 0.3333,
+        "fall": 0.75,
+        "winter": 0.1667
+      },
+      "monthly": {
+        "1": 0.25,
+        "3": 0.0,
+        "4": 0.5,
+        "11": 0.5
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L15259573",
+      "name": "Roadside Park/North Country Trail boardwalk",
+      "coordinates": {
+        "latitude": 42.1484702,
+        "longitude": -84.8053396
+      },
+      "occurrence": {
+        "rate": 0.4286,
+        "lift": 3.04,
+        "detection_count": 6,
+        "total_checklists": 14,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 7.0,
+        "max_count": 14
+      },
+      "seasonal": {
+        "fall": 0.5
+      },
+      "monthly": {
+        "8": 0.75,
+        "9": 0.3333
+      }
+    },
+    {
+      "rank": 4,
+      "locality_id": "L75001801",
+      "name": "Menwabek Meadow Park",
+      "coordinates": {
+        "latitude": 42.2285702,
+        "longitude": -84.754436
+      },
+      "occurrence": {
+        "rate": 0.4167,
+        "lift": 2.95,
+        "detection_count": 5,
+        "total_checklists": 12,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 10.0,
+        "max_count": 24
+      },
+      "seasonal": {
+        "fall": 0.5
+      },
+      "monthly": {
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 5,
+      "locality_id": "L41821418",
+      "name": "Marshall Rest Area",
+      "coordinates": {
+        "latitude": 42.283811,
+        "longitude": -84.913177
+      },
+      "occurrence": {
+        "rate": 0.3333,
+        "lift": 2.36,
+        "detection_count": 4,
+        "total_checklists": 12,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 2.2,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0
+      },
+      "monthly": {
+        "4": 0.0
+      }
+    },
+    {
+      "rank": 6,
+      "locality_id": "L4690486",
+      "name": "Q Dr. S and 1 1/2 Mile Rd. wetlands",
+      "coordinates": {
+        "latitude": 42.122601,
+        "longitude": -85.267886
+      },
+      "occurrence": {
+        "rate": 0.297,
+        "lift": 2.1,
+        "detection_count": 30,
+        "total_checklists": 101,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.1515,
+        "summer": 0.44,
+        "fall": 0.2727,
+        "winter": 0.0
+      },
+      "monthly": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.2174,
+        "6": 0.44,
+        "7": 0.44,
+        "8": 0.75,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 7,
+      "locality_id": "L2382110",
+      "name": "Bernard W. Baker Sanctuary--Meadow and Marshland Trail",
+      "coordinates": {
+        "latitude": 42.379823,
+        "longitude": -85.0050402
+      },
+      "occurrence": {
+        "rate": 0.2868,
+        "lift": 2.03,
+        "detection_count": 154,
+        "total_checklists": 537,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 5.9,
+        "max_count": 50
+      },
+      "seasonal": {
+        "spring": 0.0676,
+        "summer": 0.6604,
+        "fall": 0.382,
+        "winter": 0.0435
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0769,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.1772,
+        "6": 0.6212,
+        "7": 0.725,
+        "8": 0.6538,
+        "9": 0.5952,
+        "10": 0.2817,
+        "11": 0.1538,
+        "12": 0.0833
+      }
+    },
+    {
+      "rank": 8,
+      "locality_id": "L12015318",
+      "name": "Saylors Landing",
+      "coordinates": {
+        "latitude": 42.2584229,
+        "longitude": -84.9985796
+      },
+      "occurrence": {
+        "rate": 0.28,
+        "lift": 1.98,
+        "detection_count": 7,
+        "total_checklists": 25,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 13.6,
+        "max_count": 50
+      },
+      "seasonal": {
+        "spring": 0.2,
+        "fall": 0.375,
+        "winter": 0.1818
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.3333,
+        "3": 0.3333,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 9,
+      "locality_id": "L789627",
+      "name": "Kiwanis Youth RA/Bernard W. Baker Sanctuary (Cranefest; Sat/Sun 4-7PM)",
+      "coordinates": {
+        "latitude": 42.3951289,
+        "longitude": -84.9974012
+      },
+      "occurrence": {
+        "rate": 0.2619,
+        "lift": 1.86,
+        "detection_count": 110,
+        "total_checklists": 420,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 9.5,
+        "max_count": 52
+      },
+      "seasonal": {
+        "spring": 0.0476,
+        "fall": 0.2903,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.1111,
+        "6": 0.0,
+        "9": 0.75,
+        "10": 0.3155,
+        "11": 0.098,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 10,
+      "locality_id": "L1947678",
+      "name": "Whitehouse Nature Center",
+      "coordinates": {
+        "latitude": 42.2426647,
+        "longitude": -84.735674
+      },
+      "occurrence": {
+        "rate": 0.2426,
+        "lift": 1.72,
+        "detection_count": 860,
+        "total_checklists": 3545,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 8.0,
+        "max_count": 125
+      },
+      "seasonal": {
+        "spring": 0.1126,
+        "summer": 0.3938,
+        "fall": 0.4524,
+        "winter": 0.0757
+      },
+      "monthly": {
+        "1": 0.0664,
+        "2": 0.0911,
+        "3": 0.116,
+        "4": 0.0583,
+        "5": 0.1776,
+        "6": 0.3857,
+        "7": 0.4044,
+        "8": 0.6958,
+        "9": 0.6008,
+        "10": 0.2997,
+        "11": 0.1302,
+        "12": 0.0256
+      }
+    },
+    {
+      "rank": 11,
+      "locality_id": "L2759688",
+      "name": "Woodland Park and Nature Preserve",
+      "coordinates": {
+        "latitude": 42.2822788,
+        "longitude": -85.2474019
+      },
+      "occurrence": {
+        "rate": 0.2356,
+        "lift": 1.67,
+        "detection_count": 306,
+        "total_checklists": 1299,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 5.2,
+        "max_count": 100
+      },
+      "seasonal": {
+        "spring": 0.1096,
+        "summer": 0.375,
+        "fall": 0.5481,
+        "winter": 0.1635
+      },
+      "monthly": {
+        "1": 0.2121,
+        "2": 0.1463,
+        "3": 0.0571,
+        "4": 0.0514,
+        "5": 0.1551,
+        "6": 0.2727,
+        "7": 0.5,
+        "8": 0.6,
+        "9": 0.6284,
+        "10": 0.3438,
+        "11": 0.2667,
+        "12": 0.1333
+      }
+    },
+    {
+      "rank": 12,
+      "locality_id": "L56262816",
+      "name": "Albion College kayak launch",
+      "coordinates": {
+        "latitude": 42.2402005,
+        "longitude": -84.7398776
+      },
+      "occurrence": {
+        "rate": 0.226,
+        "lift": 1.6,
+        "detection_count": 40,
+        "total_checklists": 177,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 14.9,
+        "max_count": 100
+      },
+      "seasonal": {
+        "spring": 0.125,
+        "fall": 0.3659,
+        "winter": 0.0921
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.24,
+        "3": 0.2222,
+        "4": 0.0,
+        "5": 0.0,
+        "8": 0.3846,
+        "9": 0.3478,
+        "10": 0.3182,
+        "11": 0.4167,
+        "12": 0.0455
+      }
+    },
+    {
+      "rank": 13,
+      "locality_id": "L18711320",
+      "name": "D Dr. South marsh",
+      "coordinates": {
+        "latitude": 42.2178103,
+        "longitude": -84.9372535
+      },
+      "occurrence": {
+        "rate": 0.2194,
+        "lift": 1.55,
+        "detection_count": 52,
+        "total_checklists": 237,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 3.8,
+        "max_count": 70
+      },
+      "seasonal": {
+        "spring": 0.1111,
+        "summer": 0.56,
+        "fall": 0.1471,
+        "winter": 0.2222
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.2727,
+        "3": 0.1154,
+        "4": 0.0328,
+        "5": 0.2083,
+        "6": 0.5769,
+        "7": 0.5417,
+        "8": 0.2857,
+        "9": 0.0,
+        "10": 0.1667,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 14,
+      "locality_id": "L2919550",
+      "name": "Brooks Nature Area",
+      "coordinates": {
+        "latitude": 42.240525,
+        "longitude": -84.9387352
+      },
+      "occurrence": {
+        "rate": 0.2181,
+        "lift": 1.54,
+        "detection_count": 135,
+        "total_checklists": 619,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 7.0,
+        "max_count": 50
+      },
+      "seasonal": {
+        "spring": 0.0557,
+        "summer": 0.589,
+        "fall": 0.3955,
+        "winter": 0.0781
+      },
+      "monthly": {
+        "1": 0.2,
+        "2": 0.1034,
+        "3": 0.0,
+        "4": 0.0231,
+        "5": 0.1505,
+        "6": 0.58,
+        "7": 0.6087,
+        "8": 0.6857,
+        "9": 0.6341,
+        "10": 0.1892,
+        "11": 0.2222,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 15,
+      "locality_id": "L11828433",
+      "name": "Kimball Pines Park",
+      "coordinates": {
+        "latitude": 42.3081253,
+        "longitude": -85.1268162
+      },
+      "occurrence": {
+        "rate": 0.2,
+        "lift": 1.42,
+        "detection_count": 6,
+        "total_checklists": 30,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 4.3,
+        "max_count": 10
+      },
+      "seasonal": {
+        "spring": 0.1
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.25
+      }
+    },
+    {
+      "rank": 16,
+      "locality_id": "L1640579",
+      "name": "Binder Park Zoo",
+      "coordinates": {
+        "latitude": 42.2451154,
+        "longitude": -85.1565316
+      },
+      "occurrence": {
+        "rate": 0.1935,
+        "lift": 1.37,
+        "detection_count": 136,
+        "total_checklists": 703,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 5.5,
+        "max_count": 40
+      },
+      "seasonal": {
+        "spring": 0.118,
+        "summer": 0.4494,
+        "fall": 0.2874,
+        "winter": 0.0678
+      },
+      "monthly": {
+        "1": 0.0222,
+        "2": 0.1346,
+        "3": 0.0714,
+        "4": 0.0732,
+        "5": 0.2,
+        "6": 0.383,
+        "7": 0.5238,
+        "8": 0.5349,
+        "9": 0.3191,
+        "10": 0.1429,
+        "11": 0.1429,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 17,
+      "locality_id": "L3859905",
+      "name": "23 Mile Rd. flooded field",
+      "coordinates": {
+        "latitude": 42.384158,
+        "longitude": -84.8503116
+      },
+      "occurrence": {
+        "rate": 0.1919,
+        "lift": 1.36,
+        "detection_count": 19,
+        "total_checklists": 99,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 4.9,
+        "max_count": 20
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.4,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "8": 0.4595,
+        "9": 0.3333,
+        "10": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 18,
+      "locality_id": "L8235053",
+      "name": "Waubascon Lake Public Access",
+      "coordinates": {
+        "latitude": 42.4121812,
+        "longitude": -85.2118318
+      },
+      "occurrence": {
+        "rate": 0.1739,
+        "lift": 1.23,
+        "detection_count": 4,
+        "total_checklists": 23,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 2.8,
+        "max_count": 4
+      },
+      "seasonal": {
+        "winter": 0.0
+      },
+      "monthly": {
+        "8": 1.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 19,
+      "locality_id": "L6131601",
+      "name": "Rieger Park",
+      "coordinates": {
+        "latitude": 42.241913,
+        "longitude": -84.7498499
+      },
+      "occurrence": {
+        "rate": 0.1714,
+        "lift": 1.21,
+        "detection_count": 6,
+        "total_checklists": 35,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 5.0,
+        "max_count": 18
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.4,
+        "fall": 0.4444,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "6": 0.6667,
+        "8": 0.3333,
+        "9": 0.3333,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 20,
+      "locality_id": "L6026918",
+      "name": "Leila Arboretum",
+      "coordinates": {
+        "latitude": 42.3381073,
+        "longitude": -85.2135229
+      },
+      "occurrence": {
+        "rate": 0.1705,
+        "lift": 1.21,
+        "detection_count": 44,
+        "total_checklists": 258,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 6.5,
+        "max_count": 96
+      },
+      "seasonal": {
+        "spring": 0.0893,
+        "summer": 0.2759,
+        "fall": 0.2049,
+        "winter": 0.1176
+      },
+      "monthly": {
+        "1": 0.3571,
+        "2": 0.0,
+        "3": 0.375,
+        "4": 0.0,
+        "5": 0.087,
+        "6": 0.2667,
+        "7": 0.2857,
+        "8": 0.3182,
+        "9": 0.1591,
+        "10": 0.1111,
+        "11": 0.2759,
+        "12": 0.037
+      }
+    },
+    {
+      "rank": 21,
+      "locality_id": "L38856686",
+      "name": "stakeout Ash-throated Flycatcher, Battle Creek (2024-25)",
+      "coordinates": {
+        "latitude": 42.348496,
+        "longitude": -85.257151
+      },
+      "occurrence": {
+        "rate": 0.1685,
+        "lift": 1.19,
+        "detection_count": 30,
+        "total_checklists": 178,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 9.6,
+        "max_count": 35
+      },
+      "seasonal": {
+        "winter": 0.1648
+      },
+      "monthly": {
+        "1": 0.3929,
+        "12": 0.1216
+      }
+    },
+    {
+      "rank": 22,
+      "locality_id": "L2131814",
+      "name": "Ketchum Park",
+      "coordinates": {
+        "latitude": 42.26934,
+        "longitude": -84.95147
+      },
+      "occurrence": {
+        "rate": 0.1667,
+        "lift": 1.18,
+        "detection_count": 14,
+        "total_checklists": 84,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 4.6,
+        "max_count": 13
+      },
+      "seasonal": {
+        "spring": 0.027,
+        "summer": 0.4,
+        "fall": 0.2667,
+        "winter": 0.1429
+      },
+      "monthly": {
+        "2": 0.25,
+        "3": 0.0,
+        "4": 0.0714,
+        "5": 0.0,
+        "7": 0.375,
+        "8": 0.5,
+        "9": 0.3636,
+        "10": 0.2,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 23,
+      "locality_id": "L8368579",
+      "name": "Historic Bridge Park/North Country Trail/Kimball Pines",
+      "coordinates": {
+        "latitude": 42.293242,
+        "longitude": -85.112686
+      },
+      "occurrence": {
+        "rate": 0.1631,
+        "lift": 1.16,
+        "detection_count": 23,
+        "total_checklists": 141,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 7.5,
+        "max_count": 25
+      },
+      "seasonal": {
+        "spring": 0.0645,
+        "summer": 0.3158,
+        "fall": 0.3056,
+        "winter": 0.0727
+      },
+      "monthly": {
+        "1": 0.1429,
+        "2": 0.0571,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.1333,
+        "6": 0.375,
+        "7": 0.2727,
+        "8": 0.6667,
+        "9": 0.5333,
+        "10": 0.0769,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 24,
+      "locality_id": "L3067185",
+      "name": "Fairview Cemetery/Homer Sewage Ponds",
+      "coordinates": {
+        "latitude": 42.1559594,
+        "longitude": -84.8141313
+      },
+      "occurrence": {
+        "rate": 0.1625,
+        "lift": 1.15,
+        "detection_count": 129,
+        "total_checklists": 794,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 15.9,
+        "max_count": 80
+      },
+      "seasonal": {
+        "spring": 0.0338,
+        "summer": 0.4921,
+        "fall": 0.2347,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0185,
+        "4": 0.0,
+        "5": 0.0792,
+        "6": 0.3182,
+        "7": 0.5854,
+        "8": 0.7176,
+        "9": 0.3692,
+        "10": 0.0177,
+        "11": 0.0089,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 25,
+      "locality_id": "L17351831",
+      "name": "Fell Park",
+      "coordinates": {
+        "latitude": 42.3458153,
+        "longitude": -85.2189464
+      },
+      "occurrence": {
+        "rate": 0.1569,
+        "lift": 1.11,
+        "detection_count": 8,
+        "total_checklists": 51,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 5.4,
+        "max_count": 14
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.2857,
+        "fall": 0.0625,
+        "winter": 0.2
+      },
+      "monthly": {
+        "2": 0.75,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.125,
+        "7": 0.5,
+        "8": 0.0,
+        "9": 0.25,
+        "10": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 26,
+      "locality_id": "L2748857",
+      "name": "Bailey Park",
+      "coordinates": {
+        "latitude": 42.3394663,
+        "longitude": -85.1470739
+      },
+      "occurrence": {
+        "rate": 0.1417,
+        "lift": 1.0,
+        "detection_count": 54,
+        "total_checklists": 381,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 9.1,
+        "max_count": 80
+      },
+      "seasonal": {
+        "spring": 0.1037,
+        "summer": 0.4857,
+        "fall": 0.3051,
+        "winter": 0.0163
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0408,
+        "3": 0.1111,
+        "4": 0.0185,
+        "5": 0.1786,
+        "6": 0.4348,
+        "7": 0.5833,
+        "8": 0.9167,
+        "9": 0.875,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 27,
+      "locality_id": "L3693226",
+      "name": "Kolb Park",
+      "coordinates": {
+        "latitude": 42.338272,
+        "longitude": -85.173382
+      },
+      "occurrence": {
+        "rate": 0.1412,
+        "lift": 1.0,
+        "detection_count": 24,
+        "total_checklists": 170,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 3.8,
+        "max_count": 10
+      },
+      "seasonal": {
+        "spring": 0.0508,
+        "summer": 0.5833,
+        "fall": 0.2364,
+        "winter": 0.0227
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.04,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.25,
+        "6": 0.5556,
+        "7": 0.6667,
+        "8": 0.5,
+        "9": 0.4286,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 28,
+      "locality_id": "L10883733",
+      "name": "Victory Park",
+      "coordinates": {
+        "latitude": 42.239119,
+        "longitude": -84.746582
+      },
+      "occurrence": {
+        "rate": 0.1397,
+        "lift": 0.99,
+        "detection_count": 19,
+        "total_checklists": 136,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 3.9,
+        "max_count": 12
+      },
+      "seasonal": {
+        "spring": 0.1064,
+        "summer": 0.3636,
+        "fall": 0.1944,
+        "winter": 0.0714
+      },
+      "monthly": {
+        "1": 0.125,
+        "2": 0.0,
+        "3": 0.1111,
+        "4": 0.0588,
+        "5": 0.1667,
+        "6": 0.375,
+        "7": 0.3333,
+        "8": 0.2727,
+        "9": 0.375,
+        "10": 0.0714,
+        "11": 0.0,
+        "12": 0.3333
+      }
+    },
+    {
+      "rank": 29,
+      "locality_id": "L12314250",
+      "name": "John Wilson Park",
+      "coordinates": {
+        "latitude": 42.0929668,
+        "longitude": -85.2343805
+      },
+      "occurrence": {
+        "rate": 0.1333,
+        "lift": 0.94,
+        "detection_count": 4,
+        "total_checklists": 30,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 6.8,
+        "max_count": 21
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.8
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0
+      }
+    },
+    {
+      "rank": 30,
+      "locality_id": "L6145709",
+      "name": "D Dr. S. flooded field",
+      "coordinates": {
+        "latitude": 42.2155639,
+        "longitude": -85.2930316
+      },
+      "occurrence": {
+        "rate": 0.1317,
+        "lift": 0.93,
+        "detection_count": 116,
+        "total_checklists": 881,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 4.9,
+        "max_count": 50
+      },
+      "seasonal": {
+        "spring": 0.0232,
+        "summer": 0.3434,
+        "fall": 0.2893,
+        "winter": 0.0154
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0357,
+        "3": 0.0282,
+        "4": 0.0043,
+        "5": 0.0612,
+        "6": 0.2973,
+        "7": 0.371,
+        "8": 0.3968,
+        "9": 0.3511,
+        "10": 0.1695,
+        "11": 0.0769,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 31,
+      "locality_id": "L6132635",
+      "name": "O Dr. N. pond",
+      "coordinates": {
+        "latitude": 42.355997,
+        "longitude": -84.886876
+      },
+      "occurrence": {
+        "rate": 0.1289,
+        "lift": 0.91,
+        "detection_count": 49,
+        "total_checklists": 380,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 5.0,
+        "max_count": 30
+      },
+      "seasonal": {
+        "spring": 0.0071,
+        "summer": 0.2456,
+        "fall": 0.2179,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0238,
+        "6": 0.2857,
+        "7": 0.2222,
+        "8": 0.44,
+        "9": 0.2903,
+        "10": 0.075,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 32,
+      "locality_id": "L2131820",
+      "name": "Stuart's Landing",
+      "coordinates": {
+        "latitude": 42.261,
+        "longitude": -84.95178
+      },
+      "occurrence": {
+        "rate": 0.1284,
+        "lift": 0.91,
+        "detection_count": 28,
+        "total_checklists": 218,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 7.9,
+        "max_count": 40
+      },
+      "seasonal": {
+        "spring": 0.0938,
+        "summer": 0.1739,
+        "fall": 0.3125,
+        "winter": 0.0746
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.1163,
+        "3": 0.0909,
+        "4": 0.0488,
+        "5": 0.2727,
+        "6": 0.2857,
+        "7": 0.125,
+        "8": 0.5556,
+        "9": 0.3636,
+        "10": 0.2,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 33,
+      "locality_id": "L2131845",
+      "name": "Upper Brace Lake",
+      "coordinates": {
+        "latitude": 42.22768,
+        "longitude": -84.94116
+      },
+      "occurrence": {
+        "rate": 0.1221,
+        "lift": 0.87,
+        "detection_count": 32,
+        "total_checklists": 262,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 3.5,
+        "max_count": 16
+      },
+      "seasonal": {
+        "spring": 0.0192,
+        "summer": 0.5789,
+        "fall": 0.2857,
+        "winter": 0.1333
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0147,
+        "4": 0.0135,
+        "5": 0.0714,
+        "6": 0.5714,
+        "7": 0.6,
+        "8": 0.5714,
+        "9": 0.25,
+        "10": 0.375,
+        "11": 0.1333,
+        "12": 0.2857
+      }
+    },
+    {
+      "rank": 34,
+      "locality_id": "L2564650",
+      "name": "Kalamazoo River--B Dr N and 25.5 Mile Rd",
+      "coordinates": {
+        "latitude": 42.2613827,
+        "longitude": -84.8072085
+      },
+      "occurrence": {
+        "rate": 0.1182,
+        "lift": 0.84,
+        "detection_count": 24,
+        "total_checklists": 203,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 5.6,
+        "max_count": 26
+      },
+      "seasonal": {
+        "spring": 0.1212,
+        "summer": 0.0,
+        "fall": 0.1905,
+        "winter": 0.1119
+      },
+      "monthly": {
+        "1": 0.0652,
+        "2": 0.1566,
+        "3": 0.0769,
+        "4": 0.5,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.6,
+        "11": 0.0909,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 35,
+      "locality_id": "L4014398",
+      "name": "Verona Dam",
+      "coordinates": {
+        "latitude": 42.331432,
+        "longitude": -85.153285
+      },
+      "occurrence": {
+        "rate": 0.1176,
+        "lift": 0.83,
+        "detection_count": 2,
+        "total_checklists": 17,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "fall": 0.1429,
+        "winter": 0.0
+      },
+      "monthly": {
+        "9": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 36,
+      "locality_id": "L2131178",
+      "name": "Duck Lake WTP",
+      "coordinates": {
+        "latitude": 42.3777,
+        "longitude": -84.77773
+      },
+      "occurrence": {
+        "rate": 0.1172,
+        "lift": 0.83,
+        "detection_count": 105,
+        "total_checklists": 896,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 7.9,
+        "max_count": 35
+      },
+      "seasonal": {
+        "spring": 0.0026,
+        "summer": 0.4516,
+        "fall": 0.2147,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0061,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.1304,
+        "7": 0.641,
+        "8": 0.7213,
+        "9": 0.7297,
+        "10": 0.0357,
+        "11": 0.0069,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 37,
+      "locality_id": "L28605685",
+      "name": "Winnipeg Lake",
+      "coordinates": {
+        "latitude": 42.3049301,
+        "longitude": -84.8080033
+      },
+      "occurrence": {
+        "rate": 0.1154,
+        "lift": 0.82,
+        "detection_count": 6,
+        "total_checklists": 52,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 5.8,
+        "max_count": 12
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.1667,
+        "fall": 0.2105,
+        "winter": 0.1
+      },
+      "monthly": {
+        "1": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "7": 0.0,
+        "8": 0.1667,
+        "9": 0.375,
+        "10": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 38,
+      "locality_id": "L17294956",
+      "name": "25.5 Mile Road Solar Farm",
+      "coordinates": {
+        "latitude": 42.250637,
+        "longitude": -84.805194
+      },
+      "occurrence": {
+        "rate": 0.1134,
+        "lift": 0.8,
+        "detection_count": 11,
+        "total_checklists": 97,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.6,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.2333,
+        "fall": 0.1111,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.3684,
+        "8": 0.0714,
+        "9": 0.2857,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 39,
+      "locality_id": "L2698973",
+      "name": "Pine Creek Wetlands",
+      "coordinates": {
+        "latitude": 42.0727429,
+        "longitude": -85.2866936
+      },
+      "occurrence": {
+        "rate": 0.1081,
+        "lift": 0.77,
+        "detection_count": 8,
+        "total_checklists": 74,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 5.0,
+        "max_count": 12
+      },
+      "seasonal": {
+        "spring": 0.0357,
+        "summer": 0.4545,
+        "fall": 0.1818,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.1667,
+        "6": 0.3333,
+        "8": 0.3333,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 40,
+      "locality_id": "L1482120",
+      "name": "Ott Preserve",
+      "coordinates": {
+        "latitude": 42.3198398,
+        "longitude": -85.1260838
+      },
+      "occurrence": {
+        "rate": 0.1078,
+        "lift": 0.76,
+        "detection_count": 25,
+        "total_checklists": 232,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 5.6,
+        "max_count": 25
+      },
+      "seasonal": {
+        "spring": 0.1163,
+        "summer": 0.1923,
+        "fall": 0.1143,
+        "winter": 0.04
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0455,
+        "5": 0.1915,
+        "6": 0.2222,
+        "7": 0.125,
+        "8": 0.4,
+        "9": 0.25,
+        "10": 0.0417,
+        "11": 0.04,
+        "12": 0.1176
+      }
+    },
+    {
+      "rank": 41,
+      "locality_id": "L2844252",
+      "name": "23 Mile and O Dr. N",
+      "coordinates": {
+        "latitude": 42.3547342,
+        "longitude": -84.8485869
+      },
+      "occurrence": {
+        "rate": 0.1061,
+        "lift": 0.75,
+        "detection_count": 87,
+        "total_checklists": 820,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 4.8,
+        "max_count": 28
+      },
+      "seasonal": {
+        "spring": 0.0063,
+        "summer": 0.2879,
+        "fall": 0.2316,
+        "winter": 0.0167
+      },
+      "monthly": {
+        "1": 0.029,
+        "2": 0.0167,
+        "3": 0.0,
+        "4": 0.0123,
+        "5": 0.0105,
+        "6": 0.1562,
+        "7": 0.4118,
+        "8": 0.4308,
+        "9": 0.3871,
+        "10": 0.0638,
+        "11": 0.0213,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 42,
+      "locality_id": "L24720466",
+      "name": "N Drive S",
+      "coordinates": {
+        "latitude": 42.1441,
+        "longitude": -84.75871
+      },
+      "occurrence": {
+        "rate": 0.1053,
+        "lift": 0.75,
+        "detection_count": 10,
+        "total_checklists": 95,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 2.8,
+        "max_count": 12
+      },
+      "seasonal": {
+        "spring": 0.0465,
+        "summer": 0.2778,
+        "fall": 0.12,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "4": 0.0,
+        "5": 0.0556,
+        "6": 0.3333,
+        "7": 0.1667,
+        "8": 0.25,
+        "10": 0.0,
+        "11": 0.1111,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 43,
+      "locality_id": "L2131870",
+      "name": "Oakridge Cemetery",
+      "coordinates": {
+        "latitude": 42.2559,
+        "longitude": -84.95049
+      },
+      "occurrence": {
+        "rate": 0.1,
+        "lift": 0.71,
+        "detection_count": 4,
+        "total_checklists": 40,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 5.0,
+        "max_count": 8
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.2,
+        "fall": 0.6,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "6": 0.3333,
+        "8": 0.6667
+      }
+    },
+    {
+      "rank": 44,
+      "locality_id": "L2771607",
+      "name": "Grevers Nature Preserve",
+      "coordinates": {
+        "latitude": 42.3083158,
+        "longitude": -85.0505143
+      },
+      "occurrence": {
+        "rate": 0.0996,
+        "lift": 0.71,
+        "detection_count": 27,
+        "total_checklists": 271,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 6.9,
+        "max_count": 40
+      },
+      "seasonal": {
+        "spring": 0.0541,
+        "summer": 0.6,
+        "fall": 0.1905,
+        "winter": 0.0388
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.08,
+        "4": 0.0455,
+        "5": 0.05,
+        "6": 0.7273,
+        "7": 0.25,
+        "9": 0.2857,
+        "10": 0.2143,
+        "11": 0.0769,
+        "12": 0.1111
+      }
+    },
+    {
+      "rank": 45,
+      "locality_id": "L2332495",
+      "name": "Kellogg Field--East Airport Rd.",
+      "coordinates": {
+        "latitude": 42.3010518,
+        "longitude": -85.2445807
+      },
+      "occurrence": {
+        "rate": 0.0995,
+        "lift": 0.7,
+        "detection_count": 161,
+        "total_checklists": 1618,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.6,
+        "max_count": 20
+      },
+      "seasonal": {
+        "spring": 0.0414,
+        "summer": 0.3081,
+        "fall": 0.1438,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0255,
+        "4": 0.0519,
+        "5": 0.0415,
+        "6": 0.2745,
+        "7": 0.3394,
+        "8": 0.248,
+        "9": 0.1161,
+        "10": 0.1121,
+        "11": 0.0706,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 46,
+      "locality_id": "L11832475",
+      "name": "Tekonsha Sewage Plant",
+      "coordinates": {
+        "latitude": 42.0914641,
+        "longitude": -85.0006883
+      },
+      "occurrence": {
+        "rate": 0.0938,
+        "lift": 0.66,
+        "detection_count": 3,
+        "total_checklists": 32,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 16.3,
+        "max_count": 40
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.15
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "7": 0.0,
+        "8": 0.4,
+        "10": 0.1429,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 47,
+      "locality_id": "L21963874",
+      "name": "Battle Creek River--S. Washington Ave. to Michigan Ave.",
+      "coordinates": {
+        "latitude": 42.3218173,
+        "longitude": -85.18886
+      },
+      "occurrence": {
+        "rate": 0.0909,
+        "lift": 0.64,
+        "detection_count": 2,
+        "total_checklists": 22,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 5.0,
+        "max_count": 6
+      },
+      "seasonal": {
+        "winter": 0.0667
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "12": 0.3333
+      }
+    },
+    {
+      "rank": 48,
+      "locality_id": "L21616343",
+      "name": "Horseshoe Bend Park",
+      "coordinates": {
+        "latitude": 42.322529,
+        "longitude": -85.158016
+      },
+      "occurrence": {
+        "rate": 0.0862,
+        "lift": 0.61,
+        "detection_count": 5,
+        "total_checklists": 58,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 3.0,
+        "max_count": 9
+      },
+      "seasonal": {
+        "spring": 0.04,
+        "summer": 0.3333,
+        "fall": 0.0
+      },
+      "monthly": {
+        "3": 0.1111,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.4,
+        "7": 0.2857,
+        "8": 0.0,
+        "9": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 49,
+      "locality_id": "L12393624",
+      "name": "Battle Creek River--Michigan Ave to McCamly St",
+      "coordinates": {
+        "latitude": 42.3226441,
+        "longitude": -85.1841986
+      },
+      "occurrence": {
+        "rate": 0.0857,
+        "lift": 0.61,
+        "detection_count": 3,
+        "total_checklists": 35,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.3,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.2,
+        "winter": 0.0
+      },
+      "monthly": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 50,
+      "locality_id": "L2133091",
+      "name": "Ackley Lake--boat launch (Calhoun Co.)",
+      "coordinates": {
+        "latitude": 42.4110687,
+        "longitude": -84.9862218
+      },
+      "occurrence": {
+        "rate": 0.0805,
+        "lift": 0.57,
+        "detection_count": 12,
+        "total_checklists": 149,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 13.2,
+        "max_count": 40
+      },
+      "seasonal": {
+        "spring": 0.0135,
+        "fall": 0.2045,
+        "winter": 0.037
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0556,
+        "5": 0.0,
+        "7": 0.25,
+        "9": 0.5,
+        "10": 0.25,
+        "11": 0.125,
+        "12": 0.1111
+      }
+    },
+    {
+      "rank": 51,
+      "locality_id": "L30070306",
+      "name": "Homer Lake Public Access",
+      "coordinates": {
+        "latitude": 42.1413573,
+        "longitude": -84.8176943
+      },
+      "occurrence": {
+        "rate": 0.0787,
+        "lift": 0.56,
+        "detection_count": 7,
+        "total_checklists": 89,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 3.0,
+        "max_count": 6
+      },
+      "seasonal": {
+        "spring": 0.0192,
+        "summer": 0.7143,
+        "fall": 0.0455,
+        "winter": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0556,
+        "5": 0.0,
+        "6": 0.6667,
+        "8": 0.0,
+        "10": 0.1111,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 52,
+      "locality_id": "L5646096",
+      "name": "Maynard Lake",
+      "coordinates": {
+        "latitude": 42.2181574,
+        "longitude": -84.947909
+      },
+      "occurrence": {
+        "rate": 0.0769,
+        "lift": 0.54,
+        "detection_count": 1,
+        "total_checklists": 13,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "fall": 0.0
+      },
+      "monthly": {
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 53,
+      "locality_id": "L4300343",
+      "name": "Voorhees Brothers Memorial Sanctuary",
+      "coordinates": {
+        "latitude": 42.3561258,
+        "longitude": -84.8290819
+      },
+      "occurrence": {
+        "rate": 0.0763,
+        "lift": 0.54,
+        "detection_count": 9,
+        "total_checklists": 118,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 4.3,
+        "max_count": 10
+      },
+      "seasonal": {
+        "spring": 0.0769,
+        "summer": 0.1739,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.1852,
+        "6": 0.0588,
+        "7": 0.5,
+        "8": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 54,
+      "locality_id": "L13524332",
+      "name": "Linear Park--Jackson St. access",
+      "coordinates": {
+        "latitude": 42.3373643,
+        "longitude": -85.2301604
+      },
+      "occurrence": {
+        "rate": 0.0672,
+        "lift": 0.48,
+        "detection_count": 9,
+        "total_checklists": 134,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 6.6,
+        "max_count": 20
+      },
+      "seasonal": {
+        "spring": 0.0909,
+        "fall": 0.4444,
+        "winter": 0.0268
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0625,
+        "3": 0.0,
+        "5": 0.3333,
+        "8": 0.75,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 55,
+      "locality_id": "L6519511",
+      "name": "Gordon Lake",
+      "coordinates": {
+        "latitude": 42.3495827,
+        "longitude": -84.7542858
+      },
+      "occurrence": {
+        "rate": 0.0593,
+        "lift": 0.42,
+        "detection_count": 22,
+        "total_checklists": 371,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 5.3,
+        "max_count": 22
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.3077,
+        "fall": 0.1176,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.1538,
+        "7": 0.4615,
+        "8": 0.2778,
+        "9": 0.1429,
+        "10": 0.119,
+        "11": 0.0263,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 56,
+      "locality_id": "L3521218",
+      "name": "Bear Lake",
+      "coordinates": {
+        "latitude": 42.276149,
+        "longitude": -84.995992
+      },
+      "occurrence": {
+        "rate": 0.0571,
+        "lift": 0.4,
+        "detection_count": 2,
+        "total_checklists": 35,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 4.0,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.4,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "8": 0.6667,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 57,
+      "locality_id": "L13419951",
+      "name": "S. Branch Kalamazoo River overlook",
+      "coordinates": {
+        "latitude": 42.2343108,
+        "longitude": -84.7538495
+      },
+      "occurrence": {
+        "rate": 0.0548,
+        "lift": 0.39,
+        "detection_count": 8,
+        "total_checklists": 146,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 8.6,
+        "max_count": 35
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.1667,
+        "winter": 0.0227
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "8": 0.4,
+        "9": 0.0,
+        "10": 0.3333,
+        "11": 0.0909,
+        "12": 0.1538
+      }
+    },
+    {
+      "rank": 58,
+      "locality_id": "L13044078",
+      "name": "Lee Lake",
+      "coordinates": {
+        "latitude": 42.1782535,
+        "longitude": -85.1175982
+      },
+      "occurrence": {
+        "rate": 0.0541,
+        "lift": 0.38,
+        "detection_count": 2,
+        "total_checklists": 37,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 6.5,
+        "max_count": 12
+      },
+      "seasonal": {
+        "spring": 0.0769,
+        "fall": 0.1667,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.2,
+        "11": 0.2,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 59,
+      "locality_id": "L28362756",
+      "name": "B Dr N fields",
+      "coordinates": {
+        "latitude": 42.261468,
+        "longitude": -84.821155
+      },
+      "occurrence": {
+        "rate": 0.0504,
+        "lift": 0.36,
+        "detection_count": 27,
+        "total_checklists": 536,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.2,
+        "max_count": 14
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.2525,
+        "fall": 0.0,
+        "winter": 0.0067
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0097,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.2909,
+        "7": 0.2045,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0133
+      }
+    },
+    {
+      "rank": 60,
+      "locality_id": "L10651730",
+      "name": "Graham Lake",
+      "coordinates": {
+        "latitude": 42.2202012,
+        "longitude": -85.1955079
+      },
+      "occurrence": {
+        "rate": 0.0494,
+        "lift": 0.35,
+        "detection_count": 4,
+        "total_checklists": 81,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.4,
+        "fall": 0.1538,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "7": 0.5,
+        "8": 0.6667,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 61,
+      "locality_id": "L2480277",
+      "name": "10.5 Mile Rd. and D Drive N--fields",
+      "coordinates": {
+        "latitude": 42.274157,
+        "longitude": -85.0957996
+      },
+      "occurrence": {
+        "rate": 0.0476,
+        "lift": 0.34,
+        "detection_count": 1,
+        "total_checklists": 21,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 4.0,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.125
+      },
+      "monthly": {
+        "6": 0.3333,
+        "7": 0.0
+      }
+    },
+    {
+      "rank": 62,
+      "locality_id": "L2724976",
+      "name": "Barnes Park",
+      "coordinates": {
+        "latitude": 42.2325947,
+        "longitude": -84.7586337
+      },
+      "occurrence": {
+        "rate": 0.045,
+        "lift": 0.32,
+        "detection_count": 28,
+        "total_checklists": 622,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 8.8,
+        "max_count": 25
+      },
+      "seasonal": {
+        "spring": 0.0264,
+        "summer": 0.1429,
+        "fall": 0.1217,
+        "winter": 0.0256
+      },
+      "monthly": {
+        "1": 0.0213,
+        "2": 0.0365,
+        "3": 0.0309,
+        "4": 0.0244,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.2727,
+        "9": 0.3889,
+        "10": 0.0857,
+        "11": 0.0196,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 63,
+      "locality_id": "L2759736",
+      "name": "Harts Lake",
+      "coordinates": {
+        "latitude": 42.3101169,
+        "longitude": -85.2811468
+      },
+      "occurrence": {
+        "rate": 0.041,
+        "lift": 0.29,
+        "detection_count": 5,
+        "total_checklists": 122,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.6,
+        "max_count": 6
+      },
+      "seasonal": {
+        "spring": 0.0152,
+        "summer": 0.3333,
+        "fall": 0.0435,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0476,
+        "6": 0.1429,
+        "8": 0.0,
+        "9": 0.1667,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 64,
+      "locality_id": "L2131833",
+      "name": "Stuart Lake",
+      "coordinates": {
+        "latitude": 42.23393,
+        "longitude": -84.93381
+      },
+      "occurrence": {
+        "rate": 0.04,
+        "lift": 0.28,
+        "detection_count": 1,
+        "total_checklists": 25,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 5.0,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.1429,
+        "fall": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "6": 0.1429,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 65,
+      "locality_id": "L2716662",
+      "name": "Wilder Creek and Division Dr",
+      "coordinates": {
+        "latitude": 42.2487303,
+        "longitude": -84.9040923
+      },
+      "occurrence": {
+        "rate": 0.0379,
+        "lift": 0.27,
+        "detection_count": 10,
+        "total_checklists": 264,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.2,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0417,
+        "summer": 0.1667,
+        "fall": 0.0794,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.3077,
+        "6": 0.0,
+        "8": 0.4286,
+        "9": 0.3333,
+        "10": 0.0435,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 66,
+      "locality_id": "L14310363",
+      "name": "Irving Park",
+      "coordinates": {
+        "latitude": 42.3307025,
+        "longitude": -85.1832569
+      },
+      "occurrence": {
+        "rate": 0.0345,
+        "lift": 0.24,
+        "detection_count": 3,
+        "total_checklists": 87,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.7,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0323,
+        "fall": 0.0435,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0833,
+        "9": 0.1111,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 67,
+      "locality_id": "L2131012",
+      "name": "Lake of the Woods",
+      "coordinates": {
+        "latitude": 42.3635288,
+        "longitude": -84.9235632
+      },
+      "occurrence": {
+        "rate": 0.0341,
+        "lift": 0.24,
+        "detection_count": 9,
+        "total_checklists": 264,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 3.4,
+        "max_count": 11
+      },
+      "seasonal": {
+        "spring": 0.0155,
+        "summer": 0.1667,
+        "fall": 0.0714,
+        "winter": 0.0274
+      },
+      "monthly": {
+        "1": 0.0909,
+        "2": 0.0,
+        "3": 0.0127,
+        "4": 0.0227,
+        "5": 0.0,
+        "6": 0.25,
+        "8": 0.0,
+        "9": 0.3333,
+        "10": 0.0,
+        "11": 0.0312,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 68,
+      "locality_id": "L2131158",
+      "name": "Duck Lake",
+      "coordinates": {
+        "latitude": 42.3905015,
+        "longitude": -84.7893476
+      },
+      "occurrence": {
+        "rate": 0.0315,
+        "lift": 0.22,
+        "detection_count": 39,
+        "total_checklists": 1238,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 6.1,
+        "max_count": 36
+      },
+      "seasonal": {
+        "spring": 0.0203,
+        "summer": 0.0909,
+        "fall": 0.0543,
+        "winter": 0.0066
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0151,
+        "4": 0.0054,
+        "5": 0.0847,
+        "6": 0.1111,
+        "7": 0.0667,
+        "8": 0.0,
+        "9": 0.0526,
+        "10": 0.0859,
+        "11": 0.0395,
+        "12": 0.0108
+      }
+    },
+    {
+      "rank": 69,
+      "locality_id": "L62610951",
+      "name": "V Drive N fluddles",
+      "coordinates": {
+        "latitude": 42.406675,
+        "longitude": -84.94917
+      },
+      "occurrence": {
+        "rate": 0.0286,
+        "lift": 0.2,
+        "detection_count": 1,
+        "total_checklists": 35,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0286
+      },
+      "monthly": {
+        "4": 0.0667,
+        "5": 0.0
+      }
+    },
+    {
+      "rank": 70,
+      "locality_id": "L2133081",
+      "name": "Willard Park",
+      "coordinates": {
+        "latitude": 42.2885007,
+        "longitude": -85.2074933
+      },
+      "occurrence": {
+        "rate": 0.0272,
+        "lift": 0.19,
+        "detection_count": 4,
+        "total_checklists": 147,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.2,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.0253,
+        "summer": 0.0714,
+        "fall": 0.0303,
+        "winter": 0.0
+      },
+      "monthly": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0256,
+        "5": 0.0455,
+        "6": 0.0,
+        "7": 0.1429,
+        "8": 0.1429,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 71,
+      "locality_id": "L3950687",
+      "name": "P Drive N between 19.5 and 21 Mile",
+      "coordinates": {
+        "latitude": 42.3632371,
+        "longitude": -84.906292
+      },
+      "occurrence": {
+        "rate": 0.0237,
+        "lift": 0.17,
+        "detection_count": 8,
+        "total_checklists": 337,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 5.4,
+        "max_count": 24
+      },
+      "seasonal": {
+        "spring": 0.0175,
+        "summer": 0.0833,
+        "fall": 0.0132,
+        "winter": 0.0185
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0125,
+        "5": 0.0625,
+        "6": 0.1765,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.1667,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0526
+      }
+    },
+    {
+      "rank": 72,
+      "locality_id": "L4009772",
+      "name": "Prairie Lake",
+      "coordinates": {
+        "latitude": 42.3457627,
+        "longitude": -84.7925663
+      },
+      "occurrence": {
+        "rate": 0.0116,
+        "lift": 0.08,
+        "detection_count": 1,
+        "total_checklists": 86,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 6.0,
+        "max_count": 6
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.0556,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "8": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 73,
+      "locality_id": "L40069685",
+      "name": "Lower Mill Pond",
+      "coordinates": {
+        "latitude": 42.3096387,
+        "longitude": -85.1865759
+      },
+      "occurrence": {
+        "rate": 0.0109,
+        "lift": 0.08,
+        "detection_count": 1,
+        "total_checklists": 92,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 8.0,
+        "max_count": 8
+      },
+      "seasonal": {
+        "spring": 0.0263,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0435,
+        "4": 0.0,
+        "5": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 74,
+      "locality_id": "L2764074",
+      "name": "Beadle Lake",
+      "coordinates": {
+        "latitude": 42.2719741,
+        "longitude": -85.1491928
+      },
+      "occurrence": {
+        "rate": 0.0039,
+        "lift": 0.03,
+        "detection_count": 1,
+        "total_checklists": 255,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 20.0,
+        "max_count": 20
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.0,
+        "winter": 0.0102
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0156
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:17:56.797134Z",
+    "data_version": "Dec-2025"
+  }
+}

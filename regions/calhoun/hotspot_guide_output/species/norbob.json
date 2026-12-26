@@ -1,0 +1,103 @@
+{
+  "species": {
+    "common_name": "Northern Bobwhite",
+    "code": "norbob",
+    "scientific_name": "Colinus virginianus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0001,
+    "total_detections": 2,
+    "total_checklists_with_species": 2,
+    "total_checklists_countywide": 22469,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 2,
+    "highest_occurrence_rate": 0.0085
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L4300343",
+      "name": "Voorhees Brothers Memorial Sanctuary",
+      "coordinates": {
+        "latitude": 42.3561258,
+        "longitude": -84.8290819
+      },
+      "occurrence": {
+        "rate": 0.0085,
+        "lift": 95.21,
+        "detection_count": 1,
+        "total_checklists": 118,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0476,
+        "winter": 0.0
+      },
+      "monthly": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0833,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L1482120",
+      "name": "Ott Preserve",
+      "coordinates": {
+        "latitude": 42.3198398,
+        "longitude": -85.1260838
+      },
+      "occurrence": {
+        "rate": 0.0043,
+        "lift": 48.42,
+        "detection_count": 1,
+        "total_checklists": 232,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0385,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0556,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T21:17:56.844895Z",
+    "data_version": "Dec-2025"
+  }
+}
