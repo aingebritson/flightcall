@@ -101,6 +101,10 @@ def main():
         {
             'file': 'utils/test_timing_helpers.py',
             'description': 'Timing Helper Functions Tests'
+        },
+        {
+            'file': 'test_app_data.py',
+            'description': 'App Data Tests (live county data)'
         }
     ]
 
