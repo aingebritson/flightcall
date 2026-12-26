@@ -114,6 +114,11 @@ ARRIVAL_THRESHOLD_PEAK_RATIO = 0.10  # 10% of peak
 # Absolute threshold for arrival/departure
 ARRIVAL_THRESHOLD_ABSOLUTE = 0.001  # 0.1%
 
+# Gaps are measured against the bird's best week of the year, which can clip the
+# edges of a smaller second visit. A visit is widened by one week at either end
+# when that week has at least this share of the visit's own peak.
+VISIT_EDGE_PEAK_RATIO = 0.50
+
 # Minimum peak frequency to be considered "present"
 # Species with peak < 0.5% are considered vagrants
 MIN_PEAK_FREQUENCY = 0.005  # 0.5%

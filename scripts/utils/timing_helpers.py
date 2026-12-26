@@ -10,10 +10,10 @@ complexity of year-wraparound cases (e.g., winter spanning December-February).
 from typing import List, Tuple, Optional
 
 try:
-    from .constants import WEEKS_PER_YEAR
+    from .constants import WEEKS_PER_YEAR, VISIT_EDGE_PEAK_RATIO
     from .valley_detection import valley_is_winter
 except ImportError:
-    from constants import WEEKS_PER_YEAR
+    from constants import WEEKS_PER_YEAR, VISIT_EDGE_PEAK_RATIO
     from valley_detection import valley_is_winter
 
 
@@ -247,6 +247,37 @@ def get_presence_weeks(
         return week_range(valley_end + 1, valley_start)
 
 
+def widen_visit(
+    frequencies: List[float],
+    arrival: Optional[int],
+    peak: int,
+    departure: Optional[int]
+) -> Tuple[Optional[int], Optional[int]]:
+    """
+    Add the week before arrival and the week after departure to a visit, each
+    only if it has at least VISIT_EDGE_PEAK_RATIO of the visit's own peak.
+
+    Never more than one week at each end: going further can run a small visit
+    into the bird's main season. A gap is at least 4 weeks, so two visits stay
+    apart.
+
+    Args:
+        frequencies: List of 48 frequency values
+        arrival: Arrival week (or None)
+        peak: Peak week of this visit
+        departure: Departure week (or None)
+
+    Returns:
+        Tuple of (arrival, departure)
+    """
+    enough = frequencies[peak] * VISIT_EDGE_PEAK_RATIO
+    if arrival is not None and frequencies[normalize_week(arrival - 1)] >= enough:
+        arrival = normalize_week(arrival - 1)
+    if departure is not None and frequencies[normalize_week(departure + 1)] >= enough:
+        departure = normalize_week(departure + 1)
+    return arrival, departure
+
+
 def find_passage_timing(
     frequencies: List[float],
     passage_start: int,
@@ -276,6 +307,7 @@ def find_passage_timing(
 
     # Find departure
     departure = find_departure_week(frequencies, peak, passage_end, threshold)
+    arrival, departure = widen_visit(frequencies, arrival, peak, departure)
 
     return {
         'arrival': arrival,

@@ -358,6 +358,41 @@ def test_dates_do_not_depend_on_label():
     print("✓ Date and label tests passed\n")
 
 
+def test_small_visits_are_not_clipped():
+    """A small second visit keeps its edge weeks, but never more than one each side."""
+    print("Testing clipped visits...")
+
+    def dates(pattern, curve, valleys):
+        frequencies = [0.0] * WEEKS_PER_YEAR
+        for week, value in curve.items():
+            frequencies[week] = value
+        row = calculate_migration_timing('Bird', frequencies, '', pattern, '', valleys)
+        return build_timing(pattern, row, [])
+
+    # Ovenbird, Allegan: gaps are set by the 23% spring peak
+    ovenbird = {16: 0.092, 17: 0.16, 18: 0.231, 19: 0.203, 20: 0.077, 21: 0.043,
+                32: 0.015, 33: 0.021, 34: 0.035, 35: 0.018, 36: 0.005}
+    fall = dates('summer', ovenbird, [(22, 33), (35, 15)])
+    assert (fall['fall_arrival'], fall['fall_peak'], fall['fall_departure']) == (
+        'September 8-14', 'September 15-21', 'September 22-30')
+    print("  ✓ Weeks with half the visit's peak are added at both ends")
+
+    # Baltimore Oriole, Leelanau: numbers falling through July are not a second arrival
+    oriole = {17: 0.3, 18: 0.322, 19: 0.3, 20: 0.2, 24: 0.045, 25: 0.045, 26: 0.045, 27: 0.045,
+              28: 0.045, 29: 0.045, 30: 0.065, 31: 0.02}
+    late = dates('summer', oriole, [(21, 29), (31, 16)])
+    assert late['fall_arrival'] == 'August 8-14' and late['fall_departure'] == 'August 15-21'
+    print("  ✓ Never more than one week, and not a week under half the peak")
+
+    # One visit across the new year, clipped at both ends
+    winter = dates('winter', {46: 0.06, 47: 0.1, 0: 0.1, 1: 0.05, 2: 0.01}, [(1, 46)])
+    assert winter == {'winter_arrival': 'December 15-21', 'winter_peak': 'December 22-31',
+                      'winter_departure': 'January 8-14'}
+    print("  ✓ Works across the new year")
+
+    print("✓ Clipped visit tests passed\n")
+
+
 def test_realistic_patterns():
     """Test with realistic species timing patterns."""
     print("Testing realistic timing patterns...")
@@ -440,6 +475,7 @@ if __name__ == "__main__":
     test_edge_cases()
     test_realistic_patterns()
     test_dates_do_not_depend_on_label()
+    test_small_visits_are_not_clipped()
 
     print("=" * 60)
     print("✓ ALL TESTS PASSED!")

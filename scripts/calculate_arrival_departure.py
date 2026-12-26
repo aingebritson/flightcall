@@ -25,6 +25,7 @@ from utils.timing_helpers import (
     calculate_threshold,
     get_presence_weeks,
     find_passage_timing,
+    widen_visit,
     week_range
 )
 
@@ -256,6 +257,7 @@ def calculate_timing_single_season_summer(species_name, frequencies, category, p
     arrival_week = find_arrival_week(frequencies, presence_start, presence_end, threshold)
     peak_week, _ = find_peak_week(frequencies, presence_start, presence_end)
     departure_week = find_last_week_above_threshold(frequencies, presence_start, presence_end, threshold)
+    arrival_week, departure_week = widen_visit(frequencies, arrival_week, peak_week, departure_week)
 
     return {
         'species': species_name,
@@ -307,6 +309,7 @@ def calculate_timing_single_season_winter(species_name, frequencies, category, p
     arrival_week = find_arrival_week(frequencies, presence_start, presence_end, threshold)
     peak_week, _ = find_peak_week(frequencies, presence_start, presence_end)
     departure_week = find_last_week_above_threshold(frequencies, presence_start, presence_end, threshold)
+    arrival_week, departure_week = widen_visit(frequencies, arrival_week, peak_week, departure_week)
 
     return {
         'species': species_name,
