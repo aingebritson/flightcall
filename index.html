@@ -124,7 +124,6 @@
       };
       const byName = (a, b) => a.name.localeCompare(b.name);
       const live = counties.filter(c => c.status === 'live').sort(byName);
-      const soon = counties.filter(c => c.status !== 'live').sort(byName);
 
       for (const c of counties) {
         const shape = document.querySelector(`.map [data-county="${c.slug}"]`);
@@ -147,7 +146,7 @@
         }
         shape.addEventListener('click', () => { location.href = `${c.slug}/`; });
       }
-      if (soon.length) document.getElementById('soon').textContent = `Coming soon: ${soon.map(c => c.name).join(', ')}`;
+      if (live.length < counties.length) document.getElementById('soon').textContent = 'More Michigan counties are on the way.';
     }).catch(() => {
       document.getElementById('soon').textContent = 'The county list didn’t load. Reload the page to try again.';
     });

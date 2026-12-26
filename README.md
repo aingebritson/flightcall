@@ -162,7 +162,7 @@ All 83 Michigan counties are already scaffolded, so for those start at step 2.
 ```bash
 python3 scripts/new_county.py genesee US-MI-049
 ```
-This writes `regions/genesee/config.json`, adds a "coming soon" entry to `counties.json`, and creates `genesee/` from the shared app. Commit and push — the coming-soon card and map shading deploy automatically.
+This writes `regions/genesee/config.json`, adds a "coming soon" entry to `counties.json`, and creates `genesee/` from the shared app. Commit and push — the coming-soon page and map shading deploy automatically.
 
 **2. When the eBird data arrives:**
 ```bash
