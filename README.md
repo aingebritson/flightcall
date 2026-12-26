@@ -265,7 +265,9 @@ python3 scripts/build_app_data.py --check      # report out-of-date files
 - Categories: Resident, Single-season, Two-passage Migrant, Vagrant
 - Valley = 4+ consecutive weeks below 15% of peak frequency
 - Species recorded in ≤ 3 of the last 10 years are reclassified as vagrant (requires step 2)
-- Species recorded in ≥ 6 of the last 10 years are never vagrant just because their valleys fit no pattern: if they peak at ≥ 2% of checklists, small bumps between valleys are ignored until a season fits (flagged `best_fit_season`)
+- Species reported in fewer than 10 weeks of the year, or whose valleys fit no pattern, are vagrant, unless they are regular: recorded in ≥ 6 of the last 10 years and peaking at ≥ 2% of checklists
+  - a regular species can pass through in a few weeks (its year count must be known, so this needs step 2)
+  - for a regular species whose valleys fit no pattern, small bumps between valleys are ignored until a season fits (flagged `best_fit_season`)
 - Regular species that don't migrate (`NON_MIGRATORY_SPECIES` in `constants.py`) are always Resident
 - `settle_season()` finishes seasonal birds with four rules, none of them about particular species (thresholds in `constants.py`):
   - a visit of fewer than 5 checklists is stray records and is ignored

@@ -2,13 +2,14 @@
 """
 Classify bird species by valley detection (absence periods):
 - Resident: 0 valleys (always present)
-- Vagrant: < 10 weeks total presence
+- Vagrant: < 10 weeks total presence, unless it is a regular bird (see below)
 - Single-season summer: 1 valley in winter
 - Single-season winter: 1 valley in summer (overwintering)
 - Two-passage migrant: 2 valleys (summer + winter)
 - Irregular: 3+ valleys or valleys that don't fit patterns
 
 Then, for a bird recorded in most recent years (see classify_with_history):
+- one that passes through quickly is not a vagrant for its few weeks
 - one that does not migrate is a resident
 - one whose valleys fit no pattern gets its best-fitting season
 
@@ -52,7 +53,7 @@ from utils.constants import (
     ARRIVAL_THRESHOLD_ABSOLUTE,
     MAX_VAGRANT_ANNUAL_YEARS,
     MIN_REGULAR_ANNUAL_YEARS,
-    MIN_BEST_FIT_PEAK_FREQUENCY,
+    MIN_REGULAR_PEAK_FREQUENCY,
     SPECIES_WITHOUT_ANNUAL_COUNT,
     NON_MIGRATORY_SPECIES,
     MAX_YEAR_ROUND_GAP_WEEKS,
@@ -187,7 +188,7 @@ def calculate_metrics(species_data):
     }
 
 
-def classify_species(metrics):
+def classify_species(metrics, min_weeks=MIN_WEEKS_PRESENCE):
     """
     Classify species based on valley detection.
 
@@ -215,8 +216,8 @@ def classify_species(metrics):
         if metrics['min_max_ratio'] < 0.5:
             flags.append(FLAG_SEASONAL_VARIATION)
 
-    # 2. Vagrant: Fewer than MIN_WEEKS_PRESENCE weeks with any presence OR peak frequency below MIN_PEAK_FREQUENCY
-    elif metrics['weeks_with_presence'] < MIN_WEEKS_PRESENCE or metrics['peak_frequency'] < MIN_PEAK_FREQUENCY:
+    # 2. Vagrant: Fewer than min_weeks weeks with any presence OR peak frequency below MIN_PEAK_FREQUENCY
+    elif metrics['weeks_with_presence'] < min_weeks or metrics['peak_frequency'] < MIN_PEAK_FREQUENCY:
         category = CATEGORY_VAGRANT
         pattern_type = PATTERN_IRREGULAR
         if metrics['peak_frequency'] < MIN_PEAK_FREQUENCY:
@@ -380,7 +381,7 @@ def _join_after(valleys, index):
     return sorted([v for i, v in enumerate(valleys) if i not in (index, second)] + [joined])
 
 
-def fit_best_season(metrics):
+def fit_best_season(metrics, min_weeks=MIN_WEEKS_PRESENCE):
     """
     Classify a regular species whose valleys fit no pattern.
 
@@ -396,7 +397,7 @@ def fit_best_season(metrics):
     while True:
         types = [classify_valley_season(*v) for v in valleys]
         category, pattern_type, flags = classify_species(
-            {**metrics, 'valleys': valleys, 'valley_types': types, 'num_valleys': len(valleys)})
+            {**metrics, 'valleys': valleys, 'valley_types': types, 'num_valleys': len(valleys)}, min_weeks)
         if not UNMATCHED_SHAPE_FLAGS & set(flags):
             return category, pattern_type, flags + [FLAG_BEST_FIT_SEASON], valleys
         if len(valleys) == 1:
@@ -482,8 +483,14 @@ def classify_with_history(metrics, years_present):
 
     Returns: (category, pattern_type, flags)
     """
-    category, pattern_type, flags = classify_species(metrics)
     regular = years_present is None or years_present >= MIN_REGULAR_ANNUAL_YEARS
+    well_reported = metrics['peak_frequency'] >= MIN_REGULAR_PEAK_FREQUENCY
+    # A regular bird can pass through in a few weeks. The year count is what
+    # tells it from one bird that drew a crowd, so here it must be known.
+    quick_passage = regular and years_present is not None and well_reported
+    min_weeks = 0 if quick_passage else MIN_WEEKS_PRESENCE
+
+    category, pattern_type, flags = classify_species(metrics, min_weeks)
     unmatched = bool(UNMATCHED_SHAPE_FLAGS & set(flags))
 
     if regular and metrics['species'] in NON_MIGRATORY_SPECIES:
@@ -491,8 +498,8 @@ def classify_with_history(metrics, years_present):
         # recorded at all (too few weeks, too low a peak) stays a vagrant.
         if unmatched or category not in (CATEGORY_RESIDENT, CATEGORY_VAGRANT):
             return CATEGORY_RESIDENT, PATTERN_YEAR_ROUND, flags + [FLAG_NON_MIGRATORY]
-    elif regular and unmatched and metrics['peak_frequency'] >= MIN_BEST_FIT_PEAK_FREQUENCY:
-        category, pattern_type, flags, valleys = fit_best_season(metrics)
+    elif regular and unmatched and well_reported:
+        category, pattern_type, flags, valleys = fit_best_season(metrics, min_weeks)
         metrics['valleys'] = valleys
         metrics['num_valleys'] = len(valleys)
         metrics['valley_types'] = [classify_valley_season(*v) for v in valleys]

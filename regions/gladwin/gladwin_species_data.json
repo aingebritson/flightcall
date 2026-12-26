@@ -132,18 +132,16 @@
   {
     "name": "American Bittern",
     "code": "amebit",
-    "category": "vagrant",
-    "pattern": "irregular",
-    "flags": [],
+    "category": "single-season",
+    "pattern": "spring",
+    "flags": [
+      "classic_bimodal",
+      "stray_records"
+    ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "April 22-30",
-      "peak": "May 15-21",
-      "last_appears": "August 22-31",
-      "years_present": 6,
-      "last_year_observed": 2024,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "April 22-30",
+      "spring_peak": "May 15-21",
+      "spring_departure": "July 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -1417,18 +1415,18 @@
   {
     "name": "Bay-breasted Warbler",
     "code": "baywar",
-    "category": "vagrant",
-    "pattern": "irregular",
-    "flags": [],
+    "category": "two-passage-migrant",
+    "pattern": "two-passage",
+    "flags": [
+      "classic_bimodal"
+    ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 8-14",
-      "peak": "August 15-21",
-      "last_appears": "September 22-30",
-      "years_present": 7,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 8-14",
+      "spring_peak": "May 15-21",
+      "spring_departure": "May 15-21",
+      "fall_arrival": "August 15-21",
+      "fall_peak": "August 15-21",
+      "fall_departure": "September 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -2069,18 +2067,18 @@
   {
     "name": "Blackpoll Warbler",
     "code": "blawa2",
-    "category": "vagrant",
-    "pattern": "irregular",
-    "flags": [],
+    "category": "two-passage-migrant",
+    "pattern": "two-passage",
+    "flags": [
+      "classic_bimodal"
+    ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 8-14",
-      "peak": "September 8-14",
-      "last_appears": "September 15-21",
-      "years_present": 6,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 8-14",
+      "spring_peak": "May 15-21",
+      "spring_departure": "May 22-31",
+      "fall_arrival": "September 1-7",
+      "fall_peak": "September 8-14",
+      "fall_departure": "September 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -3173,18 +3171,18 @@
   {
     "name": "Canada Warbler",
     "code": "canwar",
-    "category": "vagrant",
-    "pattern": "irregular",
-    "flags": [],
+    "category": "two-passage-migrant",
+    "pattern": "two-passage",
+    "flags": [
+      "classic_bimodal"
+    ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 8-14",
-      "peak": "May 22-31",
-      "last_appears": "August 15-21",
-      "years_present": 6,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 8-14",
+      "spring_peak": "May 22-31",
+      "spring_departure": "May 22-31",
+      "fall_arrival": "August 1-7",
+      "fall_peak": "August 1-7",
+      "fall_departure": "August 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -13461,18 +13459,18 @@
   {
     "name": "Swainson's Thrush",
     "code": "swathr",
-    "category": "vagrant",
-    "pattern": "irregular",
-    "flags": [],
+    "category": "two-passage-migrant",
+    "pattern": "two-passage",
+    "flags": [
+      "classic_bimodal"
+    ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 1-7",
-      "peak": "September 8-14",
-      "last_appears": "October 8-14",
-      "years_present": 6,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 15-21",
+      "spring_peak": "May 22-31",
+      "spring_departure": "June 1-7",
+      "fall_arrival": "September 8-14",
+      "fall_peak": "September 8-14",
+      "fall_departure": "October 8-14"
     },
     "weekly_frequency": [
       0.0,

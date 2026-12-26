@@ -1702,18 +1702,13 @@
   {
     "name": "Black Scoter",
     "code": "blasco",
-    "category": "vagrant",
-    "pattern": "irregular",
+    "category": "single-season",
+    "pattern": "fall",
     "flags": [],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 1-7",
-      "peak": "October 22-31",
-      "last_appears": "November 8-14",
-      "years_present": 6,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "fall_arrival": "October 8-14",
+      "fall_peak": "October 22-31",
+      "fall_departure": "November 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -9030,18 +9025,16 @@
   {
     "name": "Lapland Longspur",
     "code": "laplon",
-    "category": "vagrant",
-    "pattern": "irregular",
-    "flags": [],
+    "category": "single-season",
+    "pattern": "fall",
+    "flags": [
+      "classic_bimodal",
+      "stray_records"
+    ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "April 15-21",
-      "peak": "October 8-14",
-      "last_appears": "October 15-21",
-      "years_present": 7,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "fall_arrival": "September 15-21",
+      "fall_peak": "October 8-14",
+      "fall_departure": "October 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -17871,18 +17864,18 @@
   {
     "name": "Wilson's Warbler",
     "code": "wilwar",
-    "category": "vagrant",
-    "pattern": "irregular",
-    "flags": [],
+    "category": "two-passage-migrant",
+    "pattern": "two-passage",
+    "flags": [
+      "classic_bimodal"
+    ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 8-14",
-      "peak": "May 22-31",
-      "last_appears": "September 15-21",
-      "years_present": 10,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 15-21",
+      "spring_peak": "May 22-31",
+      "spring_departure": "May 22-31",
+      "fall_arrival": "August 22-31",
+      "fall_peak": "August 22-31",
+      "fall_departure": "September 15-21"
     },
     "weekly_frequency": [
       0.0,

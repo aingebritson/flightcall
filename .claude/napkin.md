@@ -28,7 +28,7 @@
 5. **[2026-07-03] Regenerate all live counties from committed intermediates (no EBD needed)**
    Do instead: after pipeline logic changes, loop live counties running classify→timing→merge then `cp regions/<c>/<c>_species_data.json <c>/data/` and run `build_app_data.py`; verify via git diff that only intended species changed and category totals hold.
 6. **[2026-12-26] "Vagrant" must mean barely recorded, not "unusual shape"**
-   Do instead: put new classification rules in `classify_with_history()` (tested directly, not via the copy in the test file); after adding a county, list vagrants with 6+ years and a 2%+ peak: only birds present under 10 weeks should remain.
+   Do instead: put new classification rules in `classify_with_history()` (tested directly, not via the copy in the test file); after adding a county, list vagrants with 6+ years and a 2%+ peak: there should be none. Checklist counts can't catch one bird that drew a crowd; only the years recorded can.
 7. **[2026-12-26] Labels pick wording only; dates come from the valleys and must never depend on the label**
    Do instead: keep `settle_season()` to rules that fix a pattern across many birds (no species names, no one-off thresholds). After a change, compare every visit's dates in `app.json` with `main`: each one should be kept, or dropped only by the stray-record or short-gap rule.
 

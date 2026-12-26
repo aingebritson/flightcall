@@ -7052,18 +7052,13 @@
   {
     "name": "Eurasian Tree Sparrow",
     "code": "eurspa",
-    "category": "vagrant",
-    "pattern": "irregular",
+    "category": "single-season",
+    "pattern": "summer",
     "flags": [],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 8-14",
+      "arrival": "May 8-14",
       "peak": "May 22-31",
-      "last_appears": "June 15-21",
-      "years_present": 6,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "departure": "June 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -8166,18 +8161,18 @@
   {
     "name": "Gray-cheeked Thrush",
     "code": "grathr",
-    "category": "vagrant",
-    "pattern": "irregular",
-    "flags": [],
+    "category": "two-passage-migrant",
+    "pattern": "two-passage",
+    "flags": [
+      "classic_bimodal"
+    ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 8-14",
-      "peak": "September 8-14",
-      "last_appears": "October 1-7",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 15-21",
+      "spring_peak": "May 15-21",
+      "spring_departure": "May 22-31",
+      "fall_arrival": "September 1-7",
+      "fall_peak": "September 8-14",
+      "fall_departure": "September 22-30"
     },
     "weekly_frequency": [
       0.0,
@@ -18042,18 +18037,13 @@
   {
     "name": "Summer Tanager",
     "code": "sumtan",
-    "category": "vagrant",
-    "pattern": "irregular",
+    "category": "single-season",
+    "pattern": "spring",
     "flags": [],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 1-7",
-      "peak": "May 8-14",
-      "last_appears": "May 22-31",
-      "years_present": 7,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 1-7",
+      "spring_peak": "May 8-14",
+      "spring_departure": "May 15-21"
     },
     "weekly_frequency": [
       0.0,

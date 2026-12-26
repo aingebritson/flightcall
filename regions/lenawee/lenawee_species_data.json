@@ -3748,18 +3748,18 @@
   {
     "name": "Canada Warbler",
     "code": "canwar",
-    "category": "vagrant",
-    "pattern": "irregular",
-    "flags": [],
+    "category": "two-passage-migrant",
+    "pattern": "two-passage",
+    "flags": [
+      "classic_bimodal"
+    ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 1-7",
-      "peak": "May 15-21",
-      "last_appears": "September 8-14",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 8-14",
+      "spring_peak": "May 15-21",
+      "spring_departure": "May 22-31",
+      "fall_arrival": "August 22-31",
+      "fall_peak": "September 8-14",
+      "fall_departure": "September 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -6995,18 +6995,18 @@
   {
     "name": "Gray-cheeked Thrush",
     "code": "grathr",
-    "category": "vagrant",
-    "pattern": "irregular",
-    "flags": [],
+    "category": "two-passage-migrant",
+    "pattern": "two-passage",
+    "flags": [
+      "classic_bimodal"
+    ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 1-7",
-      "peak": "September 8-14",
-      "last_appears": "September 22-30",
-      "years_present": 9,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 1-7",
+      "spring_peak": "May 15-21",
+      "spring_departure": "May 15-21",
+      "fall_arrival": "September 8-14",
+      "fall_peak": "September 8-14",
+      "fall_departure": "September 22-30"
     },
     "weekly_frequency": [
       0.0,
@@ -9809,18 +9809,16 @@
   {
     "name": "Mourning Warbler",
     "code": "mouwar",
-    "category": "vagrant",
-    "pattern": "irregular",
-    "flags": [],
+    "category": "single-season",
+    "pattern": "spring",
+    "flags": [
+      "classic_bimodal",
+      "stray_records"
+    ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 8-14",
-      "peak": "May 15-21",
-      "last_appears": "September 15-21",
-      "years_present": 6,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 15-21",
+      "spring_peak": "May 15-21",
+      "spring_departure": "June 1-7"
     },
     "weekly_frequency": [
       0.0,
@@ -10786,18 +10784,13 @@
   {
     "name": "Northern Waterthrush",
     "code": "norwat",
-    "category": "vagrant",
-    "pattern": "irregular",
+    "category": "single-season",
+    "pattern": "spring",
     "flags": [],
     "timing": {
-      "status": "irregular",
-      "first_appears": "April 22-30",
-      "peak": "May 1-7",
-      "last_appears": "September 15-21",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "April 22-30",
+      "spring_peak": "May 1-7",
+      "spring_departure": "May 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -10979,18 +10972,18 @@
   {
     "name": "Orange-crowned Warbler",
     "code": "orawar",
-    "category": "vagrant",
-    "pattern": "irregular",
-    "flags": [],
+    "category": "two-passage-migrant",
+    "pattern": "two-passage",
+    "flags": [
+      "classic_bimodal"
+    ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "April 15-21",
-      "peak": "May 8-14",
-      "last_appears": "October 8-14",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 1-7",
+      "spring_peak": "May 8-14",
+      "spring_departure": "May 15-21",
+      "fall_arrival": "September 22-30",
+      "fall_peak": "September 22-30",
+      "fall_departure": "October 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -11442,18 +11435,18 @@
   {
     "name": "Philadelphia Vireo",
     "code": "phivir",
-    "category": "vagrant",
-    "pattern": "irregular",
-    "flags": [],
+    "category": "two-passage-migrant",
+    "pattern": "two-passage",
+    "flags": [
+      "classic_bimodal"
+    ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 1-7",
-      "peak": "September 8-14",
-      "last_appears": "September 22-30",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 8-14",
+      "spring_peak": "May 15-21",
+      "spring_departure": "May 15-21",
+      "fall_arrival": "September 1-7",
+      "fall_peak": "September 8-14",
+      "fall_departure": "September 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -17043,18 +17036,18 @@
   {
     "name": "Wilson's Warbler",
     "code": "wilwar",
-    "category": "vagrant",
-    "pattern": "irregular",
-    "flags": [],
+    "category": "two-passage-migrant",
+    "pattern": "two-passage",
+    "flags": [
+      "classic_bimodal"
+    ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 1-7",
-      "peak": "May 15-21",
-      "last_appears": "September 15-21",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 8-14",
+      "spring_peak": "May 15-21",
+      "spring_departure": "May 22-31",
+      "fall_arrival": "September 1-7",
+      "fall_peak": "September 8-14",
+      "fall_departure": "September 15-21"
     },
     "weekly_frequency": [
       0.0,

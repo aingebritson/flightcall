@@ -10804,18 +10804,16 @@
   {
     "name": "Mourning Warbler",
     "code": "mouwar",
-    "category": "vagrant",
-    "pattern": "irregular",
-    "flags": [],
+    "category": "single-season",
+    "pattern": "spring",
+    "flags": [
+      "classic_bimodal",
+      "stray_records"
+    ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 1-7",
-      "peak": "May 15-21",
-      "last_appears": "September 15-21",
-      "years_present": 10,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 15-21",
+      "spring_peak": "May 15-21",
+      "spring_departure": "May 22-31"
     },
     "weekly_frequency": [
       0.0,
