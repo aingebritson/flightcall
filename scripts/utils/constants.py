@@ -144,6 +144,31 @@ OVERWINTERING_FREQUENCY_THRESHOLD = 0.05  # 5% of peak
 # regardless of barchart pattern (requires EBD data via calculate_annual_presence.py)
 MAX_VAGRANT_ANNUAL_YEARS = 3
 
+# A species recorded in at least this many of the last 10 complete years is a
+# regular bird. If its absence gaps fit no pattern, it gets the best-fitting
+# season instead of 'vagrant'.
+MIN_REGULAR_ANNUAL_YEARS = 6
+
+# ...as long as it peaks on at least this share of checklists. Below that the
+# weekly numbers are too thin to date an arrival or departure.
+MIN_BEST_FIT_PEAK_FREQUENCY = 0.02  # 2%
+
+# Common names the EBD step cannot count, so a missing entry means "unknown",
+# not "zero years". The EBD files Rock Pigeon under category "domestic", and
+# calculate_annual_presence.py counts only "species".
+SPECIES_WITHOUT_ANNUAL_COUNT = frozenset({'Rock Pigeon'})
+
+# Birds that do not migrate in Michigan. Dips in their records come from thin
+# data, so a regular one is always year-round.
+NON_MIGRATORY_SPECIES = frozenset({
+    'Rock Pigeon', 'Eurasian Collared-Dove', 'House Sparrow', 'Red-bellied Woodpecker', 'Downy Woodpecker',
+    'Hairy Woodpecker', 'Pileated Woodpecker', 'Black-backed Woodpecker',
+    'Black-capped Chickadee', 'Tufted Titmouse', 'White-breasted Nuthatch',
+    'Carolina Wren', 'Northern Cardinal', 'Canada Jay', 'Ruffed Grouse',
+    'Spruce Grouse', 'Sharp-tailed Grouse', 'Wild Turkey', 'Ring-necked Pheasant',
+    'Northern Bobwhite', 'Great Horned Owl', 'Barred Owl', 'Eastern Screech-Owl',
+})
+
 
 # ==============================================================================
 # DATA VALIDATION CONSTANTS
@@ -221,6 +246,8 @@ FLAG_THREE_VALLEYS_IRREGULAR = 'three_valleys_irregular'
 FLAG_CLOSE_VALLEYS = 'close_valleys'
 FLAG_WINTER_BREEDING = 'winter_breeding'
 FLAG_LOW_ANNUAL_PRESENCE = 'low_annual_presence'
+FLAG_BEST_FIT_SEASON = 'best_fit_season'
+FLAG_NON_MIGRATORY = 'non_migratory'
 
 
 # ==============================================================================

@@ -263,6 +263,8 @@ python3 scripts/build_app_data.py --check      # report out-of-date files
 - Categories: Resident, Single-season, Two-passage Migrant, Vagrant
 - Valley = 4+ consecutive weeks below 15% of peak frequency
 - Species recorded in ≤ 3 of the last 10 years are reclassified as vagrant (requires step 2)
+- Species recorded in ≥ 6 of the last 10 years are never vagrant just because their valleys fit no pattern: if they peak at ≥ 2% of checklists, small bumps between valleys are ignored until a season fits (flagged `best_fit_season`)
+- Regular species that don't migrate (`NON_MIGRATORY_SPECIES` in `constants.py`) are always Resident
 
 **4. calculate_arrival_departure.py**
 - Calculates arrival, peak, and departure timing

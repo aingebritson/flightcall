@@ -1604,17 +1604,13 @@
   {
     "name": "Barred Owl",
     "code": "barowl",
-    "category": "two-passage-migrant",
+    "category": "resident",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "non_migratory"
     ],
     "timing": {
-      "spring_arrival": "December 22-31",
-      "spring_peak": "January 22-31",
-      "spring_departure": "May 22-31",
-      "fall_arrival": "August 8-14",
-      "fall_peak": "September 8-14",
-      "fall_departure": "September 15-21"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0087036,
@@ -3294,19 +3290,18 @@
   {
     "name": "Bonaparte's Gull",
     "code": "bongul",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "November 15-21",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "March 22-31",
+      "spring_peak": "April 15-21",
+      "spring_departure": "April 15-21",
+      "fall_arrival": "October 1-7",
+      "fall_peak": "November 15-21",
+      "fall_departure": "January 1-7"
     },
     "weekly_frequency": [
       0.0064132,
@@ -4340,19 +4335,14 @@
   {
     "name": "Cedar Waxwing",
     "code": "cedwax",
-    "category": "vagrant",
+    "category": "single-season",
     "flags": [
-      "two_valleys_same_season"
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
+      "arrival": "May 1-7",
       "peak": "September 1-7",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "departure": "November 8-14"
     },
     "weekly_frequency": [
       0.0336693,
@@ -6178,17 +6168,13 @@
   {
     "name": "Eastern Screech-Owl",
     "code": "easowl",
-    "category": "two-passage-migrant",
+    "category": "resident",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "non_migratory"
     ],
     "timing": {
-      "spring_arrival": "December 8-14",
-      "spring_peak": "December 15-21",
-      "spring_departure": "March 1-7",
-      "fall_arrival": "August 8-14",
-      "fall_peak": "September 15-21",
-      "fall_departure": "October 15-21"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0096198,
@@ -7843,14 +7829,13 @@
   {
     "name": "Great Horned Owl",
     "code": "greowl",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "September 8-14",
-      "winter_peak": "December 8-14",
-      "winter_departure": "May 15-21"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0176363,
@@ -10756,19 +10741,18 @@
   {
     "name": "Mourning Warbler",
     "code": "mouwar",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 8-14",
-      "peak": "May 15-21",
-      "last_appears": "September 15-21",
-      "years_present": 10,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 15-21",
+      "spring_peak": "May 15-21",
+      "spring_departure": "May 22-31",
+      "fall_arrival": "September 1-7",
+      "fall_peak": "September 8-14",
+      "fall_departure": "September 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -14221,12 +14205,12 @@
   {
     "name": "Ring-necked Pheasant",
     "code": "rinphe",
-    "category": "single-season",
-    "flags": [],
+    "category": "resident",
+    "flags": [
+      "non_migratory"
+    ],
     "timing": {
-      "arrival": "May 15-21",
-      "peak": "May 15-21",
-      "departure": "May 15-21"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0016033,

@@ -1645,12 +1645,12 @@
   {
     "name": "Barred Owl",
     "code": "barowl",
-    "category": "single-season",
-    "flags": [],
+    "category": "resident",
+    "flags": [
+      "non_migratory"
+    ],
     "timing": {
-      "arrival": "December 15-21",
-      "peak": "February 22-28",
-      "departure": "October 15-21"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0054054,
@@ -2165,14 +2165,13 @@
   {
     "name": "Black-backed Woodpecker",
     "code": "blawoo",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "December 22-31",
-      "winter_peak": "February 8-14",
-      "winter_departure": "February 8-14"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0054054,
@@ -6065,14 +6064,13 @@
   {
     "name": "Downy Woodpecker",
     "code": "dowwoo",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "July 1-7",
-      "winter_peak": "February 15-21",
-      "winter_departure": "May 15-21"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.1783784,
@@ -7608,19 +7606,14 @@
   {
     "name": "Golden-crowned Kinglet",
     "code": "golkin",
-    "category": "vagrant",
+    "category": "single-season",
     "flags": [
-      "two_valleys_same_season"
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
+      "arrival": "March 1-7",
       "peak": "September 22-30",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "departure": "November 1-7"
     },
     "weekly_frequency": [
       0.027027,
@@ -8241,14 +8234,13 @@
   {
     "name": "Great Horned Owl",
     "code": "grehor",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "February 15-21",
-      "winter_peak": "March 1-7",
-      "winter_departure": "March 15-21"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0,
@@ -8440,19 +8432,18 @@
   {
     "name": "Greater Yellowlegs",
     "code": "greyel",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "April 8-14",
-      "peak": "May 1-7",
-      "last_appears": "November 8-14",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "April 22-30",
+      "spring_peak": "May 1-7",
+      "spring_departure": "May 15-21",
+      "fall_arrival": "October 15-21",
+      "fall_peak": "October 15-21",
+      "fall_departure": "October 15-21"
     },
     "weekly_frequency": [
       0.0,
@@ -9346,14 +9337,13 @@
   {
     "name": "House Sparrow",
     "code": "houspa",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "May 22-31",
-      "winter_peak": "February 15-21",
-      "winter_departure": "April 1-7"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0216216,
@@ -10654,19 +10644,18 @@
   {
     "name": "Lincoln's Sparrow",
     "code": "linspa",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "May 1-7",
-      "peak": "September 22-30",
-      "last_appears": "October 15-21",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 8-14",
+      "spring_peak": "May 15-21",
+      "spring_departure": "June 1-7",
+      "fall_arrival": "August 22-31",
+      "fall_peak": "September 22-30",
+      "fall_departure": "October 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -11965,14 +11954,13 @@
   {
     "name": "Northern Cardinal",
     "code": "norcar",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "September 22-30",
-      "winter_peak": "February 15-21",
-      "winter_departure": "August 1-7"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0216216,
@@ -14328,19 +14316,15 @@
   {
     "name": "Red Crossbill",
     "code": "redcro",
-    "category": "vagrant",
+    "category": "single-season",
     "flags": [
-      "three_valleys_irregular"
+      "overwintering",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "August 8-14",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2025,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "winter_arrival": "September 22-30",
+      "winter_peak": "December 15-21",
+      "winter_departure": "March 22-31"
     },
     "weekly_frequency": [
       0.0162162,
@@ -14530,14 +14514,13 @@
   {
     "name": "Red-bellied Woodpecker",
     "code": "redwoo",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "October 8-14",
-      "winter_peak": "February 15-21",
-      "winter_departure": "May 22-31"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0594595,
@@ -16133,15 +16116,14 @@
   {
     "name": "Ruffed Grouse",
     "code": "rufgro",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
       "overwintering",
-      "two_summer_valleys_merged"
+      "two_summer_valleys_merged",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "September 15-21",
-      "winter_peak": "May 22-31",
-      "winter_departure": "June 22-30"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0378378,
@@ -19508,14 +19490,13 @@
   {
     "name": "White-breasted Nuthatch",
     "code": "whinut",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "July 1-7",
-      "winter_peak": "February 15-21",
-      "winter_departure": "May 8-14"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0864865,

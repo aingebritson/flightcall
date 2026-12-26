@@ -7,6 +7,10 @@ Classify bird species by valley detection (absence periods):
 - Single-season winter: 1 valley in summer (overwintering)
 - Two-passage migrant: 2 valleys (summer + winter)
 - Irregular: 3+ valleys or valleys that don't fit patterns
+
+Then, for a bird recorded in most recent years (see classify_with_history):
+- one that does not migrate is a resident
+- one whose valleys fit no pattern gets its best-fitting season
 """
 
 import csv
@@ -43,6 +47,11 @@ from utils.constants import (
     OVERWINTERING_MIN_WEEKS,
     ARRIVAL_THRESHOLD_ABSOLUTE,
     MAX_VAGRANT_ANNUAL_YEARS,
+    MIN_REGULAR_ANNUAL_YEARS,
+    MIN_BEST_FIT_PEAK_FREQUENCY,
+    SPECIES_WITHOUT_ANNUAL_COUNT,
+    NON_MIGRATORY_SPECIES,
+    WEEKS_PER_YEAR,
     # Categories
     CATEGORY_RESIDENT,
     CATEGORY_SINGLE_SEASON,
@@ -67,7 +76,9 @@ from utils.constants import (
     FLAG_THREE_VALLEYS_IRREGULAR,
     FLAG_CLOSE_VALLEYS,
     FLAG_WINTER_BREEDING,
-    FLAG_LOW_ANNUAL_PRESENCE
+    FLAG_LOW_ANNUAL_PRESENCE,
+    FLAG_BEST_FIT_SEASON,
+    FLAG_NON_MIGRATORY
 )
 
 
@@ -331,6 +342,90 @@ def classify_species(metrics):
     return category, pattern_type, flags
 
 
+# Flags meaning "the gaps fit no known pattern", as opposed to "barely recorded"
+UNMATCHED_SHAPE_FLAGS = {
+    'two_valleys_same_season', 'two_valleys_close', 'three_valleys_irregular',
+    'many_valleys', 'one_valley_mixed_season',
+}
+
+
+def _presence_between(frequencies, valley, next_valley):
+    """Total frequency in the weeks between one valley and the next (wraps the year)."""
+    total = 0
+    week = (valley[1] + 1) % WEEKS_PER_YEAR
+    while week != next_valley[0]:
+        total += frequencies[week]
+        week = (week + 1) % WEEKS_PER_YEAR
+    return total
+
+
+def fit_best_season(metrics):
+    """
+    Classify a regular species whose valleys fit no pattern.
+
+    Joins neighbouring valleys, ignoring the small bump between them, until the
+    rest fit a pattern. Same-season neighbours are joined first, then whichever
+    pair has the least presence between them. A single valley in neither season
+    is a short dip in a bird that is otherwise always here: year-round.
+
+    Returns: (category, pattern_type, flags, valleys)
+    """
+    frequencies = metrics['frequencies']
+    valleys = sorted(metrics['valleys'])
+    while True:
+        types = [classify_valley_season(*v) for v in valleys]
+        category, pattern_type, flags = classify_species(
+            {**metrics, 'valleys': valleys, 'valley_types': types, 'num_valleys': len(valleys)})
+        if not UNMATCHED_SHAPE_FLAGS & set(flags):
+            return category, pattern_type, flags + [FLAG_BEST_FIT_SEASON], valleys
+        if len(valleys) == 1:
+            return CATEGORY_RESIDENT, PATTERN_YEAR_ROUND, [FLAG_BEST_FIT_SEASON], valleys
+
+        count = len(valleys)
+        first = min(range(count), key=lambda i: (
+            types[i] != types[(i + 1) % count],
+            _presence_between(frequencies, valleys[i], valleys[(i + 1) % count])))
+        second = (first + 1) % count
+        joined = (valleys[first][0], valleys[second][1])
+        valleys = sorted([v for i, v in enumerate(valleys) if i not in (first, second)] + [joined])
+
+
+def classify_with_history(metrics, years_present):
+    """
+    Classify a species from its weekly pattern and how many of the last 10
+    complete years it was recorded in (None when that is unknown).
+
+    When a bird's valleys are joined to fit a season, metrics is updated so the
+    saved valleys match and the timing stage uses them too.
+
+    Returns: (category, pattern_type, flags)
+    """
+    category, pattern_type, flags = classify_species(metrics)
+    regular = years_present is None or years_present >= MIN_REGULAR_ANNUAL_YEARS
+    unmatched = bool(UNMATCHED_SHAPE_FLAGS & set(flags))
+
+    if regular and metrics['species'] in NON_MIGRATORY_SPECIES:
+        # Its gaps come from thin data, not absence. One that is barely
+        # recorded at all (too few weeks, too low a peak) stays a vagrant.
+        if unmatched or category not in (CATEGORY_RESIDENT, CATEGORY_VAGRANT):
+            return CATEGORY_RESIDENT, PATTERN_YEAR_ROUND, flags + [FLAG_NON_MIGRATORY]
+    elif regular and unmatched and metrics['peak_frequency'] >= MIN_BEST_FIT_PEAK_FREQUENCY:
+        category, pattern_type, flags, valleys = fit_best_season(metrics)
+        metrics['valleys'] = valleys
+        metrics['num_valleys'] = len(valleys)
+        metrics['valley_types'] = [classify_valley_season(*v) for v in valleys]
+
+    # Recorded in too few recent years: vagrant whatever the barchart shows.
+    # Residents are excluded: a genuine year-round species may have thin recent
+    # records in a small county without being a vagrant.
+    if (years_present is not None and years_present <= MAX_VAGRANT_ANNUAL_YEARS
+            and category != CATEGORY_RESIDENT):
+        category, pattern_type = CATEGORY_VAGRANT, PATTERN_IRREGULAR
+        flags.append(FLAG_LOW_ANNUAL_PRESENCE)
+
+    return category, pattern_type, flags
+
+
 def main():
     import sys
 
@@ -400,20 +495,10 @@ def main():
 
     for species in species_data:
         metrics = calculate_metrics(species)
-        category, pattern_type, flags = classify_species(metrics)
-
-        # Annual presence override: if EBD data is available and the species was
-        # recorded in <= MAX_VAGRANT_ANNUAL_YEARS of the last 10 complete years,
-        # reclassify as vagrant regardless of barchart pattern.
-        # Residents are excluded — a genuine year-round species may have thin
-        # recent records in a small county without being a vagrant.
-        if annual_presence and category != CATEGORY_RESIDENT:
+        years_present = None  # unknown
+        if annual_presence and metrics['species'] not in SPECIES_WITHOUT_ANNUAL_COUNT:
             years_present = annual_presence.get(metrics['species'], {}).get('years', 0)
-            if years_present <= MAX_VAGRANT_ANNUAL_YEARS:
-                category = CATEGORY_VAGRANT
-                pattern_type = PATTERN_IRREGULAR
-                if FLAG_LOW_ANNUAL_PRESENCE not in flags:
-                    flags.append(FLAG_LOW_ANNUAL_PRESENCE)
+        category, pattern_type, flags = classify_with_history(metrics, years_present)
 
         # Track changes
         old_category = old_classifications.get(metrics['species'])

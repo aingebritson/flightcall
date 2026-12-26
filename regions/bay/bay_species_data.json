@@ -1713,14 +1713,13 @@
   {
     "name": "Barred Owl",
     "code": "barowl",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
-      "overwintering"
+      "overwintering",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "November 15-21",
-      "winter_peak": "December 15-21",
-      "winter_departure": "December 22-31"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0013021,
@@ -4441,19 +4440,13 @@
   {
     "name": "Carolina Wren",
     "code": "carwre",
-    "category": "vagrant",
+    "category": "resident",
     "flags": [
-      "three_valleys_irregular"
+      "three_valleys_irregular",
+      "non_migratory"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "August 22-31",
-      "last_appears": "December 22-31",
-      "years_present": 9,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0052083,
@@ -5269,19 +5262,18 @@
   {
     "name": "Common Loon",
     "code": "comloo",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular"
+      "classic_bimodal",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "November 1-7",
-      "last_appears": "December 8-14",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "April 1-7",
+      "spring_peak": "April 15-21",
+      "spring_departure": "April 22-30",
+      "fall_arrival": "October 22-31",
+      "fall_peak": "November 1-7",
+      "fall_departure": "November 8-14"
     },
     "weekly_frequency": [
       0.0039063,
@@ -6472,17 +6464,13 @@
   {
     "name": "Eastern Screech-Owl",
     "code": "easowl",
-    "category": "two-passage-migrant",
+    "category": "resident",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "non_migratory"
     ],
     "timing": {
-      "spring_arrival": "December 15-21",
-      "spring_peak": "March 8-14",
-      "spring_departure": "May 8-14",
-      "fall_arrival": "September 1-7",
-      "fall_peak": "October 1-7",
-      "fall_departure": "October 1-7"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0143229,
@@ -7257,20 +7245,19 @@
   {
     "name": "Franklin's Gull",
     "code": "fragul",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "three_valleys_irregular",
-      "low_presence"
+      "classic_bimodal",
+      "low_presence",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "April 1-7",
-      "peak": "October 8-14",
-      "last_appears": "November 22-30",
-      "years_present": 6,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "May 15-21",
+      "spring_peak": "May 15-21",
+      "spring_departure": "May 15-21",
+      "fall_arrival": "October 8-14",
+      "fall_peak": "October 8-14",
+      "fall_departure": "October 8-14"
     },
     "weekly_frequency": [
       0.0,
@@ -8227,15 +8214,14 @@
   {
     "name": "Great Horned Owl",
     "code": "greowl",
-    "category": "single-season",
+    "category": "resident",
     "flags": [
       "overwintering",
-      "two_summer_valleys_merged"
+      "two_summer_valleys_merged",
+      "non_migratory"
     ],
     "timing": {
-      "winter_arrival": "October 8-14",
-      "winter_peak": "December 8-14",
-      "winter_departure": "May 15-21"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.0130208,
@@ -13799,19 +13785,18 @@
   {
     "name": "Pine Warbler",
     "code": "pinwar",
-    "category": "vagrant",
+    "category": "two-passage-migrant",
     "flags": [
-      "many_valleys"
+      "three_valley_migrant",
+      "best_fit_season"
     ],
     "timing": {
-      "status": "irregular",
-      "first_appears": "January 1-7",
-      "peak": "April 22-30",
-      "last_appears": "December 22-31",
-      "years_present": 10,
-      "last_year_observed": 2026,
-      "presence_window_start": 2016,
-      "presence_window_end": 2025
+      "spring_arrival": "April 8-14",
+      "spring_peak": "April 22-30",
+      "spring_departure": "May 22-31",
+      "fall_arrival": "August 22-31",
+      "fall_peak": "September 8-14",
+      "fall_departure": "September 22-30"
     },
     "weekly_frequency": [
       0.0117188,
@@ -15557,17 +15542,13 @@
   {
     "name": "Ring-necked Pheasant",
     "code": "rinphe",
-    "category": "two-passage-migrant",
+    "category": "resident",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "non_migratory"
     ],
     "timing": {
-      "spring_arrival": "February 15-21",
-      "spring_peak": "May 22-31",
-      "spring_departure": "July 22-31",
-      "fall_arrival": "October 1-7",
-      "fall_peak": "November 15-21",
-      "fall_departure": "November 22-30"
+      "status": "year-round"
     },
     "weekly_frequency": [
       0.015625,
