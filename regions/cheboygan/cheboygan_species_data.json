@@ -4113,16 +4113,22 @@
   {
     "name": "Carolina Wren",
     "code": "carwre",
-    "category": "single-season",
-    "pattern": "fall",
+    "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "classic_bimodal",
-      "stray_records"
+      "stray_records",
+      "non_migratory"
     ],
     "timing": {
-      "fall_arrival": "September 22-30",
-      "fall_peak": "September 22-30",
-      "fall_departure": "January 1-7"
+      "status": "irregular",
+      "first_appears": "January 1-7",
+      "peak": "September 22-30",
+      "last_appears": "December 22-31",
+      "years_present": 5,
+      "last_year_observed": 2024,
+      "presence_window_start": 2016,
+      "presence_window_end": 2025
     },
     "weekly_frequency": [
       0.0057143,
@@ -5960,18 +5966,24 @@
   {
     "name": "Eastern Screech-Owl",
     "code": "easowl",
-    "category": "single-season",
-    "pattern": "fall",
+    "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "three_valley_migrant",
       "low_presence",
       "stray_records",
-      "stray_records"
+      "stray_records",
+      "non_migratory"
     ],
     "timing": {
-      "fall_arrival": "November 15-21",
-      "fall_peak": "November 15-21",
-      "fall_departure": "December 15-21"
+      "status": "irregular",
+      "first_appears": "February 1-7",
+      "peak": "November 15-21",
+      "last_appears": "December 15-21",
+      "years_present": 4,
+      "last_year_observed": 2023,
+      "presence_window_start": 2016,
+      "presence_window_end": 2025
     },
     "weekly_frequency": [
       0.0,

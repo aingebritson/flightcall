@@ -10,7 +10,8 @@ Classify bird species by valley detection (absence periods):
 
 Then, for a bird recorded in most recent years (see classify_with_history):
 - one that passes through quickly is not a vagrant for its few weeks
-- one that does not migrate is a resident
+- one that does not migrate is a resident (if it is not regular, it is a vagrant:
+  its few records must not be given migration dates)
 - one whose valleys fit no pattern gets its best-fitting season
 
 Last, settle_season drops stray records and short dips, then picks the label.
@@ -517,7 +518,13 @@ def classify_with_history(metrics, years_present):
         metrics['valleys'] = valleys
         metrics['num_valleys'] = len(valleys)
         metrics['valley_types'] = [classify_valley_season(*v) for v in valleys]
-    return category, pattern_type, flags + settled
+    flags = flags + settled
+
+    # Too few years to call it a resident, but it does not migrate either
+    if (metrics['species'] in NON_MIGRATORY_SPECIES
+            and category in (CATEGORY_SINGLE_SEASON, CATEGORY_TWO_PASSAGE)):
+        return CATEGORY_VAGRANT, PATTERN_IRREGULAR, flags + [FLAG_NON_MIGRATORY]
+    return category, pattern_type, flags
 
 
 def main():
