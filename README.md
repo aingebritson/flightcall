@@ -279,6 +279,7 @@ python3 scripts/build_app_data.py --check      # report out-of-date files
 - Calculates arrival, peak, and departure timing
 - Converts week numbers to date ranges
 - Threshold: 10% of peak frequency or 0.1% absolute
+- Gaps are measured against the year's peak, which can clip a smaller visit, so each visit is widened by up to one week at either end if that week has at least half of the visit's own peak (`widen_visit()`)
 - A bird with two visits gets `spring_*` and `fall_*` dates, even if its label is `summer` or `winter`
 
 **5. merge_to_json.py**
