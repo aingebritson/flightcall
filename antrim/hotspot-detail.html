@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hotspot | Flightcall</title>
+  <meta name="description" content="What to look for at this birding hotspot, from eBird records.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=National+Park:wght@600&amp;family=Source+Sans+3:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/theme.js"></script>
+</head>
+<body data-page="hotspot">
+  <header class="site-head"><div class="wrap">
+    <a class="brand" href="../">Flightcall</a>
+    <select class="county" id="county" aria-label="County"></select>
+    <nav aria-label="Pages">
+      <a href="./">This week</a>
+      <a href="browse.html">Species</a>
+      <a href="hotspots.html" aria-current="page">Hotspots</a>
+    </nav>
+    <button class="look" type="button" aria-label="Switch between dark and light theme"><span class="sun"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 1.5v2.5M10 16v2.5M1.5 10H4M16 10h2.5M4 4l1.7 1.7M14.3 14.3L16 16M16 4l-1.7 1.7M5.7 14.3L4 16"/></svg></span><span class="moon"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 12A7 7 0 0 1 8 3.5a7 7 0 1 0 8.5 8.5z"/></svg></span></button>
+  </div></header>
+  <main class="wrap" id="app"><p class="notice">Loading…</p></main>
+  <noscript><p class="wrap notice">Flightcall needs JavaScript to draw its charts.</p></noscript>
+  <footer class="site-foot"><div class="wrap">
+    <span>Bird records from <a href="https://ebird.org">eBird</a>, Cornell Lab of Ornithology</span>
+    <a href="../about.html">How it works</a>
+  </div></footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

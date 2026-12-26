@@ -156,6 +156,8 @@ Defined as CSS variables at the top of [washtenaw/css/styles.css](washtenaw/css/
 
 Everything is driven by the root `counties.json` manifest — the landing page cards, the Michigan map, and the deploy workflow all read it. County app files are identical across counties (pages derive the county slug from the URL and the display name from the manifest), so there is nothing to hand-edit.
 
+All 83 Michigan counties are already scaffolded, so for those start at step 2.
+
 **1. Scaffold (before data arrives):**
 ```bash
 python3 scripts/new_county.py genesee US-MI-049
