@@ -190,7 +190,7 @@
     const firstWeek = bird => {
       if (bird.k === 'year') return 100;
       if (bird.k === 'rare') return 200;
-      return eventWeeks(bird, bird.k === 'winter' ? ['winter_arrival'] : ['arrival', 'spring_arrival'])[0] ?? 150;
+      return eventWeeks(bird, bird.k === 'winter' ? ['winter_arrival', 'fall_arrival'] : ['arrival', 'spring_arrival', 'fall_arrival'])[0] ?? 150;
     };
     const sorts = {
       guide: () => 0,           // the data is already in field guide order
@@ -241,12 +241,12 @@
       return parts.length ? `${start} ${parts.length > 1 ? `${parts.slice(0, -1).join(', ')} and ${parts.at(-1)}` : parts[0]}.` : '';
     };
     if (bird.k === 'year') return 'Here all year.';
+    const visit = (s, start, [arrives, leaves]) => season(start, [[arrives, `${s}_arrival`], ['peaks', `${s}_peak`], [leaves, `${s}_departure`]]);
+    const visits = ['spring', 'fall'].filter(s => t[`${s}_peak`]);
     if (bird.k === 'passage') {
-      const passage = (s, start) => season(start, [['arrives', `${s}_arrival`], ['peaks', `${s}_peak`], ['is gone after', `${s}_departure`]]);
-      const seasons = ['spring', 'fall'].filter(s => t[`${s}_peak`]);
-      return seasons.length === 1
-        ? `Reported mainly in ${seasons[0]}. ${passage(seasons[0], 'It')}`
-        : ['Passes through twice.', ...seasons.map(s => passage(s, `In ${s} it`))].join(' ');
+      return visits.length === 1
+        ? `Reported mainly in ${visits[0]}. ${visit(visits[0], 'It', ['arrives', 'is gone after'])}`
+        : ['Passes through twice.', ...visits.map(s => visit(s, `In ${s} it`, ['arrives', 'is gone after']))].join(' ');
     }
     if (bird.k === 'rare') {
       if (t.years_present === undefined) return 'Rare here, with too few records to give dates.';
@@ -254,6 +254,11 @@
       return isRare(bird)
         ? `Rare here: recorded in ${t.years_present} of the 10 years ${window}${t.last_year_observed ? `, most recently ${t.last_year_observed}` : ''}.`
         : `Scarce here: recorded in ${t.years_present === 10 ? 'each' : `${t.years_present}`} of the 10 years ${window}, but on few checklists.`;
+    }
+    // Here for a season, but quiet for part of it: both rises are worth knowing
+    if (visits.length === 2) {
+      const [first, second] = bird.k === 'winter' ? ['fall', 'spring'] : ['spring', 'fall'];
+      return `Here for the ${bird.k}. ${visit(first, 'It', ['arrives', 'is harder to find after'])} ${visit(second, 'Numbers', ['rise again', 'drop after']).replace('peaks', 'peak')}`;
     }
     const prefix = bird.k === 'winter' ? 'winter_' : '';
     return `Here for the ${bird.k}. ${season('It', [['arrives', `${prefix}arrival`], ['peaks', `${prefix}peak`], ['leaves', `${prefix}departure`]])}`;

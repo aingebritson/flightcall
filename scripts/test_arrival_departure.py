@@ -326,25 +326,36 @@ def test_edge_cases():
     print("✓ Edge case tests passed\n")
 
 
-def test_one_passage_dates():
-    """A bird that passes through once has dates for that season only."""
-    print("Testing one-passage dates...")
+def test_dates_do_not_depend_on_label():
+    """Calling a bird summer or winter must not remove a visit's dates."""
+    print("Testing dates against labels...")
 
-    frequencies = [0.0] * WEEKS_PER_YEAR
+    def dates(pattern, frequencies, valleys):
+        row = calculate_migration_timing('Bird', frequencies, '', pattern, '', valleys)
+        return build_timing(pattern, row, [])
+
+    warbler = [0.0] * WEEKS_PER_YEAR
+    for week, value in zip(range(15, 35), (0.008, 0.059, 0.059, 0.073, 0.051, 0.035, 0.024, 0.024,
+                                           0.017, 0.008, 0.003, 0.002, 0.002, 0.004, 0.004, 0.008,
+                                           0.026, 0.032, 0.017, 0.003)):
+        warbler[week] = value
+    valleys = [(24, 30), (34, 15)]
+    passage = dates('two-passage', warbler, valleys)
+    assert passage['fall_arrival'] == 'August 22-31' and passage['fall_peak'] == 'September 1-7'
+    assert dates('summer', warbler, valleys) == passage == dates('winter', warbler, valleys)
+    print("  ✓ Summer, winter and passage birds with two visits get the same dates")
+
+    scoter = [0.0] * WEEKS_PER_YEAR
     for week, value in zip(range(36, 43), (0.01, 0.014, 0.026, 0.038, 0.016, 0.012, 0.005)):
-        frequencies[week] = value
-    frequencies[47] = 0.011  # stray records inside the gap
-    timing = calculate_migration_timing(
-        'Black Scoter', frequencies, 'single-season', 'fall', '', [(43, 35)])
-    dates = {key: value for key, value in timing.items()
-             if key not in ('species', 'category', 'pattern_type')}
-    assert dates == {'fall_arrival': 'October 1-7', 'fall_peak': 'October 22-31',
-                     'fall_departure': 'November 15-21'}, dates
-    assert build_timing('fall', timing, []) == dates
-    assert species_kind({'category': 'single-season', 'timing': dates}) == 'passage'
-    print("  ✓ Fall dates only, and the app shows it as passing through")
+        scoter[week] = value
+    scoter[47] = 0.011  # stray records inside the gap
+    assert dates('fall', scoter, [(43, 35)]) == {
+        'fall_arrival': 'October 1-7', 'fall_peak': 'October 22-31',
+        'fall_departure': 'November 15-21'}
+    assert species_kind({'pattern': 'fall'}) == 'passage'
+    print("  ✓ One visit gets dates for that season only")
 
-    print("✓ One-passage date tests passed\n")
+    print("✓ Date and label tests passed\n")
 
 
 def test_realistic_patterns():
@@ -428,7 +439,7 @@ if __name__ == "__main__":
     test_threshold_calculations()
     test_edge_cases()
     test_realistic_patterns()
-    test_one_passage_dates()
+    test_dates_do_not_depend_on_label()
 
     print("=" * 60)
     print("✓ ALL TESTS PASSED!")

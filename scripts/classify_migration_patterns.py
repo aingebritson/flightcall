@@ -12,8 +12,8 @@ Then, for a bird recorded in most recent years (see classify_with_history):
 - one that does not migrate is a resident
 - one whose valleys fit no pattern gets its best-fitting season
 
-Last, settle_season corrects seasons the valleys alone get wrong: short dips,
-birds that stay for a season, stray records, and birds that pass through once.
+Last, settle_season drops stray records and short dips, then picks the label.
+Dates come from the valleys, so a label never adds or removes one.
 """
 
 import csv
@@ -26,7 +26,6 @@ sys.path.insert(0, str(Path(__file__).parent))
 from utils.valley_detection import (
     detect_valleys,
     classify_valley_season,
-    valley_is_winter,
     serialize_valleys,
 )
 from utils.timing_helpers import week_range
@@ -57,17 +56,11 @@ from utils.constants import (
     SPECIES_WITHOUT_ANNUAL_COUNT,
     NON_MIGRATORY_SPECIES,
     MAX_YEAR_ROUND_GAP_WEEKS,
-    MIN_PASSAGE_CHECKLISTS,
+    MIN_VISIT_CHECKLISTS,
     JUNE_WEEKS,
     JANUARY_WEEKS,
     MIN_WEEKS_TO_STAY,
-    MAX_QUIET_SPELL_WEEKS,
-    MAX_BLIP_SHARE,
-    MAX_MIDWINTER_LULL_WEEKS,
-    FAR_NORTHERN_BREEDERS,
-    SOUTHBOUND_SPLIT_WEEKS,
     VALLEY_THRESHOLD_PEAK_RATIO,
-    VALLEY_THRESHOLD_ABSOLUTE,
     WEEKS_PER_YEAR,
     # Categories
     CATEGORY_RESIDENT,
@@ -99,7 +92,6 @@ from utils.constants import (
     FLAG_BEST_FIT_SEASON,
     FLAG_NON_MIGRATORY,
     FLAG_SHORT_GAP,
-    FLAG_PRESENT_ALL_SEASON,
     FLAG_STRAY_RECORDS
 )
 
@@ -371,14 +363,21 @@ UNMATCHED_SHAPE_FLAGS = {
 }
 
 
+def _weeks_between(valley, next_valley):
+    """The weeks between one valley and the next (wraps the year)."""
+    return week_range((valley[1] + 1) % WEEKS_PER_YEAR, next_valley[0])
+
+
 def _presence_between(frequencies, valley, next_valley):
-    """Total frequency in the weeks between one valley and the next (wraps the year)."""
-    total = 0
-    week = (valley[1] + 1) % WEEKS_PER_YEAR
-    while week != next_valley[0]:
-        total += frequencies[week]
-        week = (week + 1) % WEEKS_PER_YEAR
-    return total
+    """Total frequency in the weeks between one valley and the next."""
+    return sum(frequencies[week] for week in _weeks_between(valley, next_valley))
+
+
+def _join_after(valleys, index):
+    """Join valley `index` to the next one, ignoring the presence between them."""
+    second = (index + 1) % len(valleys)
+    joined = (valleys[index][0], valleys[second][1])
+    return sorted([v for i, v in enumerate(valleys) if i not in (index, second)] + [joined])
 
 
 def fit_best_season(metrics):
@@ -407,183 +406,70 @@ def fit_best_season(metrics):
         first = min(range(count), key=lambda i: (
             types[i] != types[(i + 1) % count],
             _presence_between(frequencies, valleys[i], valleys[(i + 1) % count])))
-        second = (first + 1) % count
-        joined = (valleys[first][0], valleys[second][1])
-        valleys = sorted([v for i, v in enumerate(valleys) if i not in (first, second)] + [joined])
-
-
-def _presence_windows(valleys):
-    """Weeks between each valley and the next, for valleys sorted by start week."""
-    count = len(valleys)
-    return [week_range((valleys[i][1] + 1) % WEEKS_PER_YEAR, valleys[(i + 1) % count][0])
-            for i in range(count)]
-
-
-def _join_across(valleys, index):
-    """Join valley `index` to the next one, dropping the presence between them."""
-    following = (index + 1) % len(valleys)
-    rest = [v for i, v in enumerate(valleys) if i not in (index, following)]
-    return sorted(rest + [(valleys[index][0], valleys[following][1])])
-
-
-def _valley_length(valley):
-    return (valley[1] - valley[0]) % WEEKS_PER_YEAR + 1
-
-
-def _well_reported_in_june(frequencies, present):
-    """Present through June at more than a trace, as a scarce winter bird is not."""
-    return sum(week in present and frequencies[week] >= VALLEY_THRESHOLD_ABSOLUTE
-               for week in JUNE_WEEKS) >= MIN_WEEKS_TO_STAY
-
-
-def _one_window_pattern(metrics, valley, present):
-    """Pattern for a bird with a single absence: year-round, a season, or one passage."""
-    window = week_range((valley[1] + 1) % WEEKS_PER_YEAR, valley[0])
-    if WEEKS_PER_YEAR - len(window) <= MAX_YEAR_ROUND_GAP_WEEKS:
-        return PATTERN_YEAR_ROUND
-
-    peak = max(window, key=lambda week: metrics['frequencies'][week])
-    if metrics['species'] in FAR_NORTHERN_BREEDERS and 8 <= peak < 44:
-        return PATTERN_SPRING if peak < 24 else PATTERN_FALL
-
-    peaks_midwinter = peak >= 44 or peak < 4
-    # At its peak in midwinter and still well reported in June: here all year
-    if peaks_midwinter and _well_reported_in_june(metrics['frequencies'], present):
-        return PATTERN_YEAR_ROUND
-    midwinter = [week for week in window if (week >= 44 or week < 8) and week in present]
-    june_july = [week for week in window if 20 <= week < 28]
-    if not peaks_midwinter and (len(june_july) >= 4
-                                or (set(window) & set(JUNE_WEEKS) and peak < 40)):
-        return PATTERN_SUMMER
-    if (len(midwinter) >= 4 or peak >= 44 or peak < 8
-            or set(window).issuperset(JANUARY_WEEKS)):
-        return PATTERN_WINTER
-    return PATTERN_SPRING if peak < 24 else PATTERN_FALL
-
-
-def _stays_for(month_weeks, present, valleys):
-    """
-    True if a bird stays through a month: no gap touches it, and it is present
-    in at least MIN_WEEKS_TO_STAY of the four weeks (one can be thin by chance).
-    """
-    in_gap = {week for start, end in valleys
-              for week in week_range(start, (end + 1) % WEEKS_PER_YEAR)}
-    return (not in_gap & set(month_weeks)
-            and len(present & set(month_weeks)) >= MIN_WEEKS_TO_STAY)
+        valleys = _join_after(valleys, first)
 
 
 def settle_season(metrics, category, pattern_type):
     """
-    Correct a season that the valleys alone get wrong.
+    Drop stray records and short dips, then pick the label for a seasonal bird.
 
-    A two-passage bird loses the gaps that are not real absences:
-    - present through June or January: it stays for that season, so the gaps on
-      that side are quiet spells (breeding birds are hard to find in
-      late summer)
-    - a "passage" that is only a few stray records, or that peaks at a time of
-      year when nothing migrates that way
-
-    A bird left with one gap is then year-round if the gap is short, a summer or
-    winter bird if it is here in that season, and otherwise passes through once.
+    1. A visit of fewer than MIN_VISIT_CHECKLISTS is stray records: ignore it.
+    2. One gap of MAX_YEAR_ROUND_GAP_WEEKS or less is a dip: year-round.
+    3. The rest keep every visit. Here in June means summer, here in January
+       means winter; otherwise a bird with two visits passes through twice, and
+       one with a single visit takes the season of its best week.
 
     Returns: (category, pattern_type, flags, valleys)
     """
-    unchanged = category, pattern_type, [], metrics['valleys']
     if category not in (CATEGORY_SINGLE_SEASON, CATEGORY_TWO_PASSAGE):
-        return unchanged
+        return category, pattern_type, [], metrics['valleys']
 
     frequencies = metrics['frequencies']
-    # Relative to its own peak only: the 0.5% minimum used to find gaps would call a
-    # scarce bird absent in weeks when it is simply scarce
-    threshold = max(frequencies) * VALLEY_THRESHOLD_PEAK_RATIO
-    present = {week for week, value in enumerate(frequencies) if value >= threshold}
+    checklists = metrics.get('sample_sizes')
     valleys = sorted(metrics['valleys'])
-
-    if category == CATEGORY_SINGLE_SEASON:
-        if len(valleys) > 1:  # two summer valleys, already read as one gap
-            valleys = [(valleys[0][0], valleys[-1][1])]
-        pattern = _one_window_pattern(metrics, valleys[0], present)
-        if pattern == PATTERN_YEAR_ROUND:
-            return CATEGORY_RESIDENT, pattern, [FLAG_SHORT_GAP], valleys
-        if pattern in (PATTERN_SPRING, PATTERN_FALL):
-            return category, pattern, [], valleys
-        return unchanged
-
     flags = []
 
-    def keep_side(winter, flag):
-        """Keep only the valleys on one side of the year, if there are any."""
-        nonlocal valleys
-        kept = [v for v in valleys if valley_is_winter(*v) == winter]
-        if kept and len(kept) < len(valleys):
-            valleys = kept
-            flags.append(flag)
-
-    far_northern = metrics['species'] in FAR_NORTHERN_BREEDERS
-    stays_june = not far_northern and _stays_for(JUNE_WEEKS, present, valleys)
-    stays_january = _stays_for(JANUARY_WEEKS, present, valleys)
-    if stays_june and stays_january and _well_reported_in_june(frequencies, present):
-        return CATEGORY_RESIDENT, PATTERN_YEAR_ROUND, [FLAG_PRESENT_ALL_SEASON], valleys
-
-    # A blip after a very long absence is not the end of the bird's summer
-    if stays_june and len(valleys) == 2:
-        windows = _presence_windows(valleys)
-        totals = [sum(frequencies[week] for week in window) for window in windows]
-        least = totals.index(min(totals))
-        quiet = next((v for v in valleys if not valley_is_winter(*v)), None)
-        if (quiet and _valley_length(quiet) > MAX_QUIET_SPELL_WEEKS
-                and min(totals) < MAX_BLIP_SHARE * sum(totals)):
-            valleys = _join_across(valleys, least)
-            flags.append(FLAG_STRAY_RECORDS)
-    if stays_june:
-        keep_side(True, FLAG_PRESENT_ALL_SEASON)
-    if stays_january:
-        keep_side(False, FLAG_PRESENT_ALL_SEASON)
-
-    # Join valleys across stray records, then any left on the same side of the year
-    checklists = metrics.get('sample_sizes')
-    while len(valleys) > 1:
-        windows = _presence_windows(valleys)
-        amounts = [round(sum(frequencies[week] * (checklists[week] if checklists else 1)
-                             for week in window), 3) for window in windows]
-        least = min(range(len(valleys)), key=lambda i: amounts[i])
-        if checklists and amounts[least] < MIN_PASSAGE_CHECKLISTS:
-            valleys = _join_across(valleys, least)
-            flags.append(FLAG_STRAY_RECORDS)
-            continue
-        same_side = [i for i in range(len(valleys))
-                     if valley_is_winter(*valleys[i])
-                     == valley_is_winter(*valleys[(i + 1) % len(valleys)])]
-        if not same_side:
+    if category == CATEGORY_SINGLE_SEASON and len(valleys) == 2:
+        valleys = [(valleys[0][0], valleys[1][1])]  # two summer valleys, read as one
+    while checklists and len(valleys) > 1:
+        visits = [round(sum(frequencies[week] * checklists[week] for week in
+                            _weeks_between(valley, valleys[(i + 1) % len(valleys)])), 3)
+                  for i, valley in enumerate(valleys)]
+        if min(visits) >= MIN_VISIT_CHECKLISTS:
             break
-        valleys = _join_across(valleys, min(same_side, key=lambda i: amounts[i]))
+        valleys = _join_after(valleys, visits.index(min(visits)))
+        flags.append(FLAG_STRAY_RECORDS)
 
-    # One winter and one summer gap left: each passage must peak in its season
-    if len(valleys) == 2:
-        winter_gap_length = next(_valley_length(v) for v in valleys if valley_is_winter(*v))
-        for valley, window in zip(valleys, _presence_windows(valleys)):
-            peak = max(window, key=lambda week: frequencies[week])
-            spring = valley_is_winter(*valley)
-            # February is midwinter for a fall bird, but an early start to spring
-            if peak >= 44 or peak < (4 if spring else 8):
-                if winter_gap_length <= MAX_MIDWINTER_LULL_WEEKS:
-                    keep_side(False, FLAG_PRESENT_ALL_SEASON)
-            elif (peak >= 24) if spring else (peak < 24 and not far_northern):
-                keep_side(True, FLAG_PRESENT_ALL_SEASON)
+    if len(valleys) == 1:
+        start, end = valleys[0]
+        if len(week_range(start, (end + 1) % WEEKS_PER_YEAR)) <= MAX_YEAR_ROUND_GAP_WEEKS:
+            return CATEGORY_RESIDENT, PATTERN_YEAR_ROUND, flags + [FLAG_SHORT_GAP], valleys
 
-    # A far-northern shorebird heads south from early July. If it is too common then
-    # to leave a gap, its two passages still split at its quietest early-summer week.
-    if len(valleys) == 2 and far_northern:
-        winter_gap, summer_gap = sorted(valleys, key=lambda v: not valley_is_winter(*v))
-        if summer_gap[0] > max(SOUTHBOUND_SPLIT_WEEKS):
-            quietest = min(SOUTHBOUND_SPLIT_WEEKS, key=lambda week: frequencies[week])
-            valleys = sorted([winter_gap, (quietest, quietest)])
+    # The best week of a visit, not of stray records inside a gap
+    visit_weeks = [week for i, valley in enumerate(valleys)
+                   for week in _weeks_between(valley, valleys[(i + 1) % len(valleys)])]
+    best_week = max(visit_weeks, key=lambda week: frequencies[week])
+    peak = frequencies[best_week]
 
-    if len(valleys) > 1:
+    def stays_for(month):
+        present = sum(frequencies[week] >= peak * VALLEY_THRESHOLD_PEAK_RATIO for week in month)
+        return present >= MIN_WEEKS_TO_STAY
+
+    stays = [pattern for pattern, month in ((PATTERN_SUMMER, JUNE_WEEKS),
+                                            (PATTERN_WINTER, JANUARY_WEEKS)) if stays_for(month)]
+    if len(valleys) == 1:  # one gap already says which season the bird could stay for
+        season = PATTERN_SUMMER if classify_valley_season(*valleys[0]) == 'winter' else PATTERN_WINTER
+        stays = [pattern for pattern in stays if pattern == season]
+    if stays:
+        pattern = stays[0]
+    elif len(valleys) > 1:
         return category, pattern_type, flags, valleys
-    pattern = _one_window_pattern(metrics, valleys[0], present)
-    category = CATEGORY_RESIDENT if pattern == PATTERN_YEAR_ROUND else CATEGORY_SINGLE_SEASON
-    return category, pattern, flags, valleys
+    else:
+        pattern = (PATTERN_WINTER if best_week >= 44 or best_week < 8
+                   else PATTERN_SPRING if best_week < 20
+                   else PATTERN_SUMMER if best_week < 28
+                   else PATTERN_FALL)
+    return CATEGORY_SINGLE_SEASON, pattern, flags, valleys
 
 
 def classify_with_history(metrics, years_present):

@@ -61,52 +61,12 @@ def build_timing(pattern_type, timing_row, flags):
             timing['last_appears'] = timing_row['last_appears']
         return timing
 
-    # Two-passage migrant, or one that passes through once (only that season's dates)
-    if pattern_type in ('two-passage', 'spring', 'fall'):
-        timing = {}
-
-        # Spring timing
-        if timing_row.get('spring_arrival'):
-            timing['spring_arrival'] = timing_row['spring_arrival']
-        if timing_row.get('spring_peak'):
-            timing['spring_peak'] = timing_row['spring_peak']
-        if timing_row.get('spring_departure'):
-            timing['spring_departure'] = timing_row['spring_departure']
-
-        # Fall timing
-        if timing_row.get('fall_arrival'):
-            timing['fall_arrival'] = timing_row['fall_arrival']
-        if timing_row.get('fall_peak'):
-            timing['fall_peak'] = timing_row['fall_peak']
-        if timing_row.get('fall_departure'):
-            timing['fall_departure'] = timing_row['fall_departure']
-
-        return timing
-
-    # Single-season summer migrant
-    if pattern_type == 'summer':
-        timing = {}
-        if timing_row.get('arrival'):
-            timing['arrival'] = timing_row['arrival']
-        if timing_row.get('peak'):
-            timing['peak'] = timing_row['peak']
-        if timing_row.get('departure'):
-            timing['departure'] = timing_row['departure']
-        return timing
-
-    # Single-season winter migrant/resident (overwintering)
-    if pattern_type == 'winter':
-        timing = {}
-        if timing_row.get('winter_arrival'):
-            timing['winter_arrival'] = timing_row['winter_arrival']
-        if timing_row.get('winter_peak'):
-            timing['winter_peak'] = timing_row['winter_peak']
-        if timing_row.get('winter_departure'):
-            timing['winter_departure'] = timing_row['winter_departure']
-        return timing
-
-    # Fallback
-    return {}
+    # Seasonal: every date there is, whatever the bird is called. A summer or
+    # winter bird can have two visits, and so spring_* and fall_* dates.
+    return {f'{season}{event}': timing_row[f'{season}{event}']
+            for season in ('', 'spring_', 'fall_', 'winter_')
+            for event in ('arrival', 'peak', 'departure')
+            if timing_row.get(f'{season}{event}')}
 
 
 def main():
@@ -235,6 +195,7 @@ def main():
             'name': species_name,
             'code': species_codes[species_name],
             'category': classification['category'],
+            'pattern': timing_info['pattern_type'],
             'flags': classification['flags'],
             'timing': timing,
             'weekly_frequency': frequency_data[species_name]
@@ -265,23 +226,7 @@ def main():
         cat = species['category']
         category_counts[cat] = category_counts.get(cat, 0) + 1
 
-        # Get pattern type from timing
-        if 'status' in species['timing']:
-            pattern = species['timing']['status']
-        elif 'spring_peak' in species['timing'] and 'fall_peak' in species['timing']:
-            pattern = 'two-passage'
-        elif 'spring_peak' in species['timing']:
-            pattern = 'spring'
-        elif 'fall_peak' in species['timing']:
-            pattern = 'fall'
-        elif 'winter_arrival' in species['timing']:
-            pattern = 'winter'
-        elif 'arrival' in species['timing']:
-            pattern = 'summer'
-        elif 'first_appears' in species['timing']:
-            pattern = 'irregular'
-        else:
-            pattern = 'unknown'
+        pattern = species['pattern']
         pattern_counts[pattern] = pattern_counts.get(pattern, 0) + 1
 
     print("\n=== Species by Category ===")

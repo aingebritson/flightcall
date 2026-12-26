@@ -9,13 +9,13 @@ Canada Goose,resident,year-round,0.577238,0.090478,0.1567,48,0,,,No,seasonal_var
 Mute Swan,resident,year-round,0.216157,0.058019,0.2684,48,0,,,No,seasonal_variation
 Black Swan,vagrant,irregular,0.004428,0.0,0.0,1,1,0-47,winter,No,low_peak_frequency|low_annual_presence
 Trumpeter Swan,single-season,winter,0.015014,0.0,0.0,46,1,15-46,summer,No,overwintering
-Tundra Swan,two-passage-migrant,two-passage,0.036686,0.0,0.0,30,2,3-7;12-38,winter|summer,Yes,classic_bimodal
+Tundra Swan,single-season,winter,0.036686,0.0,0.0,30,2,3-7;12-38,winter|summer,Yes,classic_bimodal
 Muscovy Duck,vagrant,irregular,0.000985,0.0,0.0,10,1,0-47,winter,No,low_peak_frequency|low_presence|low_annual_presence
 Wood Duck,single-season,summer,0.160546,0.004036,0.0251,48,1,43-7,winter,No,
 Blue-winged Teal,two-passage-migrant,two-passage,0.08991,0.0,0.0,40,2,18-32;34-10,summer|winter,No,classic_bimodal
 Northern Shoveler,two-passage-migrant,two-passage,0.058192,0.0,0.0,42,2,0-8;17-38,winter|summer,No,classic_bimodal
 Gadwall,single-season,winter,0.045033,0.0,0.0,38,1,16-37,summer,Yes,overwintering
-American Wigeon,single-season,winter,0.033409,0.0,0.0,38,1,16-34,summer,No,classic_bimodal|present_all_season
+American Wigeon,single-season,winter,0.033409,0.0,0.0,38,2,16-34;43-47,summer|winter,No,classic_bimodal
 Mallard,resident,year-round,0.541847,0.139867,0.2581,48,0,,,No,seasonal_variation
 American Black Duck,single-season,winter,0.029396,0.001074,0.0365,48,1,17-24,summer,No,overwintering
 Northern Pintail,single-season,winter,0.014438,0.0,0.0,37,1,11-43,summer,Yes,overwintering
@@ -23,17 +23,17 @@ Green-winged Teal,single-season,winter,0.027983,0.0,0.0,43,1,16-29,summer,Yes,ov
 Canvasback,single-season,winter,0.014091,0.0,0.0,30,1,15-37,summer,Yes,overwintering
 Redhead,single-season,winter,0.050396,0.0,0.0,35,1,16-34,summer,Yes,overwintering
 Ring-necked Duck,two-passage-migrant,two-passage,0.066867,0.0,0.0,44,2,17-36;44-7,summer|winter,No,classic_bimodal
-Greater Scaup,single-season,winter,0.024349,0.0,0.0,30,1,14-38,summer,Yes,classic_bimodal|present_all_season
+Greater Scaup,single-season,winter,0.024349,0.0,0.0,30,2,14-38;40-47,summer|winter,Yes,classic_bimodal
 Lesser Scaup,two-passage-migrant,two-passage,0.060036,0.0,0.0,37,2,0-3;18-37,winter|summer,Yes,classic_bimodal
 Harlequin Duck,vagrant,irregular,0.0015,0.0,0.0,8,1,0-47,winter,No,low_peak_frequency|low_annual_presence
 Surf Scoter,single-season,fall,0.027807,0.0,0.0,16,1,41-37,winter,Yes,
 White-winged Scoter,two-passage-migrant,two-passage,0.008478,0.0,0.0,23,2,5-38;42-3,summer|winter,No,classic_bimodal
 Black Scoter,vagrant,irregular,0.012115,0.0,0.0,7,1,0-38,summer,No,
-Long-tailed Duck,single-season,winter,0.029669,0.0,0.0,21,1,10-47,summer,Yes,classic_bimodal|present_all_season
+Long-tailed Duck,two-passage-migrant,two-passage,0.029669,0.0,0.0,21,2,5-8;10-47,winter|summer,Yes,classic_bimodal
 Bufflehead,two-passage-migrant,two-passage,0.185195,0.0,0.0,34,2,0-7;17-38,winter|summer,Yes,classic_bimodal
 Common Goldeneye,single-season,winter,0.120198,0.0,0.0,31,1,14-41,summer,Yes,overwintering
 Barrow's Goldeneye,vagrant,irregular,0.010193,0.0,0.0,2,1,10-8,winter,No,low_annual_presence
-Hooded Merganser,single-season,winter,0.070215,0.000923,0.0131,48,2,16-24;26-38,summer|summer,No,overwintering|two_summer_valleys_merged
+Hooded Merganser,single-season,winter,0.070215,0.000923,0.0131,48,1,16-38,summer,No,overwintering|two_summer_valleys_merged
 Common Merganser,single-season,winter,0.101076,0.0,0.0,42,1,15-41,summer,Yes,overwintering
 Red-breasted Merganser,single-season,spring,0.095524,0.0,0.0,31,1,16-7,winter,Yes,
 Ruddy Duck,two-passage-migrant,two-passage,0.101898,0.0,0.0,44,2,0-10;18-34,winter|summer,No,classic_bimodal
@@ -100,7 +100,7 @@ Great Black-backed Gull,vagrant,irregular,0.003161,0.0,0.0,11,1,0-47,winter,Yes,
 Glaucous Gull,single-season,winter,0.007736,0.0,0.0,19,1,3-45,summer,Yes,overwintering
 Lesser Black-backed Gull,two-passage-migrant,two-passage,0.009352,0.0,0.0,26,2,0-8;10-43,winter|summer,No,classic_bimodal
 Slaty-backed Gull,vagrant,irregular,0.001133,0.0,0.0,1,1,0-47,winter,No,low_peak_frequency|low_annual_presence
-Iceland Gull,single-season,summer,0.006727,0.0,0.0,21,1,0-46,winter,Yes,
+Iceland Gull,single-season,winter,0.006727,0.0,0.0,21,1,0-46,winter,Yes,
 Caspian Tern,two-passage-migrant,two-passage,0.014164,0.0,0.0,24,2,18-27;31-13,summer|winter,No,classic_bimodal
 Black Tern,vagrant,irregular,0.010204,0.0,0.0,8,1,19-16,winter,No,
 Forster's Tern,single-season,spring,0.012972,0.0,0.0,16,1,18-14,winter,No,
@@ -108,19 +108,19 @@ Arctic Tern,vagrant,irregular,0.000356,0.0,0.0,1,1,0-47,winter,No,low_peak_frequ
 Common Tern,single-season,spring,0.007262,0.0,0.0,10,1,18-16,winter,No,low_presence
 Pied-billed Grebe,two-passage-migrant,two-passage,0.126101,0.00079,0.0063,48,2,17-32;44-9,summer|winter,No,classic_bimodal
 Horned Grebe,two-passage-migrant,two-passage,0.070415,0.0,0.0,35,2,0-7;17-39,winter|summer,No,classic_bimodal
-Red-necked Grebe,single-season,winter,0.013002,0.0,0.0,26,1,9-37,summer,No,classic_bimodal|present_all_season
+Red-necked Grebe,two-passage-migrant,two-passage,0.013002,0.0,0.0,26,2,0-7;9-37,winter|summer,No,classic_bimodal
 Eared Grebe,vagrant,irregular,0.002798,0.0,0.0,9,1,0-47,winter,No,low_peak_frequency|low_annual_presence
 Western Grebe,vagrant,irregular,0.0015,0.0,0.0,1,1,0-47,winter,No,low_peak_frequency|low_annual_presence
 Red-throated Loon,vagrant,irregular,0.004137,0.0,0.0,4,1,0-47,winter,No,low_peak_frequency|low_annual_presence
 Common Loon,single-season,spring,0.126365,0.0,0.0,46,1,16-10,winter,No,
-Double-crested Cormorant,single-season,summer,0.058284,0.0,0.0,41,1,42-11,winter,No,
+Double-crested Cormorant,single-season,fall,0.058284,0.0,0.0,41,1,42-11,winter,No,
 American Bittern,single-season,fall,0.011703,0.0,0.0,12,1,42-39,summer,No,overwintering|low_presence
 Least Bittern,single-season,summer,0.00592,0.0,0.0,17,1,24-22,winter,No,
 Black-crowned Night Heron,vagrant,irregular,0.015116,0.0,0.0,25,3,16-34;36-39;42-14,summer|mixed|winter,No,three_valleys_irregular
 Snowy Egret,vagrant,irregular,0.007802,0.0,0.0,7,1,33-29,winter,No,low_annual_presence
 Green Heron,single-season,summer,0.137735,0.0,0.0,28,1,36-14,winter,No,
 Western Cattle-Egret,vagrant,irregular,0.000551,0.0,0.0,2,1,0-47,winter,No,low_peak_frequency|low_annual_presence
-Great Egret,two-passage-migrant,two-passage,0.130905,0.0,0.0,33,2,17-20;39-14,summer|winter,No,classic_bimodal
+Great Egret,single-season,summer,0.130905,0.0,0.0,33,2,17-20;39-14,summer|winter,No,classic_bimodal
 Great Blue Heron,single-season,summer,0.244579,0.009739,0.0398,48,1,0-8,winter,No,
 American White Pelican,single-season,fall,0.009017,0.0,0.0,16,1,35-33,winter,No,
 Turkey Vulture,single-season,summer,0.200799,0.0,0.0,47,1,40-7,winter,No,
@@ -142,7 +142,7 @@ Snowy Owl,single-season,winter,0.036327,0.0,0.0,22,1,10-43,summer,Yes,overwinter
 Great Horned Owl,resident,year-round,0.022222,0.000358,0.0161,48,0,,,No,seasonal_variation|min_max_near_boundary
 Barred Owl,resident,year-round,0.029891,0.003741,0.1251,48,0,,,No,seasonal_variation|min_max_near_boundary
 Long-eared Owl,vagrant,irregular,0.013267,0.0,0.0,20,1,1-47,winter,No,low_annual_presence
-Short-eared Owl,single-season,winter,0.013267,0.0,0.0,26,1,13-44,summer,Yes,classic_bimodal|present_all_season
+Short-eared Owl,single-season,winter,0.013267,0.0,0.0,26,2,4-11;13-44,winter|summer,Yes,classic_bimodal
 Northern Saw-whet Owl,single-season,winter,0.01808,0.0,0.0,24,1,0-44,summer,Yes,overwintering
 Belted Kingfisher,resident,year-round,0.185544,0.01637,0.0882,48,0,,,No,seasonal_variation|min_max_near_boundary
 Yellow-bellied Sapsucker,two-passage-migrant,two-passage,0.064344,0.0,0.0,45,2,16-33;39-11,summer|winter,No,classic_bimodal
@@ -162,7 +162,7 @@ Yellow-bellied Flycatcher,two-passage-migrant,two-passage,0.016062,0.0,0.0,12,2,
 Acadian Flycatcher,single-season,summer,0.052274,0.0,0.0,19,1,29-17,winter,No,
 Alder Flycatcher,single-season,summer,0.028355,0.0,0.0,16,1,30-17,winter,No,
 Willow Flycatcher,single-season,summer,0.100576,0.0,0.0,18,1,30-17,winter,No,
-Least Flycatcher,two-passage-migrant,two-passage,0.109756,0.0,0.0,23,2,23-29;35-15,summer|winter,No,classic_bimodal
+Least Flycatcher,single-season,summer,0.109756,0.0,0.0,23,2,23-29;35-15,summer|winter,No,classic_bimodal
 Eastern Phoebe,single-season,summer,0.178102,0.0,0.0,33,1,40-10,winter,No,
 Great Crested Flycatcher,single-season,summer,0.295602,0.0,0.0,22,1,33-15,winter,No,
 Western Kingbird,vagrant,irregular,0.0015,0.0,0.0,1,1,0-47,winter,No,low_peak_frequency|low_annual_presence
@@ -222,7 +222,7 @@ House Finch,resident,year-round,0.390625,0.261046,0.6683,48,0,,,No,
 Purple Finch,single-season,winter,0.044235,0.0,0.0,38,1,17-33,summer,Yes,overwintering
 Redpoll,single-season,winter,0.031477,0.0,0.0,28,1,13-41,summer,Yes,overwintering
 Red Crossbill,vagrant,irregular,0.001541,0.0,0.0,14,1,0-47,winter,No,low_peak_frequency|low_presence
-White-winged Crossbill,single-season,winter,0.013593,0.0,0.0,23,1,8-43,summer,No,classic_bimodal|present_all_season
+White-winged Crossbill,two-passage-migrant,two-passage,0.013593,0.0,0.0,23,2,0-5;8-43,winter|summer,No,classic_bimodal
 Pine Siskin,single-season,winter,0.028802,0.0,0.0,41,1,20-35,summer,Yes,overwintering
 American Goldfinch,resident,year-round,0.683551,0.266421,0.3898,48,0,,,No,seasonal_variation
 Lapland Longspur,vagrant,irregular,0.004351,0.0,0.0,27,1,0-47,winter,No,low_peak_frequency
@@ -251,7 +251,7 @@ Yellow-breasted Chat,single-season,summer,0.014897,0.0,0.0,12,1,26-21,winter,No,
 Yellow-headed Blackbird,vagrant,irregular,0.0015,0.0,0.0,4,1,0-47,winter,No,low_peak_frequency|low_annual_presence
 Bobolink,single-season,summer,0.076207,0.0,0.0,23,1,28-15,winter,No,
 Western Meadowlark,vagrant,irregular,0.003544,0.0,0.0,3,1,0-47,winter,No,low_peak_frequency|low_annual_presence
-Eastern Meadowlark,single-season,summer,0.078866,0.0,0.0,34,1,37-8,winter,No,classic_bimodal|present_all_season
+Eastern Meadowlark,single-season,summer,0.078866,0.0,0.0,34,2,27-35;37-8,summer|winter,No,classic_bimodal
 Orchard Oriole,single-season,summer,0.02054,0.0,0.0,18,1,26-15,winter,No,
 Baltimore Oriole,single-season,summer,0.502987,0.0,0.0,27,1,32-15,winter,No,
 Red-winged Blackbird,single-season,summer,0.696162,0.0,0.0,45,1,41-6,winter,No,
@@ -259,12 +259,12 @@ Brown-headed Cowbird,single-season,summer,0.373652,0.0,0.0,43,1,28-9,winter,No,
 Rusty Blackbird,two-passage-migrant,two-passage,0.03765,0.0,0.0,27,2,18-35;42-8,summer|winter,No,classic_bimodal
 Brewer's Blackbird,vagrant,irregular,0.00358,0.0,0.0,16,1,0-47,winter,No,low_peak_frequency
 Common Grackle,single-season,summer,0.431098,0.0,0.0,45,1,40-7,winter,No,
-Ovenbird,single-season,summer,0.096385,0.0,0.0,26,1,36-15,winter,No,classic_bimodal|present_all_season
+Ovenbird,single-season,summer,0.096385,0.0,0.0,26,2,26-30;36-15,summer|winter,No,classic_bimodal
 Worm-eating Warbler,vagrant,irregular,0.003032,0.0,0.0,5,1,0-47,winter,No,low_peak_frequency
 Louisiana Waterthrush,vagrant,irregular,0.003982,0.0,0.0,16,1,0-47,winter,No,low_peak_frequency
 Northern Waterthrush,two-passage-migrant,two-passage,0.049183,0.0,0.0,22,2,19-29;36-14,summer|winter,No,classic_bimodal
 Golden-winged Warbler,two-passage-migrant,two-passage,0.013814,0.0,0.0,14,2,19-30;33-15,summer|winter,No,classic_bimodal|low_presence
-Blue-winged Warbler,single-season,summer,0.049865,0.0,0.0,23,1,33-14,winter,No,classic_bimodal|present_all_season
+Blue-winged Warbler,single-season,summer,0.049865,0.0,0.0,23,2,24-29;33-14,summer|winter,No,classic_bimodal
 Black-and-white Warbler,two-passage-migrant,two-passage,0.088628,0.0,0.0,25,2,19-29;36-15,summer|winter,No,classic_bimodal
 Prothonotary Warbler,single-season,summer,0.020764,0.0,0.0,18,1,25-15,winter,No,
 Tennessee Warbler,two-passage-migrant,two-passage,0.230214,0.0,0.0,21,2,20-30;37-15,summer|winter,No,classic_bimodal
@@ -275,9 +275,9 @@ Mourning Warbler,two-passage-migrant,two-passage,0.018915,0.0,0.0,18,2,20-29;34-
 Kentucky Warbler,vagrant,irregular,0.020824,0.0,0.0,6,1,23-19,winter,No,low_annual_presence
 Common Yellowthroat,single-season,summer,0.259084,0.0,0.0,30,1,37-15,winter,No,
 Hooded Warbler,single-season,summer,0.022556,0.0,0.0,21,1,25-16,winter,No,
-American Redstart,single-season,summer,0.255102,0.0,0.0,26,1,36-15,winter,No,classic_bimodal|present_all_season
+American Redstart,single-season,summer,0.255102,0.0,0.0,26,2,26-29;36-15,summer|winter,No,classic_bimodal
 Cape May Warbler,two-passage-migrant,two-passage,0.03928,0.0,0.0,15,2,19-29;36-15,summer|winter,No,classic_bimodal
-Cerulean Warbler,single-season,spring,0.005724,0.0,0.0,12,1,19-17,winter,No,low_presence
+Cerulean Warbler,single-season,summer,0.005724,0.0,0.0,12,1,19-17,winter,No,low_presence
 Northern Parula,two-passage-migrant,two-passage,0.066678,0.0,0.0,21,2,20-31;37-14,summer|winter,No,classic_bimodal
 Magnolia Warbler,two-passage-migrant,two-passage,0.164754,0.0,0.0,15,2,20-29;37-16,summer|winter,No,classic_bimodal
 Bay-breasted Warbler,two-passage-migrant,two-passage,0.102879,0.0,0.0,15,2,19-29;36-16,summer|winter,No,classic_bimodal
@@ -287,7 +287,7 @@ Chestnut-sided Warbler,two-passage-migrant,two-passage,0.081881,0.0,0.0,23,2,23-
 Blackpoll Warbler,two-passage-migrant,two-passage,0.067944,0.0,0.0,14,2,20-30;37-16,summer|winter,No,classic_bimodal|low_presence
 Black-throated Blue Warbler,two-passage-migrant,two-passage,0.025747,0.0,0.0,15,2,19-30;37-15,summer|winter,No,classic_bimodal
 Palm Warbler,two-passage-migrant,two-passage,0.154144,0.0,0.0,16,2,19-32;38-14,summer|winter,No,classic_bimodal
-Pine Warbler,single-season,summer,0.017493,0.0,0.0,35,1,37-12,winter,No,classic_bimodal|present_all_season
+Pine Warbler,single-season,summer,0.017493,0.0,0.0,35,2,26-29;37-12,summer|winter,No,classic_bimodal
 Yellow-rumped Warbler,two-passage-migrant,two-passage,0.320471,0.0,0.0,42,2,19-33;41-12,summer|winter,Yes,classic_bimodal
 Yellow-throated Warbler,single-season,spring,0.01036,0.0,0.0,16,1,17-14,winter,No,
 Black-throated Gray Warbler,vagrant,irregular,0.001185,0.0,0.0,1,1,0-47,winter,No,low_peak_frequency|low_annual_presence
@@ -296,7 +296,7 @@ Black-throated Green Warbler,two-passage-migrant,two-passage,0.135087,0.0,0.0,20
 Canada Warbler,two-passage-migrant,two-passage,0.031359,0.0,0.0,13,2,20-29;35-16,summer|winter,No,classic_bimodal|low_presence
 Wilson's Warbler,two-passage-migrant,two-passage,0.066544,0.0,0.0,14,2,20-30;36-16,summer|winter,No,classic_bimodal|low_presence
 Summer Tanager,vagrant,irregular,0.002971,0.0,0.0,3,1,0-47,winter,No,low_peak_frequency|low_annual_presence
-Scarlet Tanager,single-season,summer,0.120209,0.0,0.0,25,1,36-15,winter,No,classic_bimodal|present_all_season
+Scarlet Tanager,single-season,summer,0.120209,0.0,0.0,25,2,27-31;36-15,summer|winter,No,classic_bimodal
 Western Tanager,vagrant,irregular,0.000169,0.0,0.0,1,1,0-47,winter,No,low_peak_frequency|low_annual_presence
 Northern Cardinal,resident,year-round,0.716139,0.457856,0.6393,48,0,,,No,
 Rose-breasted Grosbeak,single-season,summer,0.408978,0.0,0.0,33,1,36-14,winter,No,
