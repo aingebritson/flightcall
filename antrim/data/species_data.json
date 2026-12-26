@@ -7325,16 +7325,22 @@
   {
     "name": "Great Horned Owl",
     "code": "greowl",
-    "category": "single-season",
-    "pattern": "fall",
+    "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
       "classic_bimodal",
-      "stray_records"
+      "stray_records",
+      "non_migratory"
     ],
     "timing": {
-      "fall_arrival": "November 22-30",
-      "fall_peak": "November 22-30",
-      "fall_departure": "December 22-31"
+      "status": "irregular",
+      "first_appears": "January 1-7",
+      "peak": "November 22-30",
+      "last_appears": "December 22-31",
+      "years_present": 4,
+      "last_year_observed": 2026,
+      "presence_window_start": 2016,
+      "presence_window_end": 2025
     },
     "weekly_frequency": [
       0.0015,

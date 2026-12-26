@@ -6772,18 +6772,21 @@
   {
     "name": "Eurasian Collared-Dove",
     "code": "eurdov",
-    "category": "single-season",
-    "pattern": "winter",
+    "category": "vagrant",
+    "pattern": "irregular",
     "flags": [
-      "classic_bimodal"
+      "classic_bimodal",
+      "non_migratory"
     ],
     "timing": {
-      "spring_arrival": "March 1-7",
-      "spring_peak": "March 1-7",
-      "spring_departure": "March 1-7",
-      "fall_arrival": "January 1-7",
-      "fall_peak": "January 8-14",
-      "fall_departure": "January 8-14"
+      "status": "irregular",
+      "first_appears": "January 1-7",
+      "peak": "January 8-14",
+      "last_appears": "December 22-31",
+      "years_present": 5,
+      "last_year_observed": 2025,
+      "presence_window_start": 2016,
+      "presence_window_end": 2025
     },
     "weekly_frequency": [
       0.0035714,
