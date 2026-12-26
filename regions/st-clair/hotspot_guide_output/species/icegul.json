@@ -1,0 +1,576 @@
+{
+  "species": {
+    "common_name": "Iceland Gull",
+    "code": "icegul",
+    "scientific_name": "Larus glaucoides"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0121,
+    "total_detections": 262,
+    "total_checklists_with_species": 262,
+    "total_checklists_countywide": 21621,
+    "hotspots_detected": 15
+  },
+  "summary": {
+    "total_hotspots_detected": 15,
+    "total_detections": 262,
+    "highest_occurrence_rate": 0.065
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L367253",
+      "name": "Edison Park",
+      "coordinates": {
+        "latitude": 42.9975775,
+        "longitude": -82.4260426
+      },
+      "occurrence": {
+        "rate": 0.065,
+        "lift": 5.36,
+        "detection_count": 64,
+        "total_checklists": 985,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.2,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0566,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0949
+      },
+      "monthly": {
+        "1": 0.0785,
+        "2": 0.1217,
+        "3": 0.0769,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.093
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L2411652",
+      "name": "Riverview St. access",
+      "coordinates": {
+        "latitude": 43.0048354,
+        "longitude": -82.4223089
+      },
+      "occurrence": {
+        "rate": 0.0638,
+        "lift": 5.27,
+        "detection_count": 12,
+        "total_checklists": 188,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.3,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.05,
+        "fall": 0.0185,
+        "winter": 0.0885
+      },
+      "monthly": {
+        "1": 0.1148,
+        "2": 0.0968,
+        "3": 0.0714,
+        "4": 0.0,
+        "5": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0357,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L8684302",
+      "name": "Chrysler Beach",
+      "coordinates": {
+        "latitude": 42.9051013,
+        "longitude": -82.4678758
+      },
+      "occurrence": {
+        "rate": 0.0614,
+        "lift": 5.07,
+        "detection_count": 40,
+        "total_checklists": 651,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.1,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0667,
+        "winter": 0.0702
+      },
+      "monthly": {
+        "1": 0.097,
+        "2": 0.0341,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0909,
+        "12": 0.0619
+      }
+    },
+    {
+      "rank": 4,
+      "locality_id": "L13180690",
+      "name": "Riverlawn Cemetery",
+      "coordinates": {
+        "latitude": 42.890922,
+        "longitude": -82.4762385
+      },
+      "occurrence": {
+        "rate": 0.04,
+        "lift": 3.3,
+        "detection_count": 2,
+        "total_checklists": 50,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "winter": 0.0606
+      },
+      "monthly": {
+        "1": 0.1429,
+        "2": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 5,
+      "locality_id": "L1396036",
+      "name": "Desmond Landing",
+      "coordinates": {
+        "latitude": 42.9715094,
+        "longitude": -82.4207521
+      },
+      "occurrence": {
+        "rate": 0.0365,
+        "lift": 3.01,
+        "detection_count": 33,
+        "total_checklists": 905,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.6,
+        "max_count": 6
+      },
+      "seasonal": {
+        "spring": 0.0117,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0622
+      },
+      "monthly": {
+        "1": 0.0508,
+        "2": 0.0894,
+        "3": 0.027,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 6,
+      "locality_id": "L21941869",
+      "name": "Marysville Great Lakes Fishing Access Site",
+      "coordinates": {
+        "latitude": 42.9280894,
+        "longitude": -82.4594197
+      },
+      "occurrence": {
+        "rate": 0.0357,
+        "lift": 2.95,
+        "detection_count": 1,
+        "total_checklists": 28,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "fall": 0.0,
+        "winter": 0.0455
+      },
+      "monthly": {
+        "1": 0.1,
+        "2": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 7,
+      "locality_id": "L799098",
+      "name": "Lighthouse Park",
+      "coordinates": {
+        "latitude": 43.0076775,
+        "longitude": -82.423988
+      },
+      "occurrence": {
+        "rate": 0.032,
+        "lift": 2.64,
+        "detection_count": 73,
+        "total_checklists": 2279,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.046,
+        "summer": 0.0,
+        "fall": 0.0099,
+        "winter": 0.0668
+      },
+      "monthly": {
+        "1": 0.0822,
+        "2": 0.0811,
+        "3": 0.0748,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0084,
+        "11": 0.0189,
+        "12": 0.0208
+      }
+    },
+    {
+      "rank": 8,
+      "locality_id": "L2196702",
+      "name": "Pine Grove Park",
+      "coordinates": {
+        "latitude": 42.9880585,
+        "longitude": -82.4278128
+      },
+      "occurrence": {
+        "rate": 0.0309,
+        "lift": 2.55,
+        "detection_count": 5,
+        "total_checklists": 162,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.0,
+        "winter": 0.0459
+      },
+      "monthly": {
+        "1": 0.0385,
+        "2": 0.0625,
+        "3": 0.0,
+        "4": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 9,
+      "locality_id": "L799099",
+      "name": "Lakeside Park",
+      "coordinates": {
+        "latitude": 43.0202116,
+        "longitude": -82.4305701
+      },
+      "occurrence": {
+        "rate": 0.0307,
+        "lift": 2.53,
+        "detection_count": 17,
+        "total_checklists": 554,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.0,
+        "winter": 0.0994
+      },
+      "monthly": {
+        "1": 0.1261,
+        "2": 0.0833,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0278
+      }
+    },
+    {
+      "rank": 10,
+      "locality_id": "L1507534",
+      "name": "Marysville Municipal Park",
+      "coordinates": {
+        "latitude": 42.9116805,
+        "longitude": -82.4681211
+      },
+      "occurrence": {
+        "rate": 0.0179,
+        "lift": 1.48,
+        "detection_count": 5,
+        "total_checklists": 279,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.2,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0161,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0203
+      },
+      "monthly": {
+        "1": 0.0099,
+        "2": 0.0299,
+        "3": 0.027,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0345
+      }
+    },
+    {
+      "rank": 11,
+      "locality_id": "L57",
+      "name": "Port Huron (general)",
+      "coordinates": {
+        "latitude": 43.0073147,
+        "longitude": -82.4192834
+      },
+      "occurrence": {
+        "rate": 0.0168,
+        "lift": 1.39,
+        "detection_count": 2,
+        "total_checklists": 119,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.0,
+        "winter": 0.0333
+      },
+      "monthly": {
+        "1": 0.08,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 12,
+      "locality_id": "L3131553",
+      "name": "Blue Water River Walk",
+      "coordinates": {
+        "latitude": 42.961323,
+        "longitude": -82.4251413
+      },
+      "occurrence": {
+        "rate": 0.0166,
+        "lift": 1.37,
+        "detection_count": 5,
+        "total_checklists": 302,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.4,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0431
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.119,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 13,
+      "locality_id": "L1871562",
+      "name": "Anchor Bay--St. Clair Co.",
+      "coordinates": {
+        "latitude": 42.6729467,
+        "longitude": -82.6830283
+      },
+      "occurrence": {
+        "rate": 0.0149,
+        "lift": 1.23,
+        "detection_count": 1,
+        "total_checklists": 67,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 3.0,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.0,
+        "winter": 0.04
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.3333,
+        "3": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 14,
+      "locality_id": "L2705412",
+      "name": "Palmer Park",
+      "coordinates": {
+        "latitude": 42.8243377,
+        "longitude": -82.4854749
+      },
+      "occurrence": {
+        "rate": 0.0053,
+        "lift": 0.43,
+        "detection_count": 1,
+        "total_checklists": 190,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0357,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0556,
+        "4": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 15,
+      "locality_id": "L1549388",
+      "name": "Algonac SP",
+      "coordinates": {
+        "latitude": 42.6499388,
+        "longitude": -82.521431
+      },
+      "occurrence": {
+        "rate": 0.0005,
+        "lift": 0.04,
+        "detection_count": 1,
+        "total_checklists": 1964,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.003
+      },
+      "monthly": {
+        "1": 0.0085,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:44:03.507320Z",
+    "data_version": "Dec-2025"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "species": {
+    "common_name": "Buff-breasted Sandpiper",
+    "code": "bufsan",
+    "scientific_name": "Calidris subruficollis"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0004,
+    "total_detections": 8,
+    "total_checklists_with_species": 8,
+    "total_checklists_countywide": 21621,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 8,
+    "highest_occurrence_rate": 0.1538
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L21095903",
+      "name": "Speaker Rd. sod farms",
+      "coordinates": {
+        "latitude": 43.1131307,
+        "longitude": -82.9440342
+      },
+      "occurrence": {
+        "rate": 0.1538,
+        "lift": 415.79,
+        "detection_count": 8,
+        "total_checklists": 52,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.2
+      },
+      "monthly": {
+        "4": 0.0,
+        "6": 0.0,
+        "8": 0.3043,
+        "9": 0.0769,
+        "10": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:44:03.527791Z",
+    "data_version": "Dec-2025"
+  }
+}

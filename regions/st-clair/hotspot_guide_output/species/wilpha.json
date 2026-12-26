@@ -1,0 +1,172 @@
+{
+  "species": {
+    "common_name": "Wilson's Phalarope",
+    "code": "wilpha",
+    "scientific_name": "Phalaropus tricolor"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0015,
+    "total_detections": 32,
+    "total_checklists_with_species": 32,
+    "total_checklists_countywide": 21621,
+    "hotspots_detected": 4
+  },
+  "summary": {
+    "total_hotspots_detected": 4,
+    "total_detections": 32,
+    "highest_occurrence_rate": 0.0781
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L20896119",
+      "name": "Brown's Sod Farm (St. Clair Co.)",
+      "coordinates": {
+        "latitude": 43.1274138,
+        "longitude": -82.9904154
+      },
+      "occurrence": {
+        "rate": 0.0781,
+        "lift": 52.79,
+        "detection_count": 5,
+        "total_checklists": 64,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 3.2,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.1064
+      },
+      "monthly": {
+        "4": 0.0,
+        "7": 0.0,
+        "8": 0.1613,
+        "9": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L11026868",
+      "name": "Plains Nature Trail",
+      "coordinates": {
+        "latitude": 42.8160084,
+        "longitude": -82.5099394
+      },
+      "occurrence": {
+        "rate": 0.0323,
+        "lift": 21.8,
+        "detection_count": 9,
+        "total_checklists": 279,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0882,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.1569,
+        "9": 0.0294,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L389673",
+      "name": "St. Johns Marsh",
+      "coordinates": {
+        "latitude": 42.6512581,
+        "longitude": -82.6156425
+      },
+      "occurrence": {
+        "rate": 0.0155,
+        "lift": 10.5,
+        "detection_count": 17,
+        "total_checklists": 1094,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.2,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.02,
+        "summer": 0.0,
+        "fall": 0.0279,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0453,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0485,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 4,
+      "locality_id": "L9813834",
+      "name": "Yale Sewage Lagoons",
+      "coordinates": {
+        "latitude": 43.120154,
+        "longitude": -82.788312
+      },
+      "occurrence": {
+        "rate": 0.0085,
+        "lift": 5.73,
+        "detection_count": 1,
+        "total_checklists": 118,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0159
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0256,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:44:03.525667Z",
+    "data_version": "Dec-2025"
+  }
+}

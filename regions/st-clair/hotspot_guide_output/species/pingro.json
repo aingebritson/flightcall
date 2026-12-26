@@ -1,0 +1,105 @@
+{
+  "species": {
+    "common_name": "Pine Grosbeak",
+    "code": "pingro",
+    "scientific_name": "Pinicola enucleator"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0002,
+    "total_detections": 4,
+    "total_checklists_with_species": 4,
+    "total_checklists_countywide": 21621,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 4,
+    "highest_occurrence_rate": 0.0016
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L389774",
+      "name": "Port Huron SGA",
+      "coordinates": {
+        "latitude": 43.0364935,
+        "longitude": -82.5757313
+      },
+      "occurrence": {
+        "rate": 0.0016,
+        "lift": 8.74,
+        "detection_count": 3,
+        "total_checklists": 1855,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 7.7,
+        "max_count": 11
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.06
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.1667
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L1549388",
+      "name": "Algonac SP",
+      "coordinates": {
+        "latitude": 42.6499388,
+        "longitude": -82.521431
+      },
+      "occurrence": {
+        "rate": 0.0005,
+        "lift": 2.75,
+        "detection_count": 1,
+        "total_checklists": 1964,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.003
+      },
+      "monthly": {
+        "1": 0.0085,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:44:03.397498Z",
+    "data_version": "Dec-2025"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "species": {
+    "common_name": "Yellow-breasted Chat",
+    "code": "yelcha",
+    "scientific_name": "Icteria virens"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0015,
+    "total_detections": 32,
+    "total_checklists_with_species": 32,
+    "total_checklists_countywide": 21621,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 32,
+    "highest_occurrence_rate": 0.0143
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1549388",
+      "name": "Algonac SP",
+      "coordinates": {
+        "latitude": 42.6499388,
+        "longitude": -82.521431
+      },
+      "occurrence": {
+        "rate": 0.0143,
+        "lift": 9.63,
+        "detection_count": 28,
+        "total_checklists": 1964,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0824,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.1333,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L389774",
+      "name": "Port Huron SGA",
+      "coordinates": {
+        "latitude": 43.0364935,
+        "longitude": -82.5757313
+      },
+      "occurrence": {
+        "rate": 0.0022,
+        "lift": 1.46,
+        "detection_count": 4,
+        "total_checklists": 1855,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 0.2,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0082,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.011,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:44:03.490022Z",
+    "data_version": "Dec-2025"
+  }
+}

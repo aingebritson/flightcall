@@ -1,0 +1,134 @@
+{
+  "species": {
+    "common_name": "Eastern Whip-poor-will",
+    "code": "easwil",
+    "scientific_name": "Antrostomus vociferus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0006,
+    "total_detections": 14,
+    "total_checklists_with_species": 14,
+    "total_checklists_countywide": 21621,
+    "hotspots_detected": 3
+  },
+  "summary": {
+    "total_hotspots_detected": 3,
+    "total_detections": 14,
+    "highest_occurrence_rate": 0.0233
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L15249348",
+      "name": "Ruby Cemetery",
+      "coordinates": {
+        "latitude": 43.039238,
+        "longitude": -82.599697
+      },
+      "occurrence": {
+        "rate": 0.0233,
+        "lift": 35.92,
+        "detection_count": 1,
+        "total_checklists": 43,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0526
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0625,
+        "7": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L4319799",
+      "name": "Lakeport SP--Day Use Area",
+      "coordinates": {
+        "latitude": 43.1065289,
+        "longitude": -82.4923038
+      },
+      "occurrence": {
+        "rate": 0.0076,
+        "lift": 11.68,
+        "detection_count": 4,
+        "total_checklists": 529,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.2,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0122,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0519,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L389774",
+      "name": "Port Huron SGA",
+      "coordinates": {
+        "latitude": 43.0364935,
+        "longitude": -82.5757313
+      },
+      "occurrence": {
+        "rate": 0.0049,
+        "lift": 7.49,
+        "detection_count": 9,
+        "total_checklists": 1855,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0033,
+        "summer": 0.0103,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0039,
+        "6": 0.0082,
+        "7": 0.0164,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:44:03.524256Z",
+    "data_version": "Dec-2025"
+  }
+}

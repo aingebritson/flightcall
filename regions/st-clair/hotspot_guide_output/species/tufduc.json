@@ -1,0 +1,63 @@
+{
+  "species": {
+    "common_name": "Tufted Duck",
+    "code": "tufduc",
+    "scientific_name": "Aythya fuligula"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.001,
+    "total_detections": 21,
+    "total_checklists_with_species": 21,
+    "total_checklists_countywide": 21621,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 21,
+    "highest_occurrence_rate": 0.1355
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L622282",
+      "name": "St. Clair Flats--Deckers Landing",
+      "coordinates": {
+        "latitude": 42.6330313,
+        "longitude": -82.6506963
+      },
+      "occurrence": {
+        "rate": 0.1355,
+        "lift": 139.49,
+        "detection_count": 21,
+        "total_checklists": 155,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.3333,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.4773,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "10": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:44:03.527435Z",
+    "data_version": "Dec-2025"
+  }
+}

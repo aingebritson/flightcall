@@ -1,0 +1,143 @@
+{
+  "species": {
+    "common_name": "Red Phalarope",
+    "code": "redpha",
+    "scientific_name": "Phalaropus fulicarius"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0017,
+    "total_detections": 36,
+    "total_checklists_with_species": 36,
+    "total_checklists_countywide": 21621,
+    "hotspots_detected": 3
+  },
+  "summary": {
+    "total_hotspots_detected": 3,
+    "total_detections": 36,
+    "highest_occurrence_rate": 0.0252
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L57",
+      "name": "Port Huron (general)",
+      "coordinates": {
+        "latitude": 43.0073147,
+        "longitude": -82.4192834
+      },
+      "occurrence": {
+        "rate": 0.0252,
+        "lift": 15.14,
+        "detection_count": 3,
+        "total_checklists": 119,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.0682,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.6,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L367253",
+      "name": "Edison Park",
+      "coordinates": {
+        "latitude": 42.9975775,
+        "longitude": -82.4260426
+      },
+      "occurrence": {
+        "rate": 0.0102,
+        "lift": 6.1,
+        "detection_count": 10,
+        "total_checklists": 985,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.4,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0377,
+        "winter": 0.0016
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.1957,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0078
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L799098",
+      "name": "Lighthouse Park",
+      "coordinates": {
+        "latitude": 43.0076775,
+        "longitude": -82.423988
+      },
+      "occurrence": {
+        "rate": 0.0101,
+        "lift": 6.06,
+        "detection_count": 23,
+        "total_checklists": 2279,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0176,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0097,
+        "10": 0.0063,
+        "11": 0.0356,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:44:03.519254Z",
+    "data_version": "Dec-2025"
+  }
+}

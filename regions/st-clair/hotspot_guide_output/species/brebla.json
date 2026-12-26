@@ -1,0 +1,65 @@
+{
+  "species": {
+    "common_name": "Brewer's Blackbird",
+    "code": "brebla",
+    "scientific_name": "Euphagus cyanocephalus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0001,
+    "total_detections": 2,
+    "total_checklists_with_species": 2,
+    "total_checklists_countywide": 21621,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 2,
+    "highest_occurrence_rate": 0.0016
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L613686",
+      "name": "Fort Gratiot Nature Preserve",
+      "coordinates": {
+        "latitude": 43.048318,
+        "longitude": -82.4691296
+      },
+      "occurrence": {
+        "rate": 0.0016,
+        "lift": 17.16,
+        "detection_count": 2,
+        "total_checklists": 1260,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 3.0,
+        "max_count": 3
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0035,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.01,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:44:03.522655Z",
+    "data_version": "Dec-2025"
+  }
+}

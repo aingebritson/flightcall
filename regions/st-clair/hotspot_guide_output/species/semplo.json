@@ -1,0 +1,624 @@
+{
+  "species": {
+    "common_name": "Semipalmated Plover",
+    "code": "semplo",
+    "scientific_name": "Charadrius semipalmatus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0136,
+    "total_detections": 294,
+    "total_checklists_with_species": 294,
+    "total_checklists_countywide": 21621,
+    "hotspots_detected": 16
+  },
+  "summary": {
+    "total_hotspots_detected": 16,
+    "total_detections": 294,
+    "highest_occurrence_rate": 0.2381
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L26558801",
+      "name": "B&B Sod Farm",
+      "coordinates": {
+        "latitude": 43.0760909,
+        "longitude": -82.9304437
+      },
+      "occurrence": {
+        "rate": 0.2381,
+        "lift": 17.51,
+        "detection_count": 5,
+        "total_checklists": 21,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "fall": 0.2941
+      },
+      "monthly": {
+        "8": 0.3846,
+        "9": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L389673",
+      "name": "St. Johns Marsh",
+      "coordinates": {
+        "latitude": 42.6512581,
+        "longitude": -82.6156425
+      },
+      "occurrence": {
+        "rate": 0.0695,
+        "lift": 5.11,
+        "detection_count": 76,
+        "total_checklists": 1094,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 12.3,
+        "max_count": 57
+      },
+      "seasonal": {
+        "spring": 0.0902,
+        "summer": 0.0662,
+        "fall": 0.0726,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.2038,
+        "6": 0.0,
+        "7": 0.1216,
+        "8": 0.1068,
+        "9": 0.0667,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L64687266",
+      "name": "Krafft Road Beach",
+      "coordinates": {
+        "latitude": 43.02579,
+        "longitude": -82.43465
+      },
+      "occurrence": {
+        "rate": 0.069,
+        "lift": 5.07,
+        "detection_count": 2,
+        "total_checklists": 29,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.5,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.1176,
+        "fall": 0.0
+      },
+      "monthly": {
+        "5": 0.1176,
+        "8": 0.0
+      }
+    },
+    {
+      "rank": 4,
+      "locality_id": "L474356",
+      "name": "Indian Trail Sewage Lagoon",
+      "coordinates": {
+        "latitude": 43.0885731,
+        "longitude": -82.4880123
+      },
+      "occurrence": {
+        "rate": 0.0407,
+        "lift": 2.99,
+        "detection_count": 47,
+        "total_checklists": 1156,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.8,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.0348,
+        "summer": 0.0,
+        "fall": 0.0512,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.1186,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.2,
+        "9": 0.1226,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 5,
+      "locality_id": "L1043753",
+      "name": "Harsens Island",
+      "coordinates": {
+        "latitude": 42.5844331,
+        "longitude": -82.5924683
+      },
+      "occurrence": {
+        "rate": 0.0392,
+        "lift": 2.88,
+        "detection_count": 46,
+        "total_checklists": 1173,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 3.8,
+        "max_count": 40
+      },
+      "seasonal": {
+        "spring": 0.0709,
+        "summer": 0.0732,
+        "fall": 0.0413,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.2314,
+        "6": 0.087,
+        "7": 0.0556,
+        "8": 0.1296,
+        "9": 0.0333,
+        "10": 0.02,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 6,
+      "locality_id": "L613686",
+      "name": "Fort Gratiot Nature Preserve",
+      "coordinates": {
+        "latitude": 43.048318,
+        "longitude": -82.4691296
+      },
+      "occurrence": {
+        "rate": 0.0373,
+        "lift": 2.74,
+        "detection_count": 47,
+        "total_checklists": 1260,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.6,
+        "max_count": 6
+      },
+      "seasonal": {
+        "spring": 0.0109,
+        "summer": 0.0,
+        "fall": 0.0733,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0312,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0851,
+        "9": 0.1579,
+        "10": 0.05,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 7,
+      "locality_id": "L1396036",
+      "name": "Desmond Landing",
+      "coordinates": {
+        "latitude": 42.9715094,
+        "longitude": -82.4207521
+      },
+      "occurrence": {
+        "rate": 0.032,
+        "lift": 2.36,
+        "detection_count": 29,
+        "total_checklists": 905,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.4,
+        "max_count": 10
+      },
+      "seasonal": {
+        "spring": 0.0058,
+        "summer": 0.0417,
+        "fall": 0.1274,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0204,
+        "6": 0.0,
+        "7": 0.0588,
+        "8": 0.0513,
+        "9": 0.2525,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 8,
+      "locality_id": "L20896119",
+      "name": "Brown's Sod Farm (St. Clair Co.)",
+      "coordinates": {
+        "latitude": 43.1274138,
+        "longitude": -82.9904154
+      },
+      "occurrence": {
+        "rate": 0.0312,
+        "lift": 2.3,
+        "detection_count": 2,
+        "total_checklists": 64,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 3.5,
+        "max_count": 6
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0426
+      },
+      "monthly": {
+        "4": 0.0,
+        "7": 0.0,
+        "8": 0.0645,
+        "9": 0.0
+      }
+    },
+    {
+      "rank": 9,
+      "locality_id": "L9813834",
+      "name": "Yale Sewage Lagoons",
+      "coordinates": {
+        "latitude": 43.120154,
+        "longitude": -82.788312
+      },
+      "occurrence": {
+        "rate": 0.0169,
+        "lift": 1.25,
+        "detection_count": 2,
+        "total_checklists": 118,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0317
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0256,
+        "9": 0.0,
+        "10": 0.1429,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 10,
+      "locality_id": "L799098",
+      "name": "Lighthouse Park",
+      "coordinates": {
+        "latitude": 43.0076775,
+        "longitude": -82.423988
+      },
+      "occurrence": {
+        "rate": 0.0097,
+        "lift": 0.71,
+        "detection_count": 22,
+        "total_checklists": 2279,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.2,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0168,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0667,
+        "9": 0.0615,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 11,
+      "locality_id": "L799099",
+      "name": "Lakeside Park",
+      "coordinates": {
+        "latitude": 43.0202116,
+        "longitude": -82.4305701
+      },
+      "occurrence": {
+        "rate": 0.009,
+        "lift": 0.66,
+        "detection_count": 5,
+        "total_checklists": 554,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "fall": 0.0152,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "8": 0.0,
+        "9": 0.122,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 12,
+      "locality_id": "L11026868",
+      "name": "Plains Nature Trail",
+      "coordinates": {
+        "latitude": 42.8160084,
+        "longitude": -82.5099394
+      },
+      "occurrence": {
+        "rate": 0.0036,
+        "lift": 0.26,
+        "detection_count": 1,
+        "total_checklists": 279,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0098,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0196,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 13,
+      "locality_id": "L10032189",
+      "name": "Fort Gratiot wetland",
+      "coordinates": {
+        "latitude": 43.0431668,
+        "longitude": -82.4805833
+      },
+      "occurrence": {
+        "rate": 0.0033,
+        "lift": 0.24,
+        "detection_count": 3,
+        "total_checklists": 902,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0098,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0312,
+        "9": 0.0159,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 14,
+      "locality_id": "L20432375",
+      "name": "Glen Eden Cemetery",
+      "coordinates": {
+        "latitude": 42.8161259,
+        "longitude": -82.5384977
+      },
+      "occurrence": {
+        "rate": 0.0033,
+        "lift": 0.25,
+        "detection_count": 1,
+        "total_checklists": 300,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0092,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0204,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 15,
+      "locality_id": "L389774",
+      "name": "Port Huron SGA",
+      "coordinates": {
+        "latitude": 43.0364935,
+        "longitude": -82.5757313
+      },
+      "occurrence": {
+        "rate": 0.0027,
+        "lift": 0.2,
+        "detection_count": 5,
+        "total_checklists": 1855,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 8.4,
+        "max_count": 9
+      },
+      "seasonal": {
+        "spring": 0.0041,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0048,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 16,
+      "locality_id": "L1549388",
+      "name": "Algonac SP",
+      "coordinates": {
+        "latitude": 42.6499388,
+        "longitude": -82.521431
+      },
+      "occurrence": {
+        "rate": 0.0005,
+        "lift": 0.04,
+        "detection_count": 1,
+        "total_checklists": 1964,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 4.0,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.0015,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0029,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:44:03.476831Z",
+    "data_version": "Dec-2025"
+  }
+}

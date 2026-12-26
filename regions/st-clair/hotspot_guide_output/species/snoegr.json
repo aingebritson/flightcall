@@ -1,0 +1,105 @@
+{
+  "species": {
+    "common_name": "Snowy Egret",
+    "code": "snoegr",
+    "scientific_name": "Egretta thula"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0008,
+    "total_detections": 18,
+    "total_checklists_with_species": 18,
+    "total_checklists_countywide": 21621,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 18,
+    "highest_occurrence_rate": 0.0146
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L389673",
+      "name": "St. Johns Marsh",
+      "coordinates": {
+        "latitude": 42.6512581,
+        "longitude": -82.6156425
+      },
+      "occurrence": {
+        "rate": 0.0146,
+        "lift": 17.57,
+        "detection_count": 16,
+        "total_checklists": 1094,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.1,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0894,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.1456,
+        "9": 0.0333,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L613686",
+      "name": "Fort Gratiot Nature Preserve",
+      "coordinates": {
+        "latitude": 43.048318,
+        "longitude": -82.4691296
+      },
+      "occurrence": {
+        "rate": 0.0016,
+        "lift": 1.91,
+        "detection_count": 2,
+        "total_checklists": 1260,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0044,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0126,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:44:03.524751Z",
+    "data_version": "Dec-2025"
+  }
+}

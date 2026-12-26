@@ -1,0 +1,65 @@
+{
+  "species": {
+    "common_name": "Lark Bunting",
+    "code": "larbun",
+    "scientific_name": "Calamospiza melanocorys"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0005,
+    "total_detections": 10,
+    "total_checklists_with_species": 10,
+    "total_checklists_countywide": 21621,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 10,
+    "highest_occurrence_rate": 0.0085
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1043753",
+      "name": "Harsens Island",
+      "coordinates": {
+        "latitude": 42.5844331,
+        "longitude": -82.5924683
+      },
+      "occurrence": {
+        "rate": 0.0085,
+        "lift": 18.43,
+        "detection_count": 10,
+        "total_checklists": 1173,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0229
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.087
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:44:03.527346Z",
+    "data_version": "Dec-2025"
+  }
+}

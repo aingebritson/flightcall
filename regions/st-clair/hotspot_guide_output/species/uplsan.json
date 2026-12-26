@@ -1,0 +1,139 @@
+{
+  "species": {
+    "common_name": "Upland Sandpiper",
+    "code": "uplsan",
+    "scientific_name": "Bartramia longicauda"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0004,
+    "total_detections": 9,
+    "total_checklists_with_species": 9,
+    "total_checklists_countywide": 21621,
+    "hotspots_detected": 3
+  },
+  "summary": {
+    "total_hotspots_detected": 3,
+    "total_detections": 9,
+    "highest_occurrence_rate": 0.0179
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L2063726",
+      "name": "Sanborn Nature Area",
+      "coordinates": {
+        "latitude": 43.0129947,
+        "longitude": -82.4416101
+      },
+      "occurrence": {
+        "rate": 0.0179,
+        "lift": 42.9,
+        "detection_count": 1,
+        "total_checklists": 56,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": null,
+        "max_count": null
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.1667,
+        "fall": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.25,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L389774",
+      "name": "Port Huron SGA",
+      "coordinates": {
+        "latitude": 43.0364935,
+        "longitude": -82.5757313
+      },
+      "occurrence": {
+        "rate": 0.0038,
+        "lift": 9.07,
+        "detection_count": 7,
+        "total_checklists": 1855,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 0.7,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0008,
+        "summer": 0.0123,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.001,
+        "6": 0.0165,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L389673",
+      "name": "St. Johns Marsh",
+      "coordinates": {
+        "latitude": 42.6512581,
+        "longitude": -82.6156425
+      },
+      "occurrence": {
+        "rate": 0.0009,
+        "lift": 2.2,
+        "detection_count": 1,
+        "total_checklists": 1094,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0074,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0135,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-26T20:44:03.449029Z",
+    "data_version": "Dec-2025"
+  }
+}
