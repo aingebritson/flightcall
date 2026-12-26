@@ -7,6 +7,8 @@ This script runs all three data pipelines in sequence:
 2. Hotspots pipeline - fetches from API and enriches with content
 3. Hotspot guide pipeline - processes eBird Basic Dataset
 
+It then rebuilds <region>/data/app.json, the file the website loads.
+
 Usage:
     # Run all pipelines
     python scripts/run_all.py washtenaw
@@ -129,6 +131,13 @@ Examples:
         results["hotspot-guide"] = success
         if not success:
             print("\n⚠️  Hotspot guide pipeline failed.")
+
+    # 4. App data (reduces the outputs above to the one file the app loads)
+    results["app-data"] = run_script(
+        scripts_dir / "build_app_data.py",
+        args=[region],
+        description="App Data (builds data/app.json for the website)"
+    )
 
     # Summary
     print("\n" + "="*70)

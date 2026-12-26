@@ -12,20 +12,16 @@ A bird phenology web application that displays migration timing, detection proba
 - **Browse All Species**: Search and filter by migration category
 - **Species Detail Pages**: View annual frequency charts, migration timing, and top hotspots
 - **Hotspot Directory**: Browse birding locations with species counts and detailed guides
-- **Hotspot Detail Pages**: View parking, hours, habitats, tips, and notable species per location
-- **Interactive Week Navigation**: Browse any week of the year
+- **Hotspot Detail Pages**: See which birds are better there than elsewhere, plus parking, hours, and tips where written
+- **One Shared Year**: Every bird is drawn on the same 48-week axis; drag the marker to browse any week
+- **Dark and Light Themes**: Dark by default, with a remembered switch
 - **Responsive Design**: Works on desktop and mobile
 
 ## Quick Start
 
 ### View the Web Application
 
-1. Copy your processed species data to the web app:
-```bash
-cp regions/[region_name]/[region_name]_species_data.json washtenaw/data/species_data.json
-```
-
-2. Serve with a local server from the repo root (serves both landing page and county app):
+Serve with a local server from the repo root (serves both landing page and county app):
 ```bash
 python3 -m http.server 8000
 # Landing page:  http://localhost:8000
@@ -46,9 +42,9 @@ mv ebird_*.txt regions/[region_name]/
 python3 scripts/run_pipeline.py [region_name]
 ```
 
-4. Copy the output to the web app:
+4. Build the file the web app loads (needs the hotspot pipelines too; `run_all.py` does all of this in one shot):
 ```bash
-cp regions/[region_name]/[region_name]_species_data.json washtenaw/data/species_data.json
+python3 scripts/build_app_data.py [region_name]
 ```
 
 ## Project Structure
@@ -60,31 +56,23 @@ cp regions/[region_name]/[region_name]_species_data.json washtenaw/data/species_
 │                                #   (drives landing page cards/map and the deploy workflow)
 ├── washtenaw/                   # Canonical county app (synced to all other county dirs)
 │   ├── index.html              # This Week view (main page)
-│   ├── browse.html             # Browse All Species view
-│   ├── species.html            # Species Detail view
+│   ├── browse.html             # Species list
+│   ├── species.html            # Species detail
 │   ├── hotspots.html           # Hotspot directory
 │   ├── hotspot-detail.html     # Individual hotspot details
 │   ├── css/
-│   │   └── styles.css          # Custom styles (Field Journal aesthetic)
+│   │   └── styles.css          # All styles (index.html and about.html use it too)
 │   ├── js/
-│   │   ├── county.js           # Fills in county name from URL slug + counties.json
-│   │   ├── data-loader.js      # Robust data loading with retry logic
-│   │   ├── data.js             # Species data access functions
-│   │   ├── week-calculator.js  # Date/week conversion utilities
-│   │   ├── this-week.js        # This Week page logic
-│   │   ├── browse.js           # Browse page logic
-│   │   ├── species-detail.js   # Species detail page logic
-│   │   ├── hotspots.js         # Hotspot directory logic
-│   │   ├── hotspot-detail.js   # Hotspot detail page logic
-│   │   ├── debounce.js         # Search debouncing utility
-│   │   └── sanitizer.js        # XSS protection utility
+│   │   ├── app.js              # Draws every county page from data/app.json
+│   │   └── theme.js            # Dark/light theme (index.html and about.html use it too)
 │   └── data/
-│       ├── species_data.json                # Species data (copy from regions/)
+│       ├── app.json                         # The only data file the app loads (built from the rest)
+│       ├── species_data.json                # Species pipeline output
 │       ├── washtenaw_hotspots.json          # Base hotspot data from eBird
 │       ├── washtenaw_hotspots_enriched.json # Hotspots with manual content
 │       ├── hotspot_index.json               # Hotspot metadata index
 │       ├── common_species_by_hotspot.json   # Top 15 species per hotspot
-│       ├── notable_species_by_hotspot.json  # Rare/specialty species per hotspot
+│       ├── notable_species_by_hotspot.json  # High-lift species per hotspot, one-time visitors included
 │       └── top_hotspots_by_species.json     # Best hotspots for each species
 ├── scripts/                     # Data processing pipeline
 │   ├── new_county.py           # Scaffold a new county (config + manifest + app dir)
@@ -100,6 +88,7 @@ cp regions/[region_name]/[region_name]_species_data.json washtenaw/data/species_
 │   ├── build_enriched_hotspots.py      # Merge content with hotspot data
 │   ├── new_hotspot_content.py  # Scaffold new hotspot content files
 │   ├── run_hotspot_guide.py    # Build hotspot guides
+│   ├── build_app_data.py       # Reduce all outputs to <county>/data/app.json
 │   └── utils/                  # Shared utilities
 │       ├── region_config.py    # Region configuration management
 │       ├── valley_detection.py # Valley detection algorithm
@@ -132,48 +121,33 @@ cp regions/[region_name]/[region_name]_species_data.json washtenaw/data/species_
 ### Pages
 
 **This Week** ([washtenaw/index.html](washtenaw/index.html))
-- Shows species arriving, at peak, or departing in the current week
-- Navigate to previous/next weeks or jump back to current week
-- Click any species to view detailed information
+- Birds arriving, at peak, or leaving in the marked week, then everything else on at least 2% of checklists
+- When a section is empty, it names the next bird due
+- Move the week by dragging the marker, clicking the year, or using the arrows (`?week=1` to `48` in the URL)
 
-**Browse All Species** ([washtenaw/browse.html](washtenaw/browse.html))
-- Search species by name
-- Filter by migration category (resident, single-season, two-passage migrant, vagrant)
-- View all species with their frequency bars
+**Species** ([washtenaw/browse.html](washtenaw/browse.html))
+- Field guide order by default; also by arrival date or name
+- Search, and filter by when the bird is here
+- Birds recorded in fewer than 6 of the last 10 years are dimmed and marked "rare"
 
 **Species Detail** ([washtenaw/species.html](washtenaw/species.html))
-- Annual frequency chart showing detection probability throughout the year
-- Migration timing information (arrival, peak, departure dates)
-- Top hotspots for finding this species
-- Category badge and species code
+- Dates in a sentence, the year as a chart, and the best hotspots
+- Links use `?code=`; `?name=` also works, and is used when switching counties because codes can differ
 
-**Hotspots Directory** ([washtenaw/hotspots.html](washtenaw/hotspots.html))
-- Search and sort hotspots by name or species count
-- View total species recorded at each location
-- Link to eBird location pages
+**Hotspots** ([washtenaw/hotspots.html](washtenaw/hotspots.html))
+- Search, and sort by checklists, species count, or name
 
 **Hotspot Detail** ([washtenaw/hotspot-detail.html](washtenaw/hotspot-detail.html))
-- Practical info: parking, hours, fees, facilities
-- Habitat descriptions and birding tips
-- Common species list (top 15 most frequently detected)
-- Notable species (rare or specialty birds for the location)
+- "Better here than elsewhere": at least 6 records and more than twice the county rate, limited to birds recorded in the county in at least 6 of the last 10 years, so one-time visitors are left out
+- Birds seen most often, directions, and any written notes, tips, hours, and parking
 
 ### Design System
 
-The app uses a "Field Journal" aesthetic - warm, naturalist-inspired design with a cozy, professional feel. Defined in [washtenaw/css/styles.css](washtenaw/css/styles.css).
+Defined as CSS variables at the top of [washtenaw/css/styles.css](washtenaw/css/styles.css).
 
-**Typography:**
-- **Headings**: Bitter (warm slab-serif)
-- **Body**: DM Sans (friendly, modern sans-serif)
-
-**Color Palette:**
-- **Header/footer**: `#2D3E36` (forest green) with terracotta/ochre accent stripe
-- **Main background**: `#FAF6F1` (warm cream)
-- **Cards**: White with soft shadows and colored left borders
-- **Primary accent**: `#C17F59` (terracotta)
-- **Secondary accent**: `#C9A55C` (ochre)
-- **Category badges**: Resident (forest), Single-season (ochre), Two-passage (moss), Vagrant (terracotta)
-- **Status indicators**: Arriving (green), At peak (ochre), Departing (rust)
+- **Color**: muted slate and yellow. Yellow only means "here" or "now": the marked week, the current page, the county being pointed at. No pure white in either theme.
+- **Type**: Source Sans 3 for everything; National Park only for the Flightcall name.
+- **Layout**: no cards or badges. Lists share one year axis, so timing can be compared by eye.
 
 ### Adding a New County
 
@@ -201,6 +175,8 @@ python3 scripts/run_all.py genesee
 python3 scripts/sync_counties.py           # copy to all county dirs (data/ untouched)
 python3 scripts/sync_counties.py --check   # report drift without changing anything
 ```
+
+`index.html` and `about.html` load their styles and theme script from `washtenaw/`, so they follow the same edits.
 
 ## Data Processing Pipeline
 
@@ -255,6 +231,17 @@ Or run every pipeline (species, hotspots, hotspot guide) in one shot:
 ```bash
 python3 scripts/run_all.py [region_name]
 ```
+
+### App Data
+
+The pages load one file, `<county>/data/app.json`. `run_all.py` rebuilds it as its last step. After running a single pipeline, or changing content files, rebuild it yourself:
+
+```bash
+python3 scripts/build_app_data.py              # all live counties (no EBD needed)
+python3 scripts/build_app_data.py --check      # report out-of-date files
+```
+
+`scripts/run_tests.py` fails if a live county's `app.json` is out of date. The rules for rarity, hotspot rankings, and list lengths are constants at the top of the script.
 
 ### Pipeline Steps
 
@@ -355,8 +342,8 @@ New counties deploy automatically once they appear in `counties.json` — the wo
 - Both `index.html` and `washtenaw/` will be served correctly
 
 **Traditional hosting:**
-- Upload `index.html` and the `washtenaw/` directory to web root
-- Ensure all `washtenaw/data/*.json` files are included
+- Upload `index.html`, `about.html`, and the county directories to web root
+- Ensure `counties.json` and each `<county>/data/app.json` are included
 
 ## License
 
