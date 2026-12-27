@@ -274,6 +274,7 @@ python3 scripts/build_app_data.py --check      # report out-of-date files
   - a single gap of 7 weeks or less is a dip: Resident
   - every other visit keeps its dates, whatever the bird is called
   - the label (`pattern`) only picks the wording: here in June is `summer`, here in January is `winter`; otherwise two visits is `two-passage` and one is `spring`, `fall`, `summer` or `winter` by its best week
+  - June is measured against the bird's best week, so a big migration can hide a bird that stays all summer: one visit that runs through June and July, with reports in every week of June, is also `summer`
 
 **4. calculate_arrival_departure.py**
 - Calculates arrival, peak, and departure timing
