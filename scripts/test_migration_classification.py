@@ -500,6 +500,29 @@ def test_one_visit():
     print("✓ All one visit tests passed\n")
 
 
+def test_summer_beside_a_big_migration():
+    """A bird here all summer is a summer bird, however busy its migration."""
+    print("Testing summer birds with a big migration...")
+
+    # June is under 15% of the best week, but no gap forms and no week is empty
+    phoebe = _curve((11, 19, 0.08), (20, 22, 0.025), (23, 26, 0.04), (27, 35, 0.07), (36, 39, 0.2))
+    assert _classify('Eastern Phoebe', phoebe, 10) == ('single-season', 'summer', [(40, 10)])
+    # One big December week does not make a bird that is gone in winter a winter one
+    hawk = _curve((8, 19, 0.01), (20, 22, 0.003), (23, 43, 0.012), (44, 44, 0.033))
+    assert _classify('Sharp-shinned Hawk', hawk, 10) == ('single-season', 'summer', [(0, 7)])
+    print("  ✓ Here through June and July means summer")
+
+    # Three quiet weeks are too few for a gap, but with none at all in one it left
+    sandpiper = _curve((16, 19, 0.2), (20, 20, 0.009), (22, 22, 0.001), (23, 32, 0.08))
+    assert _classify('Least Sandpiper', sandpiper, 10)[1] == 'spring'
+    # Leaves before the end of July
+    veery = _curve((16, 19, 0.13), (20, 22, 0.015), (23, 25, 0.03))
+    assert _classify('Veery', veery, 10)[1] == 'spring'
+    print("  ✓ An empty week in June, or an early exit, does not")
+
+    print("✓ All summer tests passed\n")
+
+
 if __name__ == "__main__":
     print("=" * 60)
     print("Migration Classification Algorithm Test Suite")
@@ -520,6 +543,7 @@ if __name__ == "__main__":
     test_label_does_not_change_visits()
     test_stray_records()
     test_one_visit()
+    test_summer_beside_a_big_migration()
 
     print("=" * 60)
     print("✓ ALL TESTS PASSED!")

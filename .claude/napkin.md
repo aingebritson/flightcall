@@ -30,7 +30,7 @@
 6. **[2026-12-26] "Vagrant" must mean barely recorded, not "unusual shape"**
    Do instead: put new classification rules in `classify_with_history()` (tested directly, not via the copy in the test file); after adding a county, list vagrants with 6+ years and a 2%+ peak: there should be none. Checklist counts can't catch one bird that drew a crowd; only the years recorded can.
 7. **[2026-12-26] Labels pick wording only; dates come from the valleys and must never depend on the label**
-   Do instead: keep `settle_season()` to rules that fix a pattern across many birds (no species names, no one-off thresholds). After a change, compare every visit's dates in `app.json` with `main`: each one should be kept, or dropped only by the stray-record or short-gap rule.
+   Do instead: keep `settle_season()` to rules that fix a pattern across many birds (no species names, no one-off thresholds). After a change, compare every visit's dates in `app.json` with `main`: each one should be kept, or dropped only by the stray-record or short-gap rule. Don't make every label follow its dates: about 35 summer birds reported just under 0.5% in June would become spring or fall ones.
 
 ## User Directives
 1. **[2026-07-03] Always commit and push after completing tasks; check README.md for needed updates**

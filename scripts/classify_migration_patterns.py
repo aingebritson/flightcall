@@ -60,6 +60,7 @@ from utils.constants import (
     MAX_YEAR_ROUND_GAP_WEEKS,
     MIN_VISIT_CHECKLISTS,
     JUNE_WEEKS,
+    JULY_WEEKS,
     JANUARY_WEEKS,
     MIN_WEEKS_TO_STAY,
     VALLEY_THRESHOLD_PEAK_RATIO,
@@ -419,7 +420,8 @@ def settle_season(metrics, category, pattern_type):
     2. One gap of MAX_YEAR_ROUND_GAP_WEEKS or less is a dip: year-round.
     3. The rest keep every visit. Here in June means summer, here in January
        means winter; otherwise a bird with two visits passes through twice, and
-       one with a single visit takes the season of its best week.
+       one with a single visit takes the season of its best week, or summer if
+       it runs through June and July with reports in every week of June.
 
     Returns: (category, pattern_type, flags, valleys)
     """
@@ -462,6 +464,10 @@ def settle_season(metrics, category, pattern_type):
     if len(valleys) == 1:  # one gap already says which season the bird could stay for
         season = PATTERN_SUMMER if classify_valley_season(*valleys[0]) == 'winter' else PATTERN_WINTER
         stays = [pattern for pattern in stays if pattern == season]
+        # Next to a big migration, a steady summer looks like next to nothing
+        if (season == PATTERN_SUMMER and {*JUNE_WEEKS, *JULY_WEEKS} <= set(visit_weeks)
+                and all(frequencies[week] > 0 for week in JUNE_WEEKS)):
+            stays = [PATTERN_SUMMER]
     if stays:
         pattern = stays[0]
     elif len(valleys) > 1:

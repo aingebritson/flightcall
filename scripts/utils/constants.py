@@ -173,7 +173,11 @@ MIN_VISIT_CHECKLISTS = 5
 
 # A bird present in at least this many weeks of June is here for the summer, and
 # of January for the winter. This picks the label only, never the dates.
+# That test compares June with the bird's best week, so a big migration can hide a
+# bird that stays all summer. One whose single visit runs through June and July is
+# also here for the summer if it is reported in every week of June.
 JUNE_WEEKS = range(20, 24)
+JULY_WEEKS = range(24, 28)
 JANUARY_WEEKS = range(0, 4)
 MIN_WEEKS_TO_STAY = 3
 
