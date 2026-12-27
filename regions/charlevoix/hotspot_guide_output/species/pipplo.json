@@ -1,0 +1,138 @@
+{
+  "species": {
+    "common_name": "Piping Plover",
+    "code": "pipplo",
+    "scientific_name": "Charadrius melodus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0215,
+    "total_detections": 183,
+    "total_checklists_with_species": 183,
+    "total_checklists_countywide": 8500,
+    "hotspots_detected": 3
+  },
+  "summary": {
+    "total_hotspots_detected": 3,
+    "total_detections": 183,
+    "highest_occurrence_rate": 0.243
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L859935",
+      "name": "Fisherman's Island SP",
+      "coordinates": {
+        "latitude": 45.2961431,
+        "longitude": -85.3268623
+      },
+      "occurrence": {
+        "rate": 0.243,
+        "lift": 11.28,
+        "detection_count": 181,
+        "total_checklists": 745,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.8,
+        "max_count": 7
+      },
+      "seasonal": {
+        "spring": 0.317,
+        "summer": 0.4587,
+        "fall": 0.0357,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.1538,
+        "5": 0.3779,
+        "6": 0.4915,
+        "7": 0.42,
+        "8": 0.0847,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L1778346",
+      "name": "Young SP",
+      "coordinates": {
+        "latitude": 45.230792,
+        "longitude": -85.0520486
+      },
+      "occurrence": {
+        "rate": 0.0064,
+        "lift": 0.3,
+        "detection_count": 1,
+        "total_checklists": 156,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 4.0,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.0156,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0233,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L1653964",
+      "name": "North Point",
+      "coordinates": {
+        "latitude": 45.3399072,
+        "longitude": -85.2461548
+      },
+      "occurrence": {
+        "rate": 0.0033,
+        "lift": 0.15,
+        "detection_count": 1,
+        "total_checklists": 301,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0084,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "4": 0.0,
+        "5": 0.0094,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-27T14:55:03.928282Z",
+    "data_version": "Dec-2025"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "species": {
+    "common_name": "Hudsonian Godwit",
+    "code": "hudgod",
+    "scientific_name": "Limosa haemastica"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0001,
+    "total_detections": 1,
+    "total_checklists_with_species": 1,
+    "total_checklists_countywide": 8500,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 1,
+    "highest_occurrence_rate": 0.0013
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L859935",
+      "name": "Fisherman's Island SP",
+      "coordinates": {
+        "latitude": 45.2961431,
+        "longitude": -85.3268623
+      },
+      "occurrence": {
+        "rate": 0.0013,
+        "lift": 11.41,
+        "detection_count": 1,
+        "total_checklists": 745,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0045,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0058,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-27T14:55:03.917432Z",
+    "data_version": "Dec-2025"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "species": {
+    "common_name": "Common Gallinule",
+    "code": "comgal",
+    "scientific_name": "Gallinula galeata"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0084,
+    "total_detections": 71,
+    "total_checklists_with_species": 71,
+    "total_checklists_countywide": 8500,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 71,
+    "highest_occurrence_rate": 0.0607
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L1794167",
+      "name": "Sportsman's Park/Don & Eileen Klein Nature Trail",
+      "coordinates": {
+        "latitude": 45.152175,
+        "longitude": -85.1319728
+      },
+      "occurrence": {
+        "rate": 0.0607,
+        "lift": 7.27,
+        "detection_count": 71,
+        "total_checklists": 1169,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.7,
+        "max_count": 11
+      },
+      "seasonal": {
+        "spring": 0.0075,
+        "summer": 0.0431,
+        "fall": 0.1269,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0164,
+        "6": 0.011,
+        "7": 0.0678,
+        "8": 0.1702,
+        "9": 0.1761,
+        "10": 0.0885,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-27T14:55:03.928427Z",
+    "data_version": "Dec-2025"
+  }
+}

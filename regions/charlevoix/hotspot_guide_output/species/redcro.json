@@ -1,0 +1,57 @@
+{
+  "species": {
+    "common_name": "Red Crossbill",
+    "code": "redcro",
+    "scientific_name": "Loxia curvirostra"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0001,
+    "total_detections": 1,
+    "total_checklists_with_species": 1,
+    "total_checklists_countywide": 8500,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 1,
+    "highest_occurrence_rate": 0.0172
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L5908044",
+      "name": "Bill Wagner Memorial CG & 7 Bridges Trail",
+      "coordinates": {
+        "latitude": 45.6561229,
+        "longitude": -85.4952943
+      },
+      "occurrence": {
+        "rate": 0.0172,
+        "lift": 146.55,
+        "detection_count": 1,
+        "total_checklists": 58,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0526
+      },
+      "monthly": {
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0769,
+        "9": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-27T14:55:03.930308Z",
+    "data_version": "Dec-2025"
+  }
+}

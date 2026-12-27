@@ -1,0 +1,878 @@
+{
+  "species": {
+    "common_name": "House Finch",
+    "code": "houfin",
+    "scientific_name": "Haemorhous mexicanus"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0181,
+    "total_detections": 154,
+    "total_checklists_with_species": 154,
+    "total_checklists_countywide": 8500,
+    "hotspots_detected": 24
+  },
+  "summary": {
+    "total_hotspots_detected": 24,
+    "total_detections": 154,
+    "highest_occurrence_rate": 0.3582
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L24617423",
+      "name": "Beaver Island--Library and School",
+      "coordinates": {
+        "latitude": 45.7459252,
+        "longitude": -85.5229238
+      },
+      "occurrence": {
+        "rate": 0.3582,
+        "lift": 19.77,
+        "detection_count": 24,
+        "total_checklists": 67,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 2.2,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.1667,
+        "fall": 0.6667,
+        "winter": 0.4054
+      },
+      "monthly": {
+        "1": 0.4545,
+        "2": 0.2222,
+        "3": 0.1333,
+        "11": 0.8571,
+        "12": 0.4706
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L1775558",
+      "name": "Lavender Hills Farm",
+      "coordinates": {
+        "latitude": 45.3117786,
+        "longitude": -85.075078
+      },
+      "occurrence": {
+        "rate": 0.2059,
+        "lift": 11.36,
+        "detection_count": 7,
+        "total_checklists": 34,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.1,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.3,
+        "summer": 0.2105,
+        "fall": 0.0
+      },
+      "monthly": {
+        "5": 0.3,
+        "6": 0.4286,
+        "7": 0.0833,
+        "8": 0.0
+      }
+    },
+    {
+      "rank": 3,
+      "locality_id": "L1794167",
+      "name": "Sportsman's Park/Don & Eileen Klein Nature Trail",
+      "coordinates": {
+        "latitude": 45.152175,
+        "longitude": -85.1319728
+      },
+      "occurrence": {
+        "rate": 0.0565,
+        "lift": 3.12,
+        "detection_count": 66,
+        "total_checklists": 1169,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.5,
+        "max_count": 15
+      },
+      "seasonal": {
+        "spring": 0.0977,
+        "summer": 0.0574,
+        "fall": 0.0194,
+        "winter": 0.0625
+      },
+      "monthly": {
+        "1": 0.0465,
+        "2": 0.1333,
+        "3": 0.069,
+        "4": 0.124,
+        "5": 0.0929,
+        "6": 0.0769,
+        "7": 0.0424,
+        "8": 0.0426,
+        "9": 0.0,
+        "10": 0.0265,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 4,
+      "locality_id": "L1742561",
+      "name": "Riverside Park/Mill Pond",
+      "coordinates": {
+        "latitude": 45.2140967,
+        "longitude": -85.0050543
+      },
+      "occurrence": {
+        "rate": 0.0496,
+        "lift": 2.74,
+        "detection_count": 6,
+        "total_checklists": 121,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.8,
+        "max_count": 8
+      },
+      "seasonal": {
+        "spring": 0.0469,
+        "summer": 0.0,
+        "fall": 0.0333,
+        "winter": 0.1
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.3333,
+        "3": 0.0952,
+        "4": 0.0,
+        "5": 0.05,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0909
+      }
+    },
+    {
+      "rank": 5,
+      "locality_id": "L15425528",
+      "name": "Porter Creek Natural Area",
+      "coordinates": {
+        "latitude": 45.1996425,
+        "longitude": -85.0847881
+      },
+      "occurrence": {
+        "rate": 0.0476,
+        "lift": 2.63,
+        "detection_count": 1,
+        "total_checklists": 21,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "summer": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "6": 0.0
+      }
+    },
+    {
+      "rank": 6,
+      "locality_id": "L4845501",
+      "name": "Driggers Nature Preserve",
+      "coordinates": {
+        "latitude": 45.2896673,
+        "longitude": -85.1520574
+      },
+      "occurrence": {
+        "rate": 0.0417,
+        "lift": 2.3,
+        "detection_count": 1,
+        "total_checklists": 24,
+        "confidence": "low"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0833,
+        "summer": 0.0
+      },
+      "monthly": {
+        "5": 0.0909,
+        "6": 0.0,
+        "8": 0.0
+      }
+    },
+    {
+      "rank": 7,
+      "locality_id": "L7019147",
+      "name": "East Jordan boardwalk/pavilions",
+      "coordinates": {
+        "latitude": 45.1553265,
+        "longitude": -85.1292082
+      },
+      "occurrence": {
+        "rate": 0.0396,
+        "lift": 2.19,
+        "detection_count": 4,
+        "total_checklists": 101,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0976,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.2105,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 8,
+      "locality_id": "L3095470",
+      "name": "Rogers Family Homestead Preserve",
+      "coordinates": {
+        "latitude": 45.1331256,
+        "longitude": -85.1291513
+      },
+      "occurrence": {
+        "rate": 0.0357,
+        "lift": 1.97,
+        "detection_count": 7,
+        "total_checklists": 196,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.6,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0323,
+        "summer": 0.0,
+        "fall": 0.087,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0909,
+        "5": 0.0167,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.1429,
+        "9": 0.1111,
+        "10": 0.0588,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 9,
+      "locality_id": "L2438121",
+      "name": "Charlevoix jetty",
+      "coordinates": {
+        "latitude": 45.3198059,
+        "longitude": -85.263176
+      },
+      "occurrence": {
+        "rate": 0.0342,
+        "lift": 1.89,
+        "detection_count": 4,
+        "total_checklists": 117,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.5,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.1212,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.1,
+        "4": 0.0,
+        "5": 0.1667,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 10,
+      "locality_id": "L31250154",
+      "name": "Bellaire Rd.",
+      "coordinates": {
+        "latitude": 45.127533,
+        "longitude": -85.129456
+      },
+      "occurrence": {
+        "rate": 0.0312,
+        "lift": 1.72,
+        "detection_count": 1,
+        "total_checklists": 32,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0667
+      },
+      "monthly": {
+        "1": 0.0,
+        "5": 0.0,
+        "6": 0.0714
+      }
+    },
+    {
+      "rank": 11,
+      "locality_id": "L2172753",
+      "name": "Bauman Rd. wetlands",
+      "coordinates": {
+        "latitude": 45.2258812,
+        "longitude": -84.9233723
+      },
+      "occurrence": {
+        "rate": 0.027,
+        "lift": 1.49,
+        "detection_count": 2,
+        "total_checklists": 74,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0526,
+        "fall": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "5": 0.0,
+        "6": 0.0667,
+        "7": 0.0,
+        "8": 0.0
+      }
+    },
+    {
+      "rank": 12,
+      "locality_id": "L4732269",
+      "name": "Darnton Family Nature Preserve",
+      "coordinates": {
+        "latitude": 45.1759044,
+        "longitude": -85.0656457
+      },
+      "occurrence": {
+        "rate": 0.026,
+        "lift": 1.43,
+        "detection_count": 2,
+        "total_checklists": 77,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0408,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0741,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+      }
+    },
+    {
+      "rank": 13,
+      "locality_id": "L1460342",
+      "name": "Burgess Farm",
+      "coordinates": {
+        "latitude": 45.3304872,
+        "longitude": -85.159235
+      },
+      "occurrence": {
+        "rate": 0.0244,
+        "lift": 1.35,
+        "detection_count": 1,
+        "total_checklists": 41,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.05,
+        "summer": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.1,
+        "6": 0.0,
+        "7": 0.0
+      }
+    },
+    {
+      "rank": 14,
+      "locality_id": "L1623974",
+      "name": "Susan Creek Nature Preserve",
+      "coordinates": {
+        "latitude": 45.3507087,
+        "longitude": -85.1897497
+      },
+      "occurrence": {
+        "rate": 0.0194,
+        "lift": 1.07,
+        "detection_count": 2,
+        "total_checklists": 103,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 3.5,
+        "max_count": 5
+      },
+      "seasonal": {
+        "spring": 0.0303,
+        "summer": 0.0,
+        "fall": 0.0
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0417,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 15,
+      "locality_id": "L19741076",
+      "name": "Beaver Island--Harbor Lighthouse",
+      "coordinates": {
+        "latitude": 45.7426277,
+        "longitude": -85.5090559
+      },
+      "occurrence": {
+        "rate": 0.0189,
+        "lift": 1.04,
+        "detection_count": 1,
+        "total_checklists": 53,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0769,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 16,
+      "locality_id": "L5941450",
+      "name": "Thumb Lake (Lake Louise)",
+      "coordinates": {
+        "latitude": 45.1934396,
+        "longitude": -84.7641135
+      },
+      "occurrence": {
+        "rate": 0.0162,
+        "lift": 0.9,
+        "detection_count": 3,
+        "total_checklists": 185,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.3,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0172,
+        "summer": 0.0241,
+        "fall": 0.0
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.027,
+        "6": 0.0588,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      }
+    },
+    {
+      "rank": 17,
+      "locality_id": "L4732455",
+      "name": "St. Clair Lake-Six Mile Lake Natural Area",
+      "coordinates": {
+        "latitude": 45.1633629,
+        "longitude": -85.2186922
+      },
+      "occurrence": {
+        "rate": 0.012,
+        "lift": 0.66,
+        "detection_count": 1,
+        "total_checklists": 83,
+        "confidence": "medium"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0385,
+        "summer": 0.0,
+        "fall": 0.0
+      },
+      "monthly": {
+        "3": 0.0,
+        "5": 0.0476,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 18,
+      "locality_id": "L1870030",
+      "name": "Round Lake",
+      "coordinates": {
+        "latitude": 45.3171504,
+        "longitude": -85.256052
+      },
+      "occurrence": {
+        "rate": 0.0104,
+        "lift": 0.57,
+        "detection_count": 3,
+        "total_checklists": 288,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.3,
+        "max_count": 4
+      },
+      "seasonal": {
+        "spring": 0.0526,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0278,
+        "4": 0.2,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 19,
+      "locality_id": "L3018688",
+      "name": "Gull Harbor",
+      "coordinates": {
+        "latitude": 45.7447685,
+        "longitude": -85.4991704
+      },
+      "occurrence": {
+        "rate": 0.0103,
+        "lift": 0.57,
+        "detection_count": 6,
+        "total_checklists": 585,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0244,
+        "summer": 0.0063,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "4": 0.0,
+        "5": 0.0267,
+        "6": 0.012,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 20,
+      "locality_id": "L1653964",
+      "name": "North Point",
+      "coordinates": {
+        "latitude": 45.3399072,
+        "longitude": -85.2461548
+      },
+      "occurrence": {
+        "rate": 0.01,
+        "lift": 0.55,
+        "detection_count": 3,
+        "total_checklists": 301,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0252,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "4": 0.0833,
+        "5": 0.0189,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0
+      }
+    },
+    {
+      "rank": 21,
+      "locality_id": "L2135227",
+      "name": "Medusa Creek mouth",
+      "coordinates": {
+        "latitude": 45.3153397,
+        "longitude": -85.2927876
+      },
+      "occurrence": {
+        "rate": 0.0082,
+        "lift": 0.45,
+        "detection_count": 1,
+        "total_checklists": 122,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 2.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.0333,
+        "summer": 0.0,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.1111,
+        "6": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 22,
+      "locality_id": "L859935",
+      "name": "Fisherman's Island SP",
+      "coordinates": {
+        "latitude": 45.2961431,
+        "longitude": -85.3268623
+      },
+      "occurrence": {
+        "rate": 0.0054,
+        "lift": 0.3,
+        "detection_count": 4,
+        "total_checklists": 745,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0092,
+        "fall": 0.0071,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.02,
+        "8": 0.0085,
+        "9": 0.0,
+        "10": 0.0154,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 23,
+      "locality_id": "L20722543",
+      "name": "East Jordan Wastewater",
+      "coordinates": {
+        "latitude": 45.1258067,
+        "longitude": -85.1068143
+      },
+      "occurrence": {
+        "rate": 0.0054,
+        "lift": 0.3,
+        "detection_count": 3,
+        "total_checklists": 553,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.006,
+        "summer": 0.0267,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0105,
+        "6": 0.0645,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 24,
+      "locality_id": "L1232641",
+      "name": "Barney\u2019s Lake Nature Preserve",
+      "coordinates": {
+        "latitude": 45.712892,
+        "longitude": -85.5550003
+      },
+      "occurrence": {
+        "rate": 0.0032,
+        "lift": 0.17,
+        "detection_count": 1,
+        "total_checklists": 317,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0,
+        "fall": 0.0119
+      },
+      "monthly": {
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.1,
+        "10": 0.0,
+        "11": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-27T14:55:03.921038Z",
+    "data_version": "Dec-2025"
+  }
+}

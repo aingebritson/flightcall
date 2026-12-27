@@ -1,0 +1,104 @@
+{
+  "species": {
+    "common_name": "Northern Mockingbird",
+    "code": "normoc",
+    "scientific_name": "Mimus polyglottos"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0026,
+    "total_detections": 22,
+    "total_checklists_with_species": 22,
+    "total_checklists_countywide": 8500,
+    "hotspots_detected": 2
+  },
+  "summary": {
+    "total_hotspots_detected": 2,
+    "total_detections": 22,
+    "highest_occurrence_rate": 0.038
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L20722543",
+      "name": "East Jordan Wastewater",
+      "coordinates": {
+        "latitude": 45.1258067,
+        "longitude": -85.1068143
+      },
+      "occurrence": {
+        "rate": 0.038,
+        "lift": 14.67,
+        "detection_count": 21,
+        "total_checklists": 553,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 2
+      },
+      "seasonal": {
+        "spring": 0.1138,
+        "summer": 0.0267,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0357,
+        "5": 0.1789,
+        "6": 0.0645,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    },
+    {
+      "rank": 2,
+      "locality_id": "L1627353",
+      "name": "Boyne River Flooding",
+      "coordinates": {
+        "latitude": 45.1682188,
+        "longitude": -84.9177965
+      },
+      "occurrence": {
+        "rate": 0.0034,
+        "lift": 1.33,
+        "detection_count": 1,
+        "total_checklists": 290,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.0303,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0625,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-27T14:55:03.927633Z",
+    "data_version": "Dec-2025"
+  }
+}

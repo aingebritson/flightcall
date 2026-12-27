@@ -1,0 +1,65 @@
+{
+  "species": {
+    "common_name": "Black-legged Kittiwake",
+    "code": "blakit",
+    "scientific_name": "Rissa tridactyla"
+  },
+  "baseline": {
+    "county_occurrence_rate": 0.0026,
+    "total_detections": 22,
+    "total_checklists_with_species": 22,
+    "total_checklists_countywide": 8500,
+    "hotspots_detected": 1
+  },
+  "summary": {
+    "total_hotspots_detected": 1,
+    "total_detections": 22,
+    "highest_occurrence_rate": 0.0295
+  },
+  "hotspots": [
+    {
+      "rank": 1,
+      "locality_id": "L859935",
+      "name": "Fisherman's Island SP",
+      "coordinates": {
+        "latitude": 45.2961431,
+        "longitude": -85.3268623
+      },
+      "occurrence": {
+        "rate": 0.0295,
+        "lift": 11.41,
+        "detection_count": 22,
+        "total_checklists": 745,
+        "confidence": "high"
+      },
+      "abundance": {
+        "average_count": 1.0,
+        "max_count": 1
+      },
+      "seasonal": {
+        "spring": 0.0,
+        "summer": 0.1009,
+        "fall": 0.0,
+        "winter": 0.0
+      },
+      "monthly": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.1864,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-27T14:55:03.930740Z",
+    "data_version": "Dec-2025"
+  }
+}
